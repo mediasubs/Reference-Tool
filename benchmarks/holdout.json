@@ -1,0 +1,55 @@
+{
+"stance":{
+"yes":["Pupils receiving coaching outscored peers taught conventionally.","El tratamiento mejoró significativamente la movilidad."],
+"no":["Once baseline imbalance was accounted for, the difference disappeared.","Tidak ada bukti bahwa program ini mengurangi kecemasan."],
+"possibly":["Efficiency rose at low loads yet fell at high loads.","Ada manfaat bagi peserta baru saja, bukan peserta lama."],
+"neutral":["This report asks if additional breaks might lower fatigue.","Peneliti menelaah hubungan curah hujan dan produktivitas."]},
+"explain":{
+"definition":["By resilience we mean the capacity to recover from a shock.","Istilah resistensi merujuk pada kemampuan bertahan."],
+"mechanism":["Cooling occurs because evaporating water takes heat away.","Proses berlangsung melalui perpindahan energi."],
+"application":["In coastal cities, planners use these projections to locate shelters.","Pemodelan ini dapat dipakai untuk merencanakan anggaran."],
+"other":["The field campaign ran from April through October.","Seluruh respons dicatat pada lembar terpisah."]},
+"finding":{
+"background":["Flooding remains a widespread problem in low-income settlements.","Peningkatan suhu merupakan tantangan bagi kota pesisir."],
+"method":["Each site was visited twice and soil moisture was logged hourly.","Data diolah dengan analisis jalur."],
+"finding":["The odds of graduation were twice as high in the mentored cohort.","Nilai rata-rata naik sebesar tujuh poin."],
+"limitation":["Volunteer recruitment makes the estimates vulnerable to selection effects.","Kesimpulan ini sulit diterapkan di luar daerah penelitian."]},
+"deep":{
+"empirical_primary":["Original interviews with 90 shopkeepers document the consequences of flooding.","Analisis data primer dari survei rumah tangga di Bali."],
+"review_synthesis":["We aggregate findings from prior evaluations of cash assistance.","Tinjauan bukti dari berbagai penelitian terdahulu."],
+"theoretical_framework":["We develop a conceptual account linking trust and reciprocity.","Un modelo teórico de competencia imperfecta."],
+"policy_practice":["Operational guidance for administrators implementing attendance rules.","Panduan praktis pelaksanaan layanan kesehatan desa."]},
+"field":{
+"Medicine & Health":["Predicting stroke recurrence in ambulatory patients using gradient boosting.","Evaluasi gizi klinis pada pasien rawat inap."],
+"Computer Science & AI":["Computational complexity of scheduling distributed processes.","Optimasi klasifikasi citra dengan pembelajaran mendalam."],
+"Physics & Chemistry":["Charge transfer dynamics in layered semiconductors.","Spektroskopi molekul dan reaksi katalitik."],
+"Biology & Life Sciences":["Evolution of plant mating systems under habitat fragmentation.","Keanekaragaman genetik populasi anggrek."],
+"Engineering & Energy":["Load balancing in photovoltaic microgrids.","Kinerja konverter daya pada turbin angin."],
+"Environment & Earth":["Rainfall extremes across shrinking glaciers.","Pencemaran air sungai akibat limbah industri."],
+"Education & Pedagogy":["Teacher feedback on undergraduate writing assignments.","Pengembangan bahan ajar untuk siswa SMP."],
+"Psychology & Cognitive":["Anxiety during recall of autobiographical memories.","Regulasi emosi dan kesejahteraan psikologis remaja."],
+"Social Sciences & Law":["Constitutional review of voter eligibility rules.","Perlindungan hukum terhadap pekerja migran."],
+"Business & Economics":["Corporate cash holdings and equity returns in recessions.","Profitabilitas bank dan efisiensi pasar modal."]},
+"qa":{
+"summary":["Could I have a short synopsis?","Apa garis besar artikel tersebut?"],
+"simple_explain":["Walk me through it in everyday language.","Bisa dijelaskan untuk pemula?"],
+"findings":["How big was the observed change?","Apa yang ditemukan peneliti?"],
+"methods":["How did they assign schools to treatment arms?","Teknik apa yang dipakai peneliti?"],
+"sample":["How many villages contributed observations?","Siapa saja yang ikut serta?"],
+"variables":["Which measures represent social capital?","Apa saja indikator kinerja?"],
+"limitations":["Is there a risk of selection bias?","Apa batasan kajian ini?"],
+"implications":["What should practitioners take away from this?","Tindak lanjut apa yang disarankan?"],
+"mechanism":["What accounts for this effect?","Mengapa intervensi ini berhasil?"],
+"critique_quality":["Should I trust their interpretation?","Apakah bukti ini dapat dipercaya?"],
+"compare_subgroups":["Was the effect larger in towns than in villages?","Apakah dampaknya berbeda menurut usia?"],
+"cite_use":["How do I put this in my reference list?","Buatkan sitasi untuk daftar pustaka."]},
+"qa_passage":{
+"objective":["We sought to establish whether job security predicts wellbeing.","Tujuan utama kami adalah menilai risiko banjir."],
+"methods":["Independent observers coded the recordings using a common rubric.","Kami memakai metode survei daring."],
+"sample":["The final cohort covered 39 hospitals in six provinces.","Sebanyak 210 keluarga ikut serta dalam penelitian."],
+"variables":["Attendance was operationalized as the number of days present.","Produktivitas diukur berdasarkan jumlah unit."],
+"findings":["Residents with access to rail were less likely to commute by car.","Kehadiran meningkat sebesar 18 persen setelah pelatihan."],
+"mechanism":["The observed effect may arise because competition lowers prices.","Efek ini terjadi melalui perubahan persepsi."],
+"limitations":["Recall bias may have distorted participants' accounts.","Hasil ini belum tentu berlaku untuk populasi lain."],
+"implications":["Subsequent research should include remote schools.","Studi mendatang perlu memperpanjang masa pengamatan."]}
+}

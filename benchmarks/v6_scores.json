@@ -1,0 +1,98 @@
+{
+  "version": 6,
+  "model_sha256": "16a679d022323f0a4348b5b452d3d31c99fc18c796e6ca8af43eaef992d1cda8",
+  "scores": {
+    "titles/field": {
+      "correct": 89,
+      "n": 104,
+      "accuracy": 0.8558,
+      "macro_f1": 0.7089,
+      "represented_classes": 9
+    },
+    "source/finding": {
+      "correct": 3,
+      "n": 4,
+      "accuracy": 0.75,
+      "macro_f1": 0.7778,
+      "represented_classes": 3
+    },
+    "source/qa_passage": {
+      "correct": 2,
+      "n": 4,
+      "accuracy": 0.5,
+      "macro_f1": 0.6667,
+      "represented_classes": 3
+    },
+    "source/deep": {
+      "correct": 3,
+      "n": 3,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 2
+    },
+    "topics/field": {
+      "correct": 8,
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.7333,
+      "represented_classes": 10
+    },
+    "abstract/finding": {
+      "correct": 6,
+      "n": 9,
+      "accuracy": 0.6667,
+      "macro_f1": 0.6429,
+      "represented_classes": 3
+    },
+    "abstract/qa_passage": {
+      "correct": 2,
+      "n": 9,
+      "accuracy": 0.2222,
+      "macro_f1": 0.4444,
+      "represented_classes": 3
+    },
+    "paraphrase/deep": {
+      "correct": 8,
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.9375,
+      "represented_classes": 2
+    },
+    "paraphrase/stance": {
+      "correct": 7,
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.7095,
+      "represented_classes": 4
+    },
+    "paraphrase/explain": {
+      "correct": 4,
+      "n": 10,
+      "accuracy": 0.4,
+      "macro_f1": 0.4333,
+      "represented_classes": 3
+    },
+    "intent_en/qa": {
+      "correct": 6,
+      "n": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.5714,
+      "represented_classes": 7
+    },
+    "intent_id/qa": {
+      "correct": 6,
+      "n": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.5833,
+      "represented_classes": 8
+    },
+    "chat/ask": {
+      "correct": 7,
+      "n": 10
+    },
+    "chat/missing": {
+      "correct": 10,
+      "n": 10
+    }
+  }
+}

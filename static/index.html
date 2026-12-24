@@ -1,0 +1,2110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reference Finder — Verified Research Assistant</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔎</text></svg>" />
+<style>
+  :root {
+    --bar:62px; --serif:"Iowan Old Style",Georgia,"Times New Roman",serif;
+    --bg:#fff; --subtle:#f5f7f4; --hover:#ebf2ed; --line:#dfe5df; --line-strong:#c1d1c8;
+    --text:#142e2c; --text2:#384e4c; --muted:#5d706d;
+    --accent:#0b625a; --accent-soft:#e4f3ec; --bubble:#e0f0e9;
+    --ok:#117048; --ok-soft:#e7f8ee; --warn:#995512; --warn-soft:#fff7e5; --bad:#b93934; --bad-soft:#fff2f1;
+    --purple:#7c3aed; --purple-soft:#f5f3ff;
+  }
+  * { box-sizing:border-box; }
+  html, body { height:100%; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); font-size:14.5px; line-height:1.5; -webkit-font-smoothing:antialiased; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  button { font-family:inherit; cursor:pointer; }
+  input, select { font-family:inherit; }
+
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  input, select, progress { accent-color:var(--accent); }
+  .icon { width:18px; height:18px; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .topbar {
+    height:var(--bar); padding:0 24px; border-bottom:1px solid var(--line); background:#fff;
+    display:flex; align-items:center; justify-content:space-between; gap:6px; position:sticky; top:0; z-index:20;
+  }
+  body.landing .topbar { background:#fafaf6ee; backdrop-filter:blur(8px); }
+  .tb-right, .brand { display:flex; align-items:center; gap:9px; }
+  .brand { font-weight:700; font-size:18px; color:var(--text); background:none; border:0; letter-spacing:-.04em; padding:0; }
+  .tb-right .btn.sm { padding:8px 11px; font-weight:550; font-size:13px; }
+  .tb-right .btn:not(.primary) { border-color:transparent; background:none; }
+  .tb-right .btn:not(.primary):hover { background:var(--hover); }
+  .btn { padding:7px 13px; border-radius:9px; border:1px solid var(--line); background:var(--bg); color:var(--text2); font-size:13px; font-weight:500; display:inline-flex; align-items:center; gap:6px; transition:all .12s; }
+  .btn:hover { background:var(--hover); border-color:var(--line-strong); color:var(--text); }
+  .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600; }
+  .btn.primary:hover { background:#074e48; }
+  .btn.sm { padding:5px 10px; font-size:12.5px; border-radius:8px; }
+  .btn.active { background:var(--accent-soft); border-color:#bddbd1; color:var(--accent); }
+  .btn:disabled { opacity:.5; cursor:wait; }
+
+  /* Search */
+  #landing {
+    display:none; min-height:calc(100vh - var(--bar)); min-height:calc(100svh - var(--bar));
+    padding:48px 32px 11vh; align-items:center; justify-content:center;
+  }
+  body.landing { background:#fafaf6; }
+  body.landing #landing { display:flex; }
+  body.landing #newChatBtn { display:none; }
+  .home { width:min(100%,838px); }
+  .intro { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:26px; }
+  .paper-art { width:26%; flex:none; margin-right:1%; }
+  #landing h1 {
+    margin:0; font:normal clamp(42px,6vw,63px)/1.12 var(--serif);
+    color:var(--text); letter-spacing:-.05em; text-wrap:balance;
+  }
+  #landing h1 em { color:var(--accent); }
+  .intro p { margin:13px 0 0; max-width:460px; font-size:17px; color:var(--text2); }
+  .modes { display:flex; align-items:center; gap:7px; margin:0 0 12px; }
+  .mode-btn { display:flex; align-items:center; justify-content:center; gap:7px; background:none; border:1px solid transparent;
+    color:var(--text2); font-size:14px; font-weight:550; padding:9px 13px; border-radius:10px; }
+  .mode-btn:hover { background:var(--hover); color:var(--accent); }
+  .mode-btn.active { color:var(--accent); background:var(--accent-soft); border-color:#bddbd1; font-weight:650; }
+  .hero-form {
+    padding:18px 18px 16px 22px; background:#fff; border:1px solid var(--line-strong); border-radius:19px;
+    box-shadow:0 2px 5px #133c3210, 0 14px 38px -9px #133c3219; transition:box-shadow .18s;
+  }
+  .hero-form:focus-within { border-color:var(--accent); box-shadow:0 0 0 3px #0b625a1c, 0 12px 34px -10px #133c3226; }
+  .query-line, .form-foot, .home-sub { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .query-line { color:var(--accent); }
+  .query-line .icon { width:22px; height:22px; }
+  .hero-form input { width:0; flex:1; border:0; font-size:18px; color:var(--text); padding:6px 0; }
+  .hero-form input:focus-visible { outline:0; }
+  .hero-form input::placeholder { color:var(--muted); }
+  .form-foot { margin-top:17px; color:var(--muted); font-size:13px; }
+  .hero-form button { padding:11px 18px; font-size:14px; gap:11px; flex:none; }
+  .home-sub { margin:40px 0 12px; color:var(--muted); font-size:12px; }
+  .home-sub h2 { color:var(--text2); margin:0; font-size:14px; font-weight:600; }
+  .home-sub kbd { padding:1px 5px; color:var(--text2); background:white; border:1px solid var(--line-strong); border-radius:4px; }
+  .examples { display:grid; grid-template-columns:1fr 1fr; gap:10px 14px; }
+  .ex-chip { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:13px 15px;
+    border:1px solid var(--line); border-radius:11px; color:var(--text2); background:#fff9; text-align:left; font-size:14px; line-height:1.4; }
+  .ex-chip::after { content:"↗"; font-size:17px; color:var(--accent); line-height:1; }
+  .ex-chip:hover { color:var(--accent); background:var(--accent-soft); border-color:var(--line-strong); }
+
+  /* ---------- App Shell: Collapsible Conversations Sidebar + Workspace ---------- */
+  #shell { display:grid; grid-template-columns:230px minmax(0,1fr); height:calc(100vh - var(--bar)); height:calc(100dvh - var(--bar)); overflow:hidden; transition:grid-template-columns .18s ease; }
+  body.sidebar-collapsed #shell { grid-template-columns:0px 1fr; }
+  body.landing #shell { display:none; }
+  #convSidebar {
+    border-right:1px solid var(--line); background:var(--subtle); display:flex; flex-direction:column;
+    min-width:0; overflow:hidden; height:100%;
+  }
+  .cs-top { padding:10px 10px 8px; border-bottom:1px solid var(--line); display:flex; flex-direction:column; gap:8px; }
+  .cs-search { width:100%; padding:6px 10px; border-radius:8px; border:1px solid var(--line); background:#fff; color:var(--text); font-size:12.5px; outline:none; }
+  .cs-search:focus { border-color:var(--accent); }
+  .cs-list { flex:1; overflow:auto; padding:8px 8px 20px; }
+  .cs-group { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); padding:10px 8px 4px; }
+  .cs-group:first-child { padding-top:2px; }
+  .cs-item {
+    display:flex; align-items:center; justify-content:space-between; gap:6px;
+    padding:7px 9px; border-radius:8px; cursor:pointer; margin-bottom:2px; border:1px solid transparent; position:relative;
+  }
+  .cs-item:hover { background:#eceff4; }
+  .cs-item.active { background:#fff; border-color:var(--line); box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .cs-main { min-width:0; flex:1; }
+  .cs-title { font-size:13px; font-weight:500; color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .cs-item.active .cs-title { font-weight:600; color:var(--accent); }
+  .cs-meta { font-size:11px; color:var(--muted); margin-top:1px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .cs-acts { display:none; align-items:center; gap:2px; flex-shrink:0; }
+  .cs-item:hover .cs-acts, .cs-item.active .cs-acts { display:flex; }
+  .cs-icon { border:0; background:transparent; color:var(--muted); font-size:12px; padding:2px 4px; border-radius:5px; line-height:1; }
+  .cs-icon:hover { background:var(--hover); color:var(--text); }
+  .cs-icon.del:hover { background:var(--bad-soft); color:var(--bad); }
+  .cs-icon.pinned { color:var(--accent); }
+
+  /* ---------- Split-Pane Research Workspace (Consensus.ai style) ---------- */
+  #workspace { display:grid; grid-template-columns:44% 56%; height:100%; overflow:hidden; min-width:0; }
+
+  /* Left Pane: Chat Synthesis */
+  #chatPane { display:flex; flex-direction:column; border-right:1px solid var(--line); background:#fff; min-height:0; }
+  #chatThread { flex:1; overflow:auto; padding:22px 26px 28px; }
+  .turn { margin-bottom:32px; }
+  .turn + .turn { padding-top:24px; border-top:1px solid var(--line); }
+  .turn.selected-turn .turn-head-note { color:var(--accent); }
+  .q-bubble-row { display:flex; justify-content:flex-end; margin-bottom:14px; }
+  .q-bubble {
+    background:var(--bubble); color:var(--text); padding:11px 16px; border-radius:16px;
+    max-width:86%; font-size:14.5px; line-height:1.45; cursor:pointer; border:1px solid transparent;
+  }
+  .q-bubble:hover { border-color:#c7d2fe; }
+  .researched-line { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:var(--muted); margin-bottom:14px; cursor:pointer; user-select:none; }
+  .researched-line strong { color:var(--text2); font-weight:600; }
+  .research-meta { display:none; background:var(--subtle); border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-bottom:14px; font-size:12.5px; color:var(--muted); }
+  .research-meta.open { display:block; }
+
+  .ed-headline { font-size:21px; font-weight:600; letter-spacing:-.02em; line-height:1.3; margin:0 0 12px; color:var(--text); }
+  .ed-lead { font-size:16.5px; line-height:1.55; margin:0 0 16px; color:var(--text); font-weight:450; }
+  .ed-lead strong, .ed-headline strong { font-weight:700; }
+  .ed-body p { margin:0 0 13px; color:var(--text2); font-size:14.5px; line-height:1.68; }
+  .ed-body h3 { margin:20px 0 8px; font-size:15.5px; font-weight:700; color:var(--text); letter-spacing:-.01em; }
+  .ed-theme { background:var(--subtle); border:1px solid var(--line); border-radius:10px; padding:11px 14px; margin:10px 0; }
+  .ed-theme strong { display:block; margin-bottom:4px; color:var(--text); font-size:14px; }
+  .ext-actions { display:flex; flex-wrap:wrap; gap:6px; margin-top:14px; padding-top:12px; border-top:1px dashed var(--line); }
+  .ext-panel { display:none; margin-top:12px; padding:14px 16px; border-radius:12px; background:var(--subtle); border:1px solid var(--line); }
+  .ext-panel.open { display:block; }
+  .p-more { display:none; margin-top:10px; padding:11px 13px; border-radius:10px; background:var(--subtle); border:1px solid var(--line); font-size:13px; line-height:1.55; color:var(--text2); }
+  .p-more.open { display:block; }
+  .p-more .pm-sec { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:8px 0 3px; }
+  .p-more .pm-sec:first-child { margin-top:0; }
+
+  /* Inline Author Year citation pill (exact Consensus style) */
+  .cite-pill {
+    display:inline-flex; align-items:center; gap:3px; padding:1px 7px; margin:0 2px;
+    border-radius:6px; background:var(--subtle); border:1px solid var(--line);
+    color:var(--text2); font-size:12px; font-weight:600; vertical-align:baseline;
+    text-decoration:none !important; transition:all .12s; white-space:nowrap;
+  }
+  .cite-pill:hover { background:var(--accent-soft); border-color:#93c5b6; color:var(--accent); }
+  .cite-pill .chk { color:var(--ok); font-size:11px; }
+
+  /* Consensus Meter inside Left Pane */
+  .meter-box { background:var(--subtle); border:1px solid var(--line); border-radius:12px; padding:13px 15px; margin:12px 0 16px; }
+  .meter { display:flex; height:10px; border-radius:999px; overflow:hidden; margin:8px 0 7px; background:var(--line); }
+  .meter div { height:100%; }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; font-size:12.5px; font-weight:600; }
+  .stance-pills { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+  .stance-pill { border:1px solid var(--line); background:#fff; color:var(--text2); border-radius:999px; padding:3px 10px; font-size:12px; font-weight:500; }
+  .stance-pill.active { background:var(--accent-soft); border-color:#93c5b6; color:var(--accent); font-weight:600; }
+
+  /* Sticky Follow-up Composer at bottom of Left Pane */
+  .composer-wrap { padding:12px 18px 14px; border-top:1px solid var(--line); background:#fff; }
+  .composer {
+    border:1px solid var(--line-strong); border-radius:14px; padding:8px 10px 6px;
+    background:#fff; box-shadow:0 2px 10px rgba(0,0,0,.04); transition:border-color .15s;
+  }
+  .composer:focus-within { border-color:var(--accent); }
+  .composer input { width:100%; border:0; outline:none; font-size:14px; padding:4px 4px 8px; color:var(--text); }
+  .composer-bar { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .composer-bar select { border:1px solid var(--line); background:var(--subtle); color:var(--text2); border-radius:8px; padding:4px 8px; font-size:12.5px; font-weight:500; }
+
+  /* Right Pane: Results + Filters */
+  #resultsPane { display:flex; flex-direction:column; background:#fff; min-height:0; }
+  .res-head {
+    padding:10px 18px; border-bottom:1px solid var(--line); background:#fff;
+    display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+  }
+  .res-count { font-weight:700; font-size:14px; color:var(--text); margin-right:4px; }
+  .res-count span { color:var(--muted); font-weight:500; margin-left:4px; }
+  .res-head select { border:1px solid var(--line); background:var(--subtle); color:var(--text2); border-radius:8px; padding:5px 9px; font-size:12.5px; max-width:190px; }
+  .res-head .sp { flex:1; }
+  /* Multi-select checkbox dropdowns */
+  .dd { position:relative; display:inline-block; }
+  .dd-btn { border:1px solid var(--line); background:var(--subtle); color:var(--text2); border-radius:8px; padding:5px 10px; font-size:12.5px; font-weight:500; display:inline-flex; align-items:center; gap:6px; max-width:210px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .dd-btn:hover { background:var(--hover); border-color:var(--line-strong); color:var(--text); }
+  .dd-btn.filtered { background:var(--accent-soft); border-color:#bddbd1; color:var(--accent); font-weight:600; }
+  .dd-menu {
+    display:none; position:absolute; top:calc(100% + 6px); left:0; z-index:35;
+    width:260px; max-height:380px; background:#fff; border:1px solid var(--line-strong);
+    border-radius:12px; box-shadow:0 14px 38px rgba(17,24,39,.15); flex-direction:column; overflow:hidden;
+  }
+  .dd.open .dd-menu { display:flex; }
+  .dd-quick { display:flex; flex-wrap:wrap; gap:4px; padding:8px 10px; border-bottom:1px solid var(--line); background:var(--subtle); }
+  .dd-quick button { border:1px solid var(--line); background:#fff; color:var(--text2); border-radius:6px; padding:2px 7px; font-size:11px; font-weight:500; }
+  .dd-quick button:hover { border-color:var(--accent); color:var(--accent); }
+  .dd-body { overflow:auto; padding:6px 10px; font-size:13px; }
+  .dd-grp { font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:8px 0 3px; }
+  .dd-grp:first-child { margin-top:2px; }
+  .dd-body label { display:flex; align-items:center; gap:8px; padding:4px 4px; border-radius:6px; cursor:pointer; color:var(--text2); }
+  .dd-body label:hover { background:var(--subtle); color:var(--text); }
+  .dd-foot { padding:8px 10px; border-top:1px solid var(--line); background:#fff; display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .filter-drawer { display:none; padding:12px 18px; border-bottom:1px solid var(--line); background:var(--subtle); font-size:13px; }
+  .filter-drawer.open { display:block; }
+  .fd-grid { display:flex; flex-wrap:wrap; gap:12px 18px; align-items:center; }
+  .fd-grid label { display:inline-flex; align-items:center; gap:6px; color:var(--text2); font-size:12.5px; }
+  .fd-grid input[type=number] { width:68px; padding:4px 6px; border-radius:6px; border:1px solid var(--line-strong); background:#fff; font-size:12.5px; }
+  .status-line { margin-top:8px; font-size:12px; color:var(--muted); line-height:1.6; }
+
+  #resultsBody { flex:1; overflow:auto; padding:6px 20px 60px; }
+  .paper-row { padding:16px 6px; border-bottom:1px solid var(--line); display:grid; grid-template-columns:30px 1fr; gap:12px; transition:background .15s; border-radius:8px; }
+  .paper-row:target, .paper-row.flash { background:var(--accent-soft); }
+  .p-num { width:24px; height:24px; border-radius:6px; background:var(--subtle); border:1px solid var(--line); color:var(--muted); font-size:12px; font-weight:600; display:flex; align-items:center; justify-content:center; margin-top:2px; }
+  .p-title { margin:0 0 6px; font-size:15.5px; font-weight:650; line-height:1.38; color:var(--text); }
+  .p-title a { color:var(--text); text-decoration:none; }
+  .p-title a:hover { color:var(--accent); }
+  .p-takeaway { font-size:13.5px; color:var(--text2); margin:0 0 8px; line-height:1.5; }
+  .p-takeaway .kt { font-size:11px; font-weight:700; letter-spacing:.04em; color:var(--muted); text-transform:uppercase; margin-right:6px; }
+  .p-pills { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; align-items:center; }
+  .pill { display:inline-flex; align-items:center; gap:4px; font-size:12px; padding:2px 8px; border-radius:6px; border:1px solid var(--line); background:var(--subtle); color:var(--text2); font-weight:500; white-space:nowrap; }
+  .pill.q1 { background:var(--ok-soft); border-color:#a7f3d0; color:var(--ok); font-weight:700; }
+  .pill.q2 { background:var(--accent-soft); border-color:#bddbd1; color:var(--accent); font-weight:700; }
+  .pill.q3 { background:var(--warn-soft); border-color:#fde68a; color:var(--warn); font-weight:700; }
+  .pill.q4 { background:var(--bad-soft); border-color:#fecaca; color:var(--bad); font-weight:700; }
+  .pill.sinta { background:var(--purple-soft); border-color:#ddd6fe; color:var(--purple); font-weight:600; }
+  .pill.ok { background:var(--ok-soft); border-color:#a7f3d0; color:var(--ok); }
+  .pill.warn { background:var(--warn-soft); border-color:#fde68a; color:var(--warn); }
+  .pill.bad { background:var(--bad-soft); border-color:#fecaca; color:var(--bad); }
+  .pill.match { background:var(--accent-soft); border-color:#daede3; color:var(--accent); }
+  a.pill:hover { text-decoration:none; filter:brightness(.96); }
+  .p-meta-row { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; font-size:12.5px; color:var(--muted); }
+  .p-meta-left strong { color:var(--text); font-weight:600; }
+  .p-venue { display:flex; align-items:center; gap:6px; font-size:12.5px; color:var(--muted); margin-top:3px; font-style:italic; }
+  .p-actions { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:8px; font-size:12.5px; }
+  .p-actions a { color:var(--muted); padding:2px 6px; border-radius:6px; }
+  .p-actions a:hover { color:var(--accent); background:var(--subtle); text-decoration:none; }
+  .pdf-btn { display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:7px; border:1px solid var(--line); background:var(--subtle); color:var(--text2) !important; font-size:12px; font-weight:600; white-space:nowrap; }
+  .pdf-btn:hover { background:var(--hover); text-decoration:none !important; }
+  .pdf-btn.open { background:var(--ok-soft); border-color:#a7f3d0; color:var(--ok) !important; }
+  .pdf-btn.locked { background:var(--subtle); border-color:var(--line); color:var(--muted) !important; font-weight:500; }
+  mark { background:#fef08a; color:var(--text); padding:0 2px; border-radius:3px; }
+  mark.finding-hl { background:#fef3c7; color:var(--text); padding:1px 4px; border-radius:4px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .quote-snippet { border-left:2px solid var(--line-strong); padding-left:9px; margin:6px 0 8px; font-size:12.5px; color:var(--muted); font-style:italic; }
+
+  /* Table view */
+  .tablewrap { overflow:auto; border:1px solid var(--line); border-radius:10px; margin-top:10px; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th, td { border-bottom:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--subtle); color:var(--muted); font-weight:600; position:sticky; top:0; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:10px 0 4px; font-size:12px; }
+  .chip { background:var(--subtle); border:1px solid var(--line); border-radius:999px; padding:2px 9px; }
+  .chip b { cursor:pointer; margin-left:5px; color:var(--muted); }
+
+  /* ---------- Chat History Drawer (Left Slide-over) ---------- */
+  #historyBackdrop { position:fixed; inset:0; background:rgba(17,24,39,.28); z-index:40; display:none; }
+  #historyBackdrop.open { display:block; }
+  #historyRail {
+    position:fixed; top:0; left:0; width:min(310px, 88vw); height:100vh; background:#fff;
+    border-right:1px solid var(--line); z-index:45; transform:translateX(-100%); transition:transform .18s ease;
+    display:flex; flex-direction:column; box-shadow:0 12px 40px rgba(0,0,0,.14);
+  }
+  #historyRail.open { transform:none; }
+  .hr-head { padding:14px 16px; border-bottom:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; }
+  .hr-list { flex:1; overflow:auto; padding:10px; }
+  .hr-item {
+    display:flex; align-items:flex-start; justify-content:space-between; gap:8px;
+    padding:9px 11px; border-radius:9px; cursor:pointer; margin-bottom:4px; border:1px solid transparent;
+  }
+  .hr-item:hover { background:var(--subtle); }
+  .hr-item.active { background:var(--accent-soft); border-color:#bddbd1; }
+  .hr-title { font-size:13.5px; font-weight:500; color:var(--text); line-height:1.35; word-break:break-word; }
+  .hr-meta { font-size:11.5px; color:var(--muted); margin-top:2px; }
+  .hr-del { border:0; background:transparent; color:var(--muted); font-size:14px; padding:2px 5px; border-radius:5px; opacity:.5; }
+  .hr-del:hover { opacity:1; color:var(--bad); background:var(--bad-soft); }
+
+  /* ---------- Consensus-style Hover Preview Card ---------- */
+  #hoverCard {
+    position:fixed; z-index:55; width:min(520px, calc(100vw - 24px)); max-height:70vh; overflow:auto;
+    background:#fff; border:1px solid var(--line-strong); border-radius:14px; padding:16px 18px;
+    box-shadow:0 20px 55px rgba(17,24,39,.18); display:none; font-size:13px; line-height:1.55;
+  }
+  #hoverCard.show { display:block; }
+  #hoverCard h4 { margin:0 0 6px; font-size:15px; line-height:1.35; color:var(--text); }
+  #hoverCard .hc-sec { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:10px 0 4px; font-weight:700; }
+  #hoverCard .hc-abs { background:var(--subtle); border:1px solid var(--line); border-radius:8px; padding:10px 12px; max-height:210px; overflow:auto; color:var(--text2); }
+  #hoverCard .hc-src { display:grid; grid-template-columns:auto 1fr; gap:3px 10px; font-size:12.5px; background:var(--subtle); border:1px solid var(--line); border-radius:8px; padding:8px 10px; margin:0; }
+  #hoverCard .hc-src dt { color:var(--muted); } #hoverCard .hc-src dd { margin:0; word-break:break-word; color:var(--text2); }
+
+  /* ---------- Paper Chat Drawer (Right) & API Keys Modal ---------- */
+  #drawer {
+    position:fixed; top:0; right:0; width:min(460px, 100vw); height:100vh; background:#fff;
+    border-left:1px solid var(--line); transform:translateX(100%); transition:transform .2s;
+    display:flex; flex-direction:column; z-index:50; box-shadow:-12px 0 36px rgba(0,0,0,.1);
+  }
+  #drawer.open { transform:none; }
+  #drawer .hd { padding:14px 16px; border-bottom:1px solid var(--line); }
+  #msgs { flex:1; overflow:auto; padding:14px 16px; display:flex; flex-direction:column; gap:10px; background:var(--subtle); }
+  .msg { padding:10px 12px; border-radius:10px; font-size:13.5px; line-height:1.55; white-space:pre-wrap; }
+  .msg.user { background:var(--bubble); color:var(--text); align-self:flex-end; max-width:85%; }
+  .msg.ai { background:#fff; border:1px solid var(--line); color:var(--text2); }
+  #askf { display:flex; gap:6px; padding:12px; border-top:1px solid var(--line); background:#fff; }
+  #askq { flex:1; padding:9px 11px; border-radius:9px; border:1px solid var(--line-strong); font-size:13.5px; }
+
+  #cfgModal { position:fixed; inset:0; background:rgba(17,24,39,.4); z-index:60; display:none; align-items:center; justify-content:center; padding:16px; }
+  #cfgModal.open { display:flex; }
+  #cfgModal .card { width:min(480px,100%); background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; box-shadow:0 20px 60px rgba(0,0,0,.22); }
+  #cfgModal h3 { margin:0 0 6px; font-size:16.5px; }
+  #cfgModal label { display:block; margin-top:12px; font-size:12.5px; color:var(--text2); }
+  #cfgModal input { width:100%; margin-top:4px; padding:8px 10px; border-radius:8px; border:1px solid var(--line-strong); font-size:13.5px; }
+  #cfgModal .acts { display:flex; justify-content:flex-end; gap:8px; margin-top:16px; }
+
+  .muted { color:var(--muted); font-size:12.5px; }
+  .pager { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:14px 6px 8px; margin-top:8px; border-top:1px solid var(--line); }
+  .pager-info { font-size:12.5px; color:var(--muted); }
+  .err { color:var(--warn); font-size:12.5px; background:var(--warn-soft); border:1px solid #fde68a; padding:8px 11px; border-radius:8px; margin-top:10px; }
+
+  /* ---------- Search Progress Animations ---------- */
+  @keyframes spin { from { transform:rotate(0deg); } to { transform:rotate(360deg); } }
+  @keyframes shimmer { 0% { background-position:200% 0; } 100% { background-position:-200% 0; } }
+  @keyframes pulseDot { 0%,100% { opacity:1; transform:scale(1.15); } 50% { opacity:.35; transform:scale(.75); } }
+  @keyframes indet { 0% { left:-40%; } 100% { left:100%; } }
+  #topProgress { position:fixed; top:var(--bar); left:0; right:0; height:3.5px; z-index:40; overflow:hidden; display:none; background:rgba(11,98,90,.15); }
+  #topProgress.on { display:block; }
+  #topProgress::after { content:""; position:absolute; top:0; bottom:0; width:40%; background:linear-gradient(90deg, transparent, var(--accent), var(--ok), transparent); animation:indet 1.15s cubic-bezier(.4,0,.2,1) infinite; }
+  .loader-card { background:#f4faf7; border:1px solid #bddbd1; border-radius:12px; padding:15px 16px; margin-top:8px; box-shadow:0 4px 16px rgba(11,98,90,.07); }
+  .loader-head { display:flex; align-items:center; gap:10px; font-weight:600; font-size:13.5px; color:var(--text); }
+  .spinner { width:18px; height:18px; border:2.5px solid #daede3; border-top-color:var(--accent); border-radius:50%; animation:spin .7s linear infinite; flex-shrink:0; display:inline-block; }
+  .loader-bar { height:6px; border-radius:999px; background:#deeee7; overflow:hidden; margin:11px 0 4px; }
+  .loader-fill { height:100%; width:8%; border-radius:999px; background:linear-gradient(90deg, var(--accent), var(--ok)); transition:width .45s ease; }
+  .loader-steps { list-style:none; margin:10px 0 0; padding:0; display:flex; flex-direction:column; gap:7px; font-size:12.5px; }
+  .loader-steps li { display:flex; align-items:center; gap:8px; color:var(--muted); transition:color .2s; }
+  .loader-steps li.done { color:var(--ok); }
+  .loader-steps li.active { color:var(--accent); font-weight:600; }
+  .loader-steps .sdot { width:8px; height:8px; border-radius:50%; background:var(--line-strong); flex-shrink:0; }
+  .loader-steps li.done .sdot { background:var(--ok); }
+  .loader-steps li.active .sdot { background:var(--accent); animation:pulseDot .9s ease-in-out infinite; }
+  .skel-row { padding:16px 6px; border-bottom:1px solid var(--line); display:grid; grid-template-columns:30px 1fr; gap:12px; }
+  .skel { border-radius:6px; background:linear-gradient(90deg, #edf0f5 20%, #d8e1ef 50%, #edf0f5 80%); background-size:200% 100%; animation:shimmer 1.25s linear infinite; }
+  .skel-num { width:24px; height:24px; }
+  .skel-t { height:16px; width:82%; margin-bottom:10px; }
+  .skel-l { height:12px; width:94%; margin-bottom:7px; }
+  .skel-l2 { height:12px; width:68%; margin-bottom:10px; }
+  .skel-pills { display:flex; gap:6px; }
+  .skel-p { height:20px; width:86px; border-radius:999px; }
+
+  .review-bar {border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:12px 0;font-size:13px}
+  .review-bar .chips {margin:6px 0}
+  .review-fields {display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+  .review-fields input,.review-fields select {min-width:0;padding:6px;border:1px solid var(--line-strong);border-radius:7px;background:white;font:inherit;font-size:12px}
+  .review-fields input {flex:1;min-width:110px}
+  .source-quote {margin:6px 0;font-size:12px;line-height:1.5}
+  .source-quote summary {color:var(--ok);cursor:pointer}
+  .review-panel {margin-top:10px;border-top:1px solid var(--line);padding:10px 0 2px}
+  .review-panel summary {font-weight:600;cursor:pointer}
+  .review-panel label {display:block;font-size:12px;font-weight:600;margin:8px 0}
+  .review-panel input {display:block;width:100%;padding:8px 9px;border:1px solid var(--line-strong);border-radius:7px;margin-top:4px;font:inherit;font-weight:400}
+  .phrase-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:8px}
+  .compare-output {max-height:55vh;overflow:auto;line-height:1.55;overflow-wrap:anywhere}
+  .compare-row {border-top:1px solid var(--line);padding:10px 0}
+  .compare-row blockquote {margin:7px 0;padding:5px 12px;border-left:3px solid var(--ok);background:var(--subtle)}
+  .compare-row small {color:var(--muted)}
+  .pane-switch { display:none; }
+  .panel-heading { display:flex; align-items:center; gap:9px; font-size:15px; font-weight:650; margin:0; color:var(--text); }
+  #chatPane, #resultsPane, .paper-row > div, #askq { min-width:0; }
+  #chatPane .panel-heading { padding:16px 22px; border-bottom:1px solid var(--line); }
+  .panel-heading .icon { color:var(--accent); }
+  .res-count { flex:1; white-space:nowrap; }
+  .res-toolbar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:7px; width:100%; }
+  .res-toolbar .btn.sm { min-height:31px; }
+  .res-head { padding:12px 16px; gap:12px; }
+  .res-head .dd-btn, .res-head select { max-width:min(180px,32vw); min-height:31px; }
+  .res-head select { flex:1; width:100px; }
+  .res-head .dd-btn { padding:5px 8px; }
+  .res-head .dd-menu { max-height:min(380px,50dvh); }
+  #dbDd .dd-menu { left:auto; right:0; }
+  #dbDd { margin-right:auto; }
+  .filter-drawer { max-height:38dvh; overflow:auto; }
+  .review-bar { background:var(--subtle); padding:14px; }
+  .review-panel>summary { color:var(--accent); }
+  .review-bar .chips { gap:5px; margin:10px 0; }
+  .review-bar .btn.sm { padding:6px 8px; }
+  .review-bar progress { display:block; width:100%; border:0; border-radius:8px; height:5px; margin:9px 0; overflow:hidden; background:var(--line); }
+  .review-bar progress::-webkit-progress-bar { background:var(--line); }
+  .review-bar progress::-webkit-progress-value { background:var(--accent); }
+  .review-bar progress::-moz-progress-bar { background:var(--accent); }
+  #resultsBody, #chatThread, #msgs { overflow-wrap:anywhere; }
+  .paper-row { grid-template-columns:26px minmax(0,1fr); padding:20px 3px; }
+  .p-num { font-variant-numeric:tabular-nums; color:var(--accent); background:var(--accent-soft); border:none; }
+  .p-title { font-size:16px; line-height:1.46; }
+  .p-actions .ask-paper { color:var(--accent); font-weight:600; border-color:#c4ded4; background:var(--accent-soft); }
+  .ed-headline { font:normal 26px/1.25 var(--serif); letter-spacing:-.025em; }
+  .q-bubble { text-align:left; border-radius:16px 16px 3px; }
+  .q-bubble:hover { border-color:var(--line-strong); }
+  .cite-pill { color:var(--accent); white-space:normal; }
+  .cs-main span { display:block; }
+  .cs-main { border:0; text-align:left; background:none; padding:0; }
+  .cs-item:focus-within .cs-acts { display:flex; }
+  .cs-item.active { border-color:#c4ded4; }
+  #drawer, #historyRail { height:100dvh; }
+  #drawer:not(.open), #historyRail:not(.open) { visibility:hidden; }
+  #drawer .hd { max-height:40dvh; overflow:auto; }
+  #drawer .hd .panel-heading { justify-content:space-between; margin-bottom:10px; }
+  #dTitle { font:normal 20px/1.26 var(--serif); }
+  #msgs { padding:18px 16px; }
+  .msg { font-size:14px; padding:12px 14px; overflow-wrap:anywhere; }
+  .msg.ai { border-radius:3px 13px 13px; }
+  .msg.user { border-radius:13px 13px 3px; }
+  .msg summary { cursor:pointer; color:var(--accent); font-weight:600; }
+  .msg details { margin-top:12px; border-top:1px solid var(--line); padding-top:10px; }
+  .msg .quote-snippet { border-color:var(--accent); color:var(--text2); }
+  .msg .quote-ref { padding:2px 4px; border:0; background:var(--accent-soft); color:var(--accent); font-weight:600; border-radius:4px; }
+  .msg .quote-snippet:focus { background:var(--accent-soft); }
+  #cfgModal .card { max-height:90dvh; overflow:auto; }
+  @media (hover:none) {
+    .cs-acts { display:flex; }
+    .cs-icon { padding:8px; }
+    .home-sub span { display:none; }
+    #hoverCard.show { display:none; }
+  }
+  @media (min-width:961px) and (max-width:1180px) {
+    #shell { grid-template-columns:204px minmax(0,1fr); }
+    #chatThread { padding:20px 16px; }
+    .composer-wrap { padding:12px; }
+  }
+  @media (max-width:960px) {
+    :root { --bar:56px; }
+    .topbar { padding:0 16px; }
+    .pane-switch { display:flex; height:44px; border-bottom:1px solid var(--line); }
+    body.landing .pane-switch, #convSidebar { display:none; }
+    .pane-switch button { flex:1; background:white; border:0; color:var(--muted); font-size:14px; font-weight:600; }
+    .pane-switch button[aria-pressed=true] { color:var(--accent); box-shadow:inset 0 -3px var(--accent); }
+    #shell, body.sidebar-collapsed #shell { grid-template-columns:100%; height:calc(100vh - var(--bar) - 44px); height:calc(100dvh - var(--bar) - 44px); }
+    #workspace { grid-template-columns:100%; grid-template-rows:100%; }
+    #chatPane { border:0; }
+    #chatPane .panel-heading, body.view-papers #chatPane, body:not(.view-papers) #resultsPane { display:none; }
+    .intro { margin-bottom:22px; }
+    .modes { gap:4px; }
+    .mode-btn { padding:9px 11px; }
+    .composer input, #askq, .review-bar input, .review-fields input, #cfgModal input { font-size:16px; }
+    #askf, .composer-wrap { padding-bottom:max(12px,env(safe-area-inset-bottom)); }
+    #resultsBody, #chatThread { padding:16px; }
+    .res-toolbar .btn.sm, .res-head select, .res-head .dd-btn { min-height:36px; }
+  }
+  @media (max-width:680px) {
+    .topbar { padding:0 12px; }
+    .tb-right { gap:4px; }
+    .tb-right button > span { display:none; }
+    .tb-right .btn.sm { min-height:36px; padding:8px; }
+    .brand { font-size:16px; gap:7px; }
+    .brand svg { width:29px; height:29px; }
+    #landing { padding:32px 16px 48px; align-items:flex-start; }
+    #landing h1 { font-size:clamp(36px,8.5vw,47px); }
+    .paper-art { display:none; }
+    .intro p { font-size:15px; margin-top:10px; }
+    .modes { display:grid; grid-template-columns:1fr 1fr; gap:5px; }
+    .mode-btn { font-size:13px; background:white; border-color:var(--line); padding:10px 4px; gap:6px; }
+    .mode-btn .icon { width:16px; height:16px; }
+    .hero-form { padding:14px; border-radius:15px; }
+    .hero-form input { font-size:16px; }
+    .form-foot { font-size:12px; margin-top:14px; }
+    .hero-form button { padding:10px 12px; gap:7px; }
+    .home-sub { margin:28px 0 10px; }
+    .examples { grid-template-columns:1fr; gap:7px; }
+    .ex-chip { font-size:13px; padding:12px; }
+    .res-head { padding:9px 12px; gap:8px; }
+    .res-head .dd-btn, .res-head select { max-width:none; width:100%; }
+    .res-head .dd, .res-head select { flex:1 1 40%; min-width:0; }
+    .res-head .dd-menu { max-width:calc(100vw - 24px); }
+    .res-toolbar { gap:5px; }
+    .res-toolbar .btn.sm { padding:5px 7px; }
+    .res-toolbar .view-label { display:none; }
+    .review-bar { margin:2px 0 6px; padding:11px; }
+    #resultsBody { padding:10px 12px 24px; }
+    .paper-row { gap:7px; }
+    .pager { gap:6px; padding-inline:0; }
+    .pager-info { font-size:12px; text-align:center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+  }
+</style>
+</head>
+<body class="landing">
+
+<header class="topbar">
+  <button type="button" class="brand" id="brand" title="New search">
+    <svg viewBox="0 0 36 36" width="34" height="34" fill="none" aria-hidden="true">
+      <rect width="36" height="36" rx="10" fill="#0b625a"/>
+      <path d="M9 9v19l8-4V12zM27 9v19l-8-4V12z" fill="#fffef5"/>
+      <circle cx="25" cy="10" r="4.2" stroke="#0b625a" stroke-width="2" fill="#f3ac72"/>
+    </svg>Reference Finder
+  </button>
+  <div class="tb-right">
+    <button type="button" class="btn sm" id="openHistory" aria-label="Search history" title="Search history">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v5h5M3.5 10a9 9 0 1 1 1 7M12 7v5l3 2"/></svg>
+      <span>History <span id="chatCount" class="muted"></span></span>
+    </button>
+    <button type="button" class="btn sm" id="openCfg" aria-label="API settings" title="API settings">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h5m6 0h5M4 17h9m6 0h1"/><circle cx="12" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></svg>
+      <span>Settings</span>
+    </button>
+    <button type="button" class="btn sm primary" id="newChatBtn" aria-label="New search" title="New search">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+      <span>New search</span>
+    </button>
+  </div>
+</header>
+<div id="topProgress"></div>
+
+<main id="landing">
+  <div class="home">
+    <div class="intro">
+      <div>
+        <h1>Explore the <em>literature.</em></h1>
+        <p>Find papers, compare findings and trace answers to the original passages.</p>
+      </div>
+      <svg class="paper-art" viewBox="0 0 242 145" fill="none" aria-hidden="true">
+        <circle cx="128" cy="74" r="63" fill="#dfeee7"/>
+        <ellipse cx="127" cy="77" rx="112" ry="41" transform="rotate(-19 127 77)" stroke="#659e94" stroke-dasharray="3 4"/>
+        <path d="M20 49h12m-6-6v12m187 56h10m-5-5v10" stroke="#33746c" stroke-width="1.7"/>
+        <circle cx="39" cy="122" r="4" fill="#d06f3b"/><circle cx="210" cy="24" r="5" fill="#12655c"/>
+        <g stroke="#184a46" stroke-width="1.7" stroke-linejoin="round">
+          <g transform="rotate(-16 91 79)">
+            <rect x="57" y="26" width="77" height="99" fill="#77b3a6" rx="4"/>
+            <path d="M67 41h40M67 48h28m-28 10h20" stroke-linecap="round"/>
+          </g>
+          <g transform="rotate(9 131 71)">
+            <rect x="92" y="19" width="86" height="113" fill="#1a695f" rx="4"/>
+            <rect x="88" y="15" width="86" height="113" fill="#fffef8" rx="4"/>
+            <path d="M100 29h41M100 36h26" stroke-linecap="round" stroke-width="3"/>
+            <path d="M100 47h62m-62 7h50m-50 48h62m-62 7h42" stroke="#7ba19a"/>
+            <path d="M101 63v29h59" stroke="#7ba19a"/>
+            <path d="m106 84 14-8 12 4 17-13" stroke="#0b625a" stroke-width="2.3"/>
+            <circle cx="120" cy="76" r="2.5" fill="#0b625a"/><circle cx="132" cy="80" r="2.5" fill="#0b625a"/>
+            <circle cx="149" cy="67" r="4.5" fill="#f3ac72"/>
+          </g>
+          <path d="m170 89 27 23q4 4 8 0t-1-8l-28-22" fill="#ef9860"/>
+          <circle cx="154" cy="70" r="27" fill="#cff1ea" fill-opacity=".25" stroke-width="4"/>
+        </g>
+      </svg>
+    </div>
+    <div class="modes" role="group" aria-label="Search mode">
+      <button type="button" class="mode-btn active" data-mode="references" aria-pressed="true">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16M8 4v16m4-14 2 14m1-16 5 15"/></svg>Find papers
+      </button>
+      <button type="button" class="mode-btn" data-mode="stance" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-5 0h10M4 6h16M5 6l-3 8h6zm14 0-3 8h6z"/></svg>Check a claim
+      </button>
+      <button type="button" class="mode-btn" data-mode="explain" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg>Explain
+      </button>
+      <button type="button" class="mode-btn" data-mode="deep" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8zm-10 9 10 5 10-5m-20 4 10 5 10-5"/></svg>Deep research
+      </button>
+    </div>
+    <form class="hero-form" id="heroForm">
+      <div class="query-line">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="heroInput" type="text" aria-label="Research question or topic" aria-describedby="modeHint" required minlength="3" autocomplete="off" />
+      </div>
+      <div class="form-foot">
+        <span id="modeHint" aria-live="polite"></span>
+        <button id="heroGo" type="submit" class="btn primary"><span id="heroAction">Search</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </form>
+    <div class="home-sub"><h2>Try a question</h2><span>Press <kbd>/</kbd> to search</span></div>
+    <div class="examples">
+      <button type="button" class="ex-chip" data-mode="references">Pendidikan karakter di sekolah dasar Indonesia</button>
+      <button type="button" class="ex-chip" data-mode="stance">Does ESG improve financial performance?</button>
+      <button type="button" class="ex-chip" data-mode="explain">How does mindfulness reduce stress?</button>
+      <button type="button" class="ex-chip" data-mode="deep">How do microplastics affect soil microbes?</button>
+    </div>
+  </div>
+</main>
+<nav class="pane-switch" aria-label="Research workspace">
+  <button type="button" id="navAnswer" aria-controls="chatPane" aria-pressed="true">Synthesis</button>
+  <button type="button" id="navPapers" aria-controls="resultsPane" aria-pressed="false">Papers <span id="mobileCount"></span></button>
+</nav>
+
+<!-- App Shell: Persistent Conversations Sidebar + Split-pane Workspace -->
+<div id="shell">
+  <aside id="convSidebar" aria-label="Conversations">
+    <div class="cs-top">
+      <button type="button" class="btn primary sm" style="width:100%;justify-content:center" id="csNew">+ New conversation</button>
+      <input id="csSearch" aria-label="Search conversations" class="cs-search" type="search" placeholder="Search conversations…" autocomplete="off" />
+    </div>
+    <div class="cs-list" id="csList"></div>
+  </aside>
+
+  <!-- Consensus.ai-style split-pane results + chat workspace -->
+  <div id="workspace">
+  <!-- Left Column: Research Chat & Synthesis -->
+  <section id="chatPane" aria-label="Research synthesis">
+    <h2 class="panel-heading">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v13H9l-5 4zM8 9h8m-8 4h5"/></svg>
+      Synthesis
+    </h2>
+    <div id="chatThread"></div>
+    <div class="composer-wrap">
+      <form class="composer" id="followForm">
+        <input id="followInput" aria-label="Follow-up question" type="text" placeholder="Ask a follow-up question in this chat…" required minlength="3" autocomplete="off" />
+        <div class="composer-bar">
+          <select id="followMode" aria-label="Search mode">
+            <option value="stance">Check a claim</option>
+            <option value="references" selected>Find papers</option>
+            <option value="explain">Explanation</option>
+            <option value="deep">Deep Research</option>
+          </select>
+          <button type="submit" id="followGo" class="btn primary sm">Ask ↗</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Right Column: Verified Results + Filters -->
+  <section id="resultsPane" aria-label="Search results">
+    <div class="res-head">
+      <div class="res-toolbar">
+        <div class="res-count panel-heading" role="status">Papers <span id="resTotal">0</span></div>
+        <button type="button" class="btn sm" id="toggleFilters" aria-expanded="false" aria-controls="filterDrawer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>Filters
+        </button>
+        <button type="button" class="btn sm active" id="vCards" aria-label="Card view" title="Card view">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v6H4zm0 10h16v6H4z"/></svg><span class="view-label">Cards</span>
+        </button>
+        <button type="button" class="btn sm" id="vTable" aria-label="Table view" title="Table view">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 10h18M3 15h18M10 4v16"/></svg><span class="view-label">Table</span>
+        </button>
+      </div>
+      <div class="dd" id="indexDd">
+        <button type="button" class="dd-btn" id="indexDdBtn">Index: All ▾</button>
+        <div class="dd-menu">
+          <div class="dd-quick">
+            <button type="button" onclick="setIndexPreset('all')">All</button>
+            <button type="button" onclick="setIndexPreset('q12')">Q1–Q2</button>
+            <button type="button" onclick="setIndexPreset('t1')">Tier 1</button>
+            <button type="button" onclick="setIndexPreset('sinta')">SINTA</button>
+            <button type="button" onclick="setIndexPreset('none')">Clear</button>
+          </div>
+          <div class="dd-body">
+            <div class="dd-grp">Tier 1 · Scopus / WoS</div>
+            <label><input type="checkbox" class="ix-cb" value="scopus:Q1" checked> Scopus Q1</label>
+            <label><input type="checkbox" class="ix-cb" value="scopus:Q2" checked> Scopus Q2</label>
+            <label><input type="checkbox" class="ix-cb" value="scopus:Q3" checked> Scopus Q3</label>
+            <label><input type="checkbox" class="ix-cb" value="scopus:Q4" checked> Scopus Q4</label>
+            <label><input type="checkbox" class="ix-cb" value="scopus:unranked" checked> Scopus (no quartile)</label>
+            <label><input type="checkbox" class="ix-cb" value="wos" checked> Web of Science</label>
+            <div class="dd-grp">Tier 2 · International</div>
+            <label><input type="checkbox" class="ix-cb" value="doaj" checked> DOAJ</label>
+            <div class="dd-grp">Tier 3 · National (SINTA)</div>
+            <label><input type="checkbox" class="ix-cb" value="sinta:1" checked> SINTA 1</label>
+            <label><input type="checkbox" class="ix-cb" value="sinta:2" checked> SINTA 2</label>
+            <label><input type="checkbox" class="ix-cb" value="sinta:3" checked> SINTA 3</label>
+            <label><input type="checkbox" class="ix-cb" value="sinta:4" checked> SINTA 4</label>
+            <label><input type="checkbox" class="ix-cb" value="sinta:5" checked> SINTA 5</label>
+            <label><input type="checkbox" class="ix-cb" value="sinta:6" checked> SINTA 6</label>
+            <div class="dd-grp">Tier 4</div>
+            <label><input type="checkbox" class="ix-cb" value="none" checked> Not indexed</label>
+          </div>
+          <div class="dd-foot">
+            <span class="muted" id="ixSelCount">All selected</span>
+            <button type="button" class="btn primary sm" onclick="applyDdFilters()">Apply filter</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dd" id="dbDd">
+        <button type="button" class="dd-btn" id="dbDdBtn">Databases: All ▾</button>
+        <div class="dd-menu" style="width:230px">
+          <div class="dd-quick">
+            <button type="button" onclick="setDbAll(true)">Select all</button>
+            <button type="button" onclick="setDbAll(false)">Clear</button>
+          </div>
+          <div class="dd-body">
+            <div class="dd-grp">Scholarly Databases</div>
+            <label><input type="checkbox" class="db-cb" value="openalex" checked> OpenAlex</label>
+            <label><input type="checkbox" class="db-cb" value="crossref" checked> Crossref</label>
+            <label><input type="checkbox" class="db-cb" value="s2" checked> Semantic Scholar</label>
+            <label><input type="checkbox" class="db-cb" value="scholar" checked> Google Scholar (SerpApi)</label>
+          </div>
+          <div class="dd-foot">
+            <span class="muted" id="dbSelCount">All 4</span>
+            <button type="button" class="btn primary sm" onclick="applyDdFilters()">Apply filter</button>
+          </div>
+        </div>
+      </div>
+      <select id="accessFilter" title="Filter by Open Access / PDF / Scopus availability">
+        <option value="all">All access</option>
+        <option value="pdf_only">Open access / PDF</option>
+        <option value="scopus_pdf">Scopus + open access / PDF</option>
+      </select>
+      <select id="sortSel" title="Sort papers">
+        <option value="rank">Sort: Ranked</option>
+        <option value="relevance">Sort: Relevance</option>
+        <option value="citations">Sort: Citations</option>
+        <option value="year">Sort: Newest</option>
+      </select>
+    </div>
+
+    <div class="filter-drawer" id="filterDrawer">
+      <div class="fd-grid">
+        <label>Year <input id="y1" type="number" placeholder="from"> – <input id="y2" type="number" placeholder="to"></label>
+        <label><input id="verified" type="checkbox" checked> Verified DOIs only</label>
+        <label><input id="oa" type="checkbox"> Open access only</label>
+        <label>Max <input id="max" type="number" value="100" min="1" max="250" style="width:62px"></label>
+        <button type="button" class="btn sm" id="applyFilters">Apply</button>
+        <button type="button" class="btn sm" id="reloadIdx">Refresh rankings</button>
+        <button type="button" class="btn sm" onclick="exportCSV()">CSV</button>
+        <button type="button" class="btn sm" onclick="exportBib()">BibTeX</button>
+        <button type="button" class="btn sm" onclick="exportRIS()">RIS</button>
+      </div>
+      <div id="status" class="status-line">Loading ranking status…</div>
+    </div>
+
+    <div id="resultsBody"></div>
+  </section>
+  </div>
+</div>
+
+<!-- Saved Chat History Slide-over (used on landing screen / mobile) -->
+<div id="historyBackdrop"></div>
+<aside id="historyRail" aria-label="Saved research chats">
+  <div class="hr-head">
+    <strong>Research Chats</strong>
+    <div style="display:flex;gap:6px">
+      <button type="button" class="btn sm primary" id="hrNew">+ New</button>
+      <button type="button" class="btn sm" id="hrClose" aria-label="Close history">✕</button>
+    </div>
+  </div>
+  <div class="hr-list" id="hrList"></div>
+</aside>
+
+<!-- Consensus-style Hover Preview Card -->
+<div id="hoverCard" role="dialog" aria-label="Paper preview"></div>
+
+<!-- API Keys Modal -->
+<div id="cfgModal" role="dialog" aria-label="API Keys">
+  <div class="card">
+    <h3>API settings</h3>
+    <div class="muted">Keys are stored in the local .env file. Leave fields blank to keep existing values.</div>
+    <form id="cfgForm">
+      <label>ChatGPT / OpenAI API Key — <strong>fluent Paper Chat &amp; Deep Research</strong> (<a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">get key ↗</a>)
+        <input id="kOpenai" type="password" placeholder="sk-... (Paste OPENAI_API_KEY)" autocomplete="off">
+      </label>
+      <label>ChatGPT Model
+        <select id="kOpenaiModel" style="width:100%;margin-top:4px;padding:8px 10px;border-radius:8px;border:1px solid var(--line-strong);background:#fff;font-size:13.5px">
+          <option value="gpt-4o-mini">gpt-4o-mini (Fast &amp; low cost)</option>
+          <option value="gpt-4.1-mini">gpt-4.1-mini</option>
+          <option value="gpt-4o">gpt-4o (Highest quality)</option>
+          <option value="gpt-4.1">gpt-4.1</option>
+        </select>
+      </label>
+      <label>Elsevier API Key — <strong>live Scopus Q1–Q4 &amp; SJR</strong> (<a href="https://dev.elsevier.com/apikey/manage" target="_blank" rel="noopener">get free key ↗</a>)
+        <input id="kElsevier" type="password" placeholder="Paste ELSEVIER_API_KEY" autocomplete="off">
+      </label>
+      <label>Gemini API Key (optional — Built-in Reference AI is active by default, no key needed)
+        <input id="kGemini" type="password" placeholder="Optional GEMINI_API_KEY" autocomplete="off">
+      </label>
+      <label>Web of Science Starter API Key (<a href="https://developer.clarivate.com" target="_blank" rel="noopener">Clarivate ↗</a>)
+        <input id="kWos" type="password" placeholder="Paste WOS_API_KEY" autocomplete="off">
+      </label>
+      <label>SerpApi Key — Google Scholar search (<a href="https://serpapi.com" target="_blank" rel="noopener">SerpApi ↗</a>)
+        <input id="kSerp" type="password" placeholder="Paste SERPAPI_KEY" autocomplete="off">
+      </label>
+      <label>Your Email — higher OpenAlex &amp; Crossref rate limits
+        <input id="kEmail" type="email" placeholder="you@university.edu">
+      </label>
+      <div id="cfgMsg" class="muted" style="margin-top:8px"></div>
+      <div class="acts">
+        <button type="button" class="btn sm" id="closeCfg">Cancel</button>
+        <button type="submit" class="btn primary sm">Save &amp; refresh</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- SciSpace-style Paper Chat Drawer -->
+<aside id="drawer" aria-label="Ask this paper">
+  <div class="hd">
+    <div class="panel-heading">Ask this paper<button class="btn sm" id="dClose" aria-label="Close paper chat">✕</button></div>
+    <div id="dTitle"></div>
+    <div id="dSrc" class="muted" style="margin-top:4px"></div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">
+      <button class="btn sm qp">Summarize this paper</button>
+      <button class="btn sm qp">What methods were used?</button>
+      <button class="btn sm qp">Key findings?</button>
+      <button class="btn sm qp">Limitations?</button>
+      <button class="btn sm qp">Explain simply</button>
+    </div>
+  </div>
+  <div id="msgs" role="log" aria-live="polite"></div>
+  <form id="askf"><input id="askq" aria-label="Question about this paper" placeholder="Ask about this paper…" autocomplete="off"><button class="btn primary sm">Ask</button></form>
+</aside>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const CHATS_KEY = "ref_finder_chats_v1";
+const PREFS_KEY = "ref_finder_prefs_v1";
+const MODE_UI = {
+  references: { ph: "Enter a research topic or question", btn: "Search", label: "Find papers",
+    hint: "Search scholarly sources and inspect matching papers." },
+  stance: { ph: "Does remote work improve productivity?", btn: "Check", label: "Check a claim",
+    hint: "Compare supporting, mixed and contrary findings." },
+  explain: { ph: "How does a heat pump work?", btn: "Explain", label: "Explain",
+    hint: "Follow the explanation back to cited studies." },
+  deep: { ph: "Which factors affect student retention?", btn: "Research", label: "Deep research",
+    hint: "Explore recurring themes, disagreements and gaps." },
+};
+const STOPWORDS = new Set(["the","and","for","with","from","that","this","into","over","under","about","between","their","there","what","which","when","where","does","have","has","had","are","was","were","will","can","how","why","who","not","but","its","our","your","dan","yang","pada","untuk","dengan","dari","atau","dalam","oleh","sebagai","adalah","ini","itu","tidak","ada","akan","juga","bagi","bisa","dapat"]);
+const STANCE = { yes:["Agrees","ok"], possibly:["Possibly / Mixed","warn"], no:["Contrary or null","bad"] };
+
+const state = {
+  chats: [],            // [{id, title, createdAt, updatedAt, turns:[{question, mode, data, stanceFilter}]}]
+  activeChatId: null,
+  activeTurnIdx: 0,
+  mode: "references",
+  view: "cards",
+  sort: "rank",
+  page: 1,
+  pageSize: 10,
+  columns: ["Study type","Population / sample","Methods","Key findings"],
+  chat: null,           // paper-chat drawer state
+};
+
+// ---------- Persistence ----------
+function saveAll() {
+  try {
+    // Keep up to 25 most recent chats to stay well inside localStorage limits
+    const trimmed = state.chats.slice(0, 25);
+    localStorage.setItem(CHATS_KEY, JSON.stringify({ chats: trimmed, activeChatId: state.activeChatId, activeTurnIdx: state.activeTurnIdx }));
+    localStorage.setItem(PREFS_KEY, JSON.stringify({
+      mode: state.mode, view: state.view, sort: state.sort, page: state.page, columns: state.columns,
+      indexFilters: filters(), dbFilters: databases(), accessFilter: $("accessFilter").value,
+      y1: $("y1").value, y2: $("y2").value, verified: $("verified").checked,
+      oa: $("oa").checked, max: $("max").value,
+    }));
+  } catch {}
+  renderHistory();
+}
+
+function loadAll() {
+  try {
+    const p = JSON.parse(localStorage.getItem(PREFS_KEY) || "null");
+    if (p) {
+      if (p.mode) setMode(p.mode, false);
+      if (p.view) state.view = p.view;
+      if (p.sort) { state.sort = p.sort; $("sortSel").value = p.sort; }
+      if (p.page) state.page = Math.max(1, +p.page || 1);
+      if (Array.isArray(p.columns) && p.columns.length) state.columns = p.columns;
+      if (Array.isArray(p.indexFilters) && p.indexFilters.length) {
+        const s = new Set(p.indexFilters);
+        document.querySelectorAll(".ix-cb").forEach(cb => cb.checked = s.has(cb.value));
+      }
+      if (Array.isArray(p.dbFilters) && p.dbFilters.length) {
+        const s = new Set(p.dbFilters);
+        document.querySelectorAll(".db-cb").forEach(cb => cb.checked = s.has(cb.value));
+      }
+      updateDdLabels();
+      if (p.accessFilter) $("accessFilter").value = p.accessFilter;
+      if (p.y1 != null) $("y1").value = p.y1;
+      if (p.y2 != null) $("y2").value = p.y2;
+      if (typeof p.verified === "boolean") $("verified").checked = p.verified;
+      if (typeof p.oa === "boolean") $("oa").checked = p.oa;
+      if (p.max != null && +p.max > 20) $("max").value = p.max;
+    }
+    const c = JSON.parse(localStorage.getItem(CHATS_KEY) || "null");
+    if (c && Array.isArray(c.chats)) {
+      state.chats = c.chats;
+      if (c.activeChatId && state.chats.some(x => x.id === c.activeChatId)) {
+        state.activeChatId = c.activeChatId;
+        state.activeTurnIdx = c.activeTurnIdx || 0;
+        openChatSession(state.activeChatId, state.activeTurnIdx, false);
+      }
+    }
+  } catch {}
+  renderHistory();
+}
+
+const activeChat = () => state.chats.find(c => c.id === state.activeChatId) || null;
+const activeTurn = () => {
+  const c = activeChat();
+  if (!c || !c.turns.length) return null;
+  const i = Math.min(state.activeTurnIdx, c.turns.length - 1);
+  return c.turns[i];
+};
+
+// ---------- Mode & Navigation ----------
+function setMode(m, persist=true) {
+  state.mode = MODE_UI[m] ? m : "references";
+  document.querySelectorAll(".mode-btn").forEach(b => {
+    const active = b.dataset.mode === state.mode;
+    b.classList.toggle("active", active);
+    b.setAttribute("aria-pressed", String(active));
+  });
+  const mode = MODE_UI[state.mode];
+  $("heroInput").placeholder = mode.ph;
+  $("heroAction").textContent = mode.btn;
+  $("modeHint").textContent = mode.hint;
+  $("followMode").value = state.mode;
+  if (persist) saveAll();
+}
+document.querySelectorAll(".mode-btn").forEach(b => b.onclick = () => setMode(b.dataset.mode));
+$("followMode").onchange = (e) => setMode(e.target.value);
+
+function showPane(papers) {
+  document.body.classList.toggle("view-papers", papers);
+  $("navAnswer").setAttribute("aria-pressed", String(!papers));
+  $("navPapers").setAttribute("aria-pressed", String(papers));
+  closeDropdowns();
+}
+$("navAnswer").onclick = () => showPane(false);
+$("navPapers").onclick = () => showPane(true);
+
+function goHome() {
+  closePaperChat();
+  state.activeChatId = null;
+  state.activeTurnIdx = 0;
+  document.body.classList.add("landing");
+  $("heroInput").value = "";
+  saveAll();
+  $("heroInput").focus();
+}
+$("brand").onclick = goHome;
+$("newChatBtn").onclick = goHome;
+$("hrNew").onclick = () => { closeHistory(); goHome(); };
+
+function openHistory() { closePaperChat(); $("historyRail").classList.add("open"); $("historyBackdrop").classList.add("open"); $("hrClose").focus(); }
+function closeHistory() { $("historyRail").classList.remove("open"); $("historyBackdrop").classList.remove("open"); }
+$("openHistory").onclick = () => {
+  if (document.body.classList.contains("landing") || window.innerWidth <= 960) {
+    openHistory();
+  } else {
+    document.body.classList.toggle("sidebar-collapsed");
+  }
+};
+$("csNew").onclick = goHome;
+$("csSearch").oninput = () => renderHistory();
+$("hrClose").onclick = closeHistory;
+$("historyBackdrop").onclick = closeHistory;
+
+function dateBucket(ts) {
+  const now = new Date(), d = new Date(ts || Date.now());
+  const startToday = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  const day = 86400000;
+  if (d.getTime() >= startToday) return "Today";
+  if (d.getTime() >= startToday - day) return "Yesterday";
+  if (d.getTime() >= startToday - 7 * day) return "Previous 7 Days";
+  return "Older";
+}
+
+function pinChat(id) {
+  const c = state.chats.find(x => x.id === id);
+  if (!c) return;
+  c.pinned = !c.pinned;
+  saveAll();
+}
+
+function renameChat(id) {
+  const c = state.chats.find(x => x.id === id);
+  if (!c) return;
+  const next = prompt("Rename conversation:", c.title);
+  if (next && next.trim()) {
+    c.title = next.trim();
+    saveAll();
+  }
+}
+
+function renderHistory() {
+  $("chatCount").textContent = state.chats.length ? `(${state.chats.length})` : "";
+  const q = ($("csSearch")?.value || "").trim().toLowerCase();
+  const filtered = q ? state.chats.filter(c => c.title.toLowerCase().includes(q) || c.turns.some(t => t.question.toLowerCase().includes(q))) : state.chats;
+
+  const emptyHtml = `<div class="muted" style="padding:16px;text-align:center">${q ? "No matching conversations." : "No saved conversations yet. Start a search to create one."}</div>`;
+  if (!filtered.length) {
+    $("csList").innerHTML = emptyHtml;
+    $("hrList").innerHTML = emptyHtml;
+    return;
+  }
+
+  const groups = { Pinned: [], Today: [], Yesterday: [], "Previous 7 Days": [], Older: [] };
+  for (const c of filtered) {
+    if (c.pinned) groups.Pinned.push(c);
+    else groups[dateBucket(c.updatedAt || c.createdAt)].push(c);
+  }
+
+  let html = "";
+  for (const [label, list] of Object.entries(groups)) {
+    if (!list.length) continue;
+    html += `<div class="cs-group">${label}</div>`;
+    html += list.map(c => {
+      const m = c.turns.at(-1)?.mode || "references";
+      const nPapers = c.turns.at(-1)?.data?.papers?.length || 0;
+      return `<div class="cs-item ${c.id === state.activeChatId ? "active" : ""}" onclick="openChatSession('${c.id}')">
+        <button class="cs-main" type="button">
+          <span class="cs-title" title="${esc(c.title)}">${esc(c.title)}</span>
+          <span class="cs-meta">${esc(MODE_UI[m]?.label)} · ${nPapers} papers</span>
+        </button>
+        <div class="cs-acts">
+          <button type="button" class="cs-icon ${c.pinned ? "pinned" : ""}" title="${c.pinned ? "Unpin" : "Pin"}" onclick="event.stopPropagation();pinChat('${c.id}')">⌖</button>
+          <button type="button" class="cs-icon" title="Rename" onclick="event.stopPropagation();renameChat('${c.id}')">✎</button>
+          <button type="button" class="cs-icon del" title="Delete" onclick="event.stopPropagation();deleteChat('${c.id}')">✕</button>
+        </div>
+      </div>`;
+    }).join("");
+  }
+  $("csList").innerHTML = html;
+  $("hrList").innerHTML = html;
+}
+
+function openChatSession(id, turnIdx=null, persist=true) {
+  closePaperChat();
+  showPane(false);
+  const c = state.chats.find(x => x.id === id);
+  if (!c) return;
+  state.activeChatId = id;
+  state.activeTurnIdx = turnIdx != null ? Math.min(turnIdx, c.turns.length - 1) : c.turns.length - 1;
+  document.body.classList.remove("landing");
+  closeHistory();
+  if (persist) saveAll();
+  renderWorkspace();
+}
+
+function deleteChat(id) {
+  state.chats = state.chats.filter(c => c.id !== id);
+  if (state.activeChatId === id) {
+    state.activeChatId = null;
+    document.body.classList.add("landing");
+  }
+  saveAll();
+}
+
+// ---------- Keyword matching & Author-Year citations ----------
+function queryTerms(topicStr) {
+  const raw = (topicStr || "").toLowerCase();
+  const words = raw.match(/[\p{L}\p{N}]{3,}/gu) || [];
+  const filtered = [...new Set(words.filter(w => !STOPWORDS.has(w)))];
+  return filtered.length ? filtered : [...new Set(words)];
+}
+function highlightFindings(abstract, p, topicStr) {
+  if (!abstract) return "";
+  let targets = (p.ai?.matched_findings || []).filter(Boolean);
+  if (!targets.length && p.ai?.stance_quote) targets = [p.ai.stance_quote];
+  if (!targets.length) {
+    const f = matchInfo(p, topicStr).findingSnippet;
+    if (f) targets = [f];
+  }
+  let out = esc(abstract);
+  for (const t of targets) {
+    const et = esc(t.trim());
+    if (et.length >= 20 && out.includes(et)) {
+      out = out.replace(et, `<mark class="finding-hl">${et}</mark>`);
+    }
+  }
+  return out;
+}
+
+const FINDING_CUE_RE = /\b(results?\s+(show|indicate|reveal|demonstrate|suggest|confirm|found)|findings?\s+(show|indicate|reveal|demonstrate|suggest|confirm)|we\s+find|this\s+study\s+found|conclude|significantly|positively|negatively|no\s+significant|effective|beneficial|associated\s+with|hasil|menunjukkan|berpengaruh|disimpulkan|resultados|muestran|indican|r[eé]sultats|montrent|ergebnisse|zeigen|signifikant)\b|结果表明|研究发现|显著|結果から|أظهرت\s+النتائج/i;
+const LANG_NAMES = { id:"Indonesian", ms:"Malay", es:"Spanish", fr:"French", de:"German", pt:"Portuguese", zh:"Chinese", ja:"Japanese", ko:"Korean", ar:"Arabic", ru:"Russian", nl:"Dutch", it:"Italian", tr:"Turkish" };
+
+function matchInfo(p, topicStr) {
+  const terms = queryTerms(topicStr);
+  if (!terms.length) return { parts:[], hits:[], terms:[], findingSnippet:"" };
+  const fields = [["Title", p.title||""], ["Abstract", p.abstract||""], ["Journal", p.venue||""], ["Authors", (p.authors||[]).join(" ")]];
+  const parts = [], hitSet = new Set();
+  for (const [label, val] of fields) {
+    const low = val.toLowerCase();
+    const matched = terms.filter(t => low.includes(t));
+    if (matched.length) { parts.push({ label, terms: matched }); matched.forEach(t => hitSet.add(t)); }
+  }
+  let findingSnippet = "";
+  if (p.abstract) {
+    const sents = p.abstract.split(/(?<=[.!?])\s+/);
+    const scored = sents.map(s => {
+      const n = terms.filter(t => s.toLowerCase().includes(t)).length;
+      const isFinding = FINDING_CUE_RE.test(s);
+      return { s, sc: isFinding && n > 0 ? n + 5 : 0 };
+    }).filter(x => x.sc > 0).sort((a,b) => b.sc - a.sc);
+    if (scored.length) findingSnippet = scored[0].s;
+  }
+  return { parts, hits:[...hitSet], terms, findingSnippet };
+}
+function shortCite(p) {
+  const first = (p.authors && p.authors[0]) ? p.authors[0].trim().split(/\s+/).at(-1) : p.id;
+  return `${first}${p.year ? " " + p.year : ""}`;
+}
+function linkCites(text, papers, turnIdx) {
+  const map = Object.fromEntries(papers.map(p => [p.id, p]));
+  return esc(text || "").replace(/\[(P\d+)\]/g, (m, id) => {
+    const p = map[id];
+    if (!p) return "";
+    return `<a class="cite-pill title-link" data-pid="${id}" data-turn="${turnIdx}" href="#paper-${id}" onclick="jumpPaper('${id}',${turnIdx});return false;">${esc(shortCite(p))}${p.verified ? ' <span class="chk">✔</span>' : ''}</a>`;
+  });
+}
+function jumpPaper(pid, turnIdx) {
+  showPane(true);
+  if (state.activeTurnIdx !== turnIdx) {
+    state.activeTurnIdx = turnIdx;
+  }
+  const t = activeTurn();
+  if (t?.data) {
+    const list = visiblePapers(t);
+    const idx = list.findIndex(p => p.id === pid);
+    if (idx >= 0) {
+      const targetPage = Math.floor(idx / state.pageSize) + 1;
+      if (state.page !== targetPage) state.page = targetPage;
+    }
+  }
+  renderWorkspace();
+  const el = $("paper-" + pid);
+  if (el) {
+    el.scrollIntoView({ behavior:"smooth", block:"center" });
+    el.classList.add("flash");
+    setTimeout(() => el.classList.remove("flash"), 1400);
+  }
+}
+
+// ---------- Multi-select Checkbox Dropdowns (Index & Databases) ----------
+function ixBoxes() { return [...document.querySelectorAll(".ix-cb")]; }
+function dbBoxes() { return [...document.querySelectorAll(".db-cb")]; }
+function filters() {
+  const all = ixBoxes(), on = all.filter(c => c.checked).map(c => c.value);
+  return on.length === all.length ? [] : on;
+}
+function databases() {
+  const all = dbBoxes(), on = all.filter(c => c.checked).map(c => c.value);
+  return on.length === all.length ? [] : on;
+}
+function updateDdLabels() {
+  const ixAll = ixBoxes(), ixOn = ixAll.filter(c => c.checked);
+  const ixBtn = $("indexDdBtn");
+  if (ixOn.length === ixAll.length) {
+    ixBtn.textContent = "Index: All ▾"; ixBtn.classList.remove("filtered"); $("ixSelCount").textContent = "All selected";
+  } else if (ixOn.length === 0) {
+    ixBtn.textContent = "Index: None ▾"; ixBtn.classList.add("filtered"); $("ixSelCount").textContent = "0 selected";
+  } else {
+    const names = ixOn.map(c => c.parentElement.textContent.trim().replace("Scopus ", ""));
+    ixBtn.textContent = `Index: ${ixOn.length <= 2 ? names.join(", ") : ixOn.length + " selected"} ▾`;
+    ixBtn.classList.add("filtered");
+    $("ixSelCount").textContent = `${ixOn.length} selected`;
+  }
+  const dbAll = dbBoxes(), dbOn = dbAll.filter(c => c.checked);
+  const dbBtn = $("dbDdBtn");
+  if (dbOn.length === dbAll.length) {
+    dbBtn.textContent = "Databases: All ▾"; dbBtn.classList.remove("filtered"); $("dbSelCount").textContent = `All ${dbAll.length}`;
+  } else if (dbOn.length === 0) {
+    dbBtn.textContent = "Databases: None ▾"; dbBtn.classList.add("filtered"); $("dbSelCount").textContent = "0 selected";
+  } else {
+    const names = dbOn.map(c => c.parentElement.textContent.trim().replace(" (SerpApi)", ""));
+    dbBtn.textContent = `Databases: ${dbOn.length <= 2 ? names.join(", ") : dbOn.length + " selected"} ▾`;
+    dbBtn.classList.add("filtered");
+    $("dbSelCount").textContent = `${dbOn.length} selected`;
+  }
+}
+function setIndexPreset(p) {
+  ixBoxes().forEach(c => {
+    const v = c.value;
+    c.checked = p === "all" ? true : p === "none" ? false
+      : p === "q12" ? (v === "scopus:Q1" || v === "scopus:Q2")
+      : p === "t1" ? (v.startsWith("scopus") || v === "wos")
+      : p === "sinta" ? v.startsWith("sinta") : c.checked;
+  });
+  updateDdLabels();
+}
+function setDbAll(checked) {
+  dbBoxes().forEach(c => c.checked = checked);
+  updateDdLabels();
+}
+function closeDropdowns() {
+  $("indexDd").classList.remove("open");
+  $("dbDd").classList.remove("open");
+}
+function applyDdFilters() {
+  closeDropdowns();
+  updateDdLabels();
+  rerunCurrent();
+}
+$("indexDdBtn").onclick = (e) => { e.stopPropagation(); $("dbDd").classList.remove("open"); $("indexDd").classList.toggle("open"); };
+$("dbDdBtn").onclick = (e) => { e.stopPropagation(); $("indexDd").classList.remove("open"); $("dbDd").classList.toggle("open"); };
+document.querySelectorAll(".ix-cb, .db-cb").forEach(cb => cb.onchange = updateDdLabels);
+document.addEventListener("click", (e) => { if (!e.target.closest(".dd")) closeDropdowns(); });
+
+async function runSearch(topic, { newSession=false, rerunLast=false } = {}) {
+  topic = (topic || "").trim();
+  if (topic.length < 3 || $("heroGo").disabled) return;
+  closePaperChat();
+  if (!rerunLast) showPane(false);
+  document.body.classList.remove("landing");
+  $("heroGo").disabled = true;
+  $("followGo").disabled = true;
+
+  let chat = newSession ? null : activeChat();
+  if (!chat) {
+    chat = { id: "c_" + Date.now().toString(36), title: topic, createdAt: Date.now(), updatedAt: Date.now(), turns: [] };
+    state.chats.unshift(chat);
+    state.activeChatId = chat.id;
+  } else {
+    chat.updatedAt = Date.now();
+    // Move to top of history
+    state.chats = [chat, ...state.chats.filter(x => x.id !== chat.id)];
+  }
+
+  let turn;
+  if (rerunLast && chat.turns.length) {
+    turn = chat.turns[state.activeTurnIdx] || chat.turns.at(-1);
+    turn.loading = true;
+    turn.error = null;
+  } else {
+    turn = { question: topic, mode: state.mode, loading: true, error: null, data: null, stanceFilter: "all" };
+    chat.turns.push(turn);
+    state.activeTurnIdx = chat.turns.length - 1;
+  }
+  state.page = 1;
+  renderHistory();
+  renderWorkspace();
+  requestAnimationFrame(() => { $("chatThread").scrollTop = $("chatThread").scrollHeight; });
+  startLoader(turn);
+
+  try {
+    const r = await fetch("/api/search", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        topic, mode: turn.mode,
+        verified_only: $("verified").checked,
+        open_access_only: $("oa").checked,
+        access_filter: $("accessFilter").value,
+        year_from: +$("y1").value || null,
+        year_to: +$("y2").value || null,
+        index_filters: filters(),
+        databases: databases(),
+        columns: state.columns,
+        max_results: +$("max").value || 100,
+      }),
+    });
+    const rawText = await r.text();
+    let d;
+    try { d = JSON.parse(rawText); } catch { throw new Error(rawText.slice(0, 200) || `HTTP ${r.status}`); }
+    if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail : JSON.stringify(d.detail ?? d));
+    turn.data = d;
+    turn.loading = false;
+  } catch (e) {
+    turn.loading = false;
+    turn.error = e.message;
+  } finally {
+    stopLoader();
+    $("heroGo").disabled = false;
+    $("followGo").disabled = false;
+    saveAll();
+    renderWorkspace();
+    loadStatus();
+  }
+}
+
+let loaderTimer = null, loaderStart = 0;
+const LOADER_STEPS = {
+  stance: [
+    "Expanding statement into supporting & counter-evidence queries",
+    "Searching OpenAlex, Crossref & Semantic Scholar",
+    "Verifying DOIs & checking live Scopus SJR / WoS / DOAJ / SINTA",
+    "Classifying Agree / Mixed / Disagree findings with local Reference AI",
+  ],
+  references: [
+    "Expanding multilingual academic search queries",
+    "Searching OpenAlex, Crossref & Semantic Scholar",
+    "Verifying DOIs & checking live Scopus SJR / WoS / DOAJ / SINTA",
+    "Extracting matching findings & building synthesis",
+  ],
+  explain: [
+    "Expanding question into mechanism, definition & overview queries",
+    "Searching OpenAlex, Crossref & Semantic Scholar",
+    "Verifying DOIs, fetching full text & ranking journals",
+    "Building citation-backed explanation (definitions, mechanisms & factors)",
+  ],
+  deep: [
+    "Breaking topic into empirical, review & limitation sub-queries",
+    "Retrieving broader multi-query literature corpus",
+    "Verifying DOIs & ranking Scopus SJR / WoS / DOAJ / SINTA tiers",
+    "Clustering themes & synthesizing Deep Research report",
+  ],
+};
+
+function startLoader(turn) {
+  stopLoader();
+  loaderStart = Date.now();
+  $("topProgress").classList.add("on");
+  $("followGo").innerHTML = `<span class="spinner" style="width:12px;height:12px;border-width:2px"></span> Searching`;
+  const update = () => {
+    const ms = Date.now() - loaderStart;
+    const sec = Math.floor(ms / 1000);
+    const el = $("loaderSec");
+    if (el) el.textContent = `${sec}s`;
+    // Smooth asymptotic progress bar (8% -> 94%) so the user always sees live motion
+    const pct = Math.min(94, Math.round(8 + 86 * (1 - Math.exp(-ms / 14000))));
+    const bar = $("loaderFill");
+    if (bar) bar.style.width = `${pct}%`;
+    const step = sec < 2 ? 0 : sec < 6 ? 1 : sec < 14 ? 2 : 3;
+    document.querySelectorAll("#loaderSteps li").forEach((li, i) => {
+      li.classList.toggle("done", i < step);
+      li.classList.toggle("active", i === step);
+    });
+  };
+  update();
+  loaderTimer = setInterval(update, 350);
+}
+function stopLoader() {
+  clearInterval(loaderTimer);
+  loaderTimer = null;
+  $("topProgress").classList.remove("on");
+  $("followGo").textContent = "Ask ↗";
+}
+
+$("heroForm").onsubmit = (e) => { e.preventDefault(); runSearch($("heroInput").value, { newSession: true }); };
+$("followForm").onsubmit = (e) => {
+  e.preventDefault();
+  const q = $("followInput").value.trim();
+  if (!q) return;
+  $("followInput").value = "";
+  runSearch(q, { newSession: false });
+};
+document.querySelectorAll(".ex-chip").forEach(b => b.onclick = () => {
+  setMode(b.dataset.mode || "references", false);
+  $("heroInput").value = b.textContent;
+  runSearch(b.textContent, { newSession: true });
+});
+
+// Filter triggers
+function rerunCurrent() {
+  saveAll();
+  const t = activeTurn();
+  if (t && !t.loading) runSearch(t.question, { rerunLast: true });
+}
+$("applyFilters").onclick = rerunCurrent;
+$("accessFilter").onchange = rerunCurrent;
+$("sortSel").onchange = (e) => { state.sort = e.target.value; state.page = 1; saveAll(); renderResults(); };
+$("vCards").onclick = () => { state.view = "cards"; saveAll(); renderResults(); };
+$("vTable").onclick = () => { state.view = "table"; saveAll(); renderResults(); };
+$("toggleFilters").onclick = () => { $("filterDrawer").classList.toggle("open"); $("toggleFilters").setAttribute("aria-expanded", String($("toggleFilters").classList.toggle("active"))); };
+
+// ---------- Rendering: Left Chat Pane ----------
+function renderWorkspace() {
+  renderChatPane();
+  renderResults();
+}
+
+function renderChatPane() {
+  const c = activeChat();
+  if (!c) { $("chatThread").innerHTML = ""; return; }
+  $("chatThread").innerHTML = c.turns.map((t, idx) => {
+    const isSel = idx === state.activeTurnIdx;
+    const bubble = `<div class="q-bubble-row"><button type="button" class="q-bubble" title="Show papers for this question" onclick="selectTurn(${idx})">${esc(t.question)}</button></div>`;
+    if (t.loading) {
+      const steps = LOADER_STEPS[t.mode] || LOADER_STEPS.references;
+      const lbl = t.mode === "deep" ? "Running Deep Research…"
+        : t.mode === "stance" ? "Evaluating Check a claim…"
+        : t.mode === "explain" ? "Building citation-backed explanation…" : "Researching verified papers…";
+      return `<div class="turn">${bubble}
+        <div class="loader-card">
+          <div class="loader-head"><span class="spinner"></span><span>${lbl}</span><span id="loaderSec" class="muted" style="margin-left:auto">0s</span></div>
+          <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+          <ul class="loader-steps" id="loaderSteps">${steps.map((s, i) => `<li class="${i===0?"active":""}"><span class="sdot"></span><span>${esc(s)}</span></li>`).join("")}</ul>
+        </div>
+      </div>`;
+    }
+    if (t.error) {
+      return `<div class="turn">${bubble}<div class="err">Error: ${esc(t.error)}</div></div>`;
+    }
+    const d = t.data;
+    if (!d) return "";
+    const metaId = `rmeta-${idx}`;
+    let body = `<div class="researched-line" onclick="document.getElementById('${metaId}').classList.toggle('open')">
+        <strong>Researched</strong> · ${d.elapsed ?? "—"}s · ${d.stats.found} found ›
+        ${c.turns.length > 1 ? `<span class="turn-head-note" style="margin-left:6px;font-size:12px">${isSel ? "● Viewing papers" : "Show papers"}</span>` : ""}
+      </div>
+      <div class="research-meta" id="${metaId}">
+        Mode: <strong>${esc(MODE_UI[d.mode]?.label || d.mode)}</strong>${d.fields?.length ? ` · Field: <strong>${esc(d.fields.join(", "))}</strong>` : ""} · Tier 1: ${d.stats.tiers[1]} · Tier 2: ${d.stats.tiers[2]} · Tier 3: ${d.stats.tiers[3]} · Unindexed: ${d.stats.tiers[4]}<br>
+        Queries: ${d.queries.map(esc).join(" · ")}
+      </div>`;
+
+    // Consensus Meter (Agree/Disagree mode only)
+    if (d.mode === "stance" && d.consensus) {
+      const m = d.consensus, n = m.yes + m.possibly + m.no, na = d.papers.length - n;
+      const pc = k => n ? Math.round(100 * m[k] / n) : 0;
+      const sf = t.stanceFilter || "all";
+      const pill = (k, lbl) => `<button type="button" class="stance-pill ${sf===k?"active":""}" onclick="setStanceFilter(${idx},'${k}')">${lbl}</button>`;
+      body += `<div class="meter-box">
+        <div style="font-weight:700;font-size:13.5px">Consensus Meter <span class="muted" style="font-weight:400">(${n} papers with verified quotes)</span></div>
+        ${n > 0 ? `<div class="meter"><div style="width:${pc("yes")}%;background:var(--ok)"></div><div style="width:${pc("possibly")}%;background:var(--warn)"></div><div style="width:${pc("no")}%;background:var(--bad)"></div></div>
+        <div class="legend"><span style="color:var(--ok)">Agrees ${pc("yes")}% (${m.yes})</span><span style="color:var(--warn)">Possibly ${pc("possibly")}% (${m.possibly})</span><span style="color:var(--bad)">Contrary or null ${pc("no")}% (${m.no})</span></div>
+        <div class="stance-pills">${pill("all",`All (${d.papers.length})`)}${pill("yes",`Agrees (${m.yes})`)}${pill("possibly",`Possibly (${m.possibly})`)}${pill("no",`Contrary or null (${m.no})`)}${na?pill("na",`Other (${na})`):""}</div>`
+        : `<div class="muted" style="margin-top:4px">${d.llm_used ? "No paper took a verifiable agree/disagree stance." : "No passage matched both the question and a clear result. Try naming the exposure and outcome."}</div>`}
+      </div>`;
+    }
+
+    // Editorial Synthesis / Deep Research Report
+    if (d.mode === "deep" && d.report) {
+      const rep = d.report;
+      body += `<div class="ed-body">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px">
+          <h2 class="ed-headline" style="margin:0">${esc(d.headline || "Deep Research Report")}</h2>
+          <button type="button" class="btn sm" onclick="copyReport(${idx},this)">Copy MD</button>
+        </div>
+        ${rep.executive_summary ? `<p class="ed-lead">${linkCites(rep.executive_summary, d.papers, idx)}</p>` : ""}
+        ${rep.themes?.length ? `<h3>Key Themes &amp; Findings</h3>${rep.themes.map(th => `<div class="ed-theme"><strong>${esc(th.title)}</strong><p style="margin:0">${linkCites(th.body, d.papers, idx)}</p></div>`).join("")}` : ""}
+        ${rep.agreements_and_debates ? `<h3>Agreements &amp; Debates</h3><p>${linkCites(rep.agreements_and_debates, d.papers, idx)}</p>` : ""}
+        ${rep.evidence_quality ? `<h3>Evidence Quality</h3><p>${linkCites(rep.evidence_quality, d.papers, idx)}</p>` : ""}
+        ${rep.gaps_and_limitations ? `<h3>Research Gaps &amp; Limitations</h3><p>${linkCites(rep.gaps_and_limitations, d.papers, idx)}</p>` : ""}
+        ${rep.conclusion ? `<h3>Conclusion</h3><p>${linkCites(rep.conclusion, d.papers, idx)}</p>` : ""}
+      </div>`;
+    } else if (d.llm_used && (d.headline || d.lead || d.summary)) {
+      body += `<div class="ed-body">
+        ${d.headline ? `<h2 class="ed-headline">${esc(d.headline)}</h2>` : ""}
+        ${d.lead ? `<p class="ed-lead">${linkCites(d.lead, d.papers, idx)}</p>` : ""}
+        ${d.summary ? `<p>${linkCites(d.summary, d.papers, idx)}</p>` : ""}
+        ${(d.sections || []).map(s => `<h3>${esc(s.heading)}</h3><p>${linkCites(s.body, d.papers, idx)}</p>`).join("")}
+      </div>`;
+    } else {
+      // Clean deterministic synthesis when Gemini key isn't set yet
+      const top = d.papers.slice(0, 4);
+      const yrs = d.papers.map(p => p.year).filter(Boolean);
+      const span = yrs.length ? `${Math.min(...yrs)}–${Math.max(...yrs)}` : "n/a";
+      body += `<div class="ed-body">
+        <h2 class="ed-headline">${esc(t.question)}</h2>
+        <p class="ed-lead">Found <strong>${d.stats.found}</strong> papers (${span}), with <strong>${d.stats.tiers[1]}</strong> in Scopus/WoS, <strong>${d.stats.tiers[2]}</strong> in DOAJ, and <strong>${d.stats.tiers[3]}</strong> in SINTA 1–6.</p>
+        ${top.length ? `<p>Top-ranked sources include ${top.map(p => linkCites(`[${p.id}]`, d.papers, idx)).join(" ")}. Select a citation to open the paper in your results.</p>` : ""}
+        <div class="muted" style="background:var(--subtle);border:1px solid var(--line);border-radius:10px;padding:10px 12px">
+          Open <strong>Compare evidence</strong> in Papers to ask a question across the current selection.
+        </div>
+      </div>`;
+    }
+
+    // One-click "Longer explanation" + instant mode switches (no re-typing needed!)
+    const extId = `ext-${idx}`;
+    const extList = d.extended || [];
+    const extBtn = extList.length
+      ? `<button type="button" class="btn sm active" onclick="toggleExt('${extId}',this)">Longer explanation</button>` : "";
+    const otherModes = [["stance","Agree/Disagree"],["explain","Explain how it works"],["deep","Deep Research"]]
+      .filter(([m]) => m !== d.mode)
+      .map(([m, lbl]) => `<button type="button" class="btn sm" onclick="rerunInMode(${idx},'${m}')">${lbl}</button>`).join("");
+    body += `<div class="ext-actions">${extBtn}${otherModes}</div>`;
+    if (extList.length) {
+      body += `<div class="ext-panel" id="${extId}"><div class="ed-body">${extList.map(s => `<h3 style="margin-top:10px">${esc(s.heading)}</h3><p>${linkCites(s.body, d.papers, idx)}</p>`).join("")}</div></div>`;
+    }
+
+    if (d.errors?.length && !d.papers?.length) body += `<div class="err">Some sources had issues: ${d.errors.map(esc).join(" · ")}</div>`;
+    return `<div class="turn ${isSel ? "selected-turn" : ""}">${bubble}${body}</div>`;
+  }).join("");
+}
+
+function toggleExt(id, btn) {
+  const el = $(id);
+  if (!el) return;
+  const open = el.classList.toggle("open");
+  btn.textContent = open ? "Hide longer explanation" : "Longer explanation";
+}
+function rerunInMode(idx, mode) {
+  const t = activeChat()?.turns[idx];
+  if (!t) return;
+  setMode(mode, true);
+  runSearch(t.question, { newSession: false });
+}
+function togglePaperMore(id, btn) {
+  const el = $("pmore-" + id);
+  if (!el) return;
+  const open = el.classList.toggle("open");
+  btn.textContent = open ? "Hide explanation" : "More explanation";
+}
+
+function selectTurn(idx) { showPane(true); state.activeTurnIdx = idx; state.page = 1; saveAll(); renderWorkspace(); }
+function setStanceFilter(idx, val) {
+  const c = activeChat();
+  if (!c || !c.turns[idx]) return;
+  showPane(true);
+  c.turns[idx].stanceFilter = val;
+  state.activeTurnIdx = idx;
+  state.page = 1;
+  saveAll();
+  renderWorkspace();
+}
+function copyReport(idx, btn) {
+  const t = activeChat()?.turns[idx];
+  const rep = t?.data?.report;
+  if (!rep) return;
+  const lines = [`# ${t.question}`, ""];
+  if (rep.executive_summary) lines.push("## Executive Summary", rep.executive_summary, "");
+  for (const th of rep.themes || []) lines.push(`### ${th.title}`, th.body, "");
+  if (rep.agreements_and_debates) lines.push("## Agreements & Debates", rep.agreements_and_debates, "");
+  if (rep.evidence_quality) lines.push("## Evidence Quality", rep.evidence_quality, "");
+  if (rep.gaps_and_limitations) lines.push("## Research Gaps & Limitations", rep.gaps_and_limitations, "");
+  if (rep.conclusion) lines.push("## Conclusion", rep.conclusion, "");
+  navigator.clipboard.writeText(lines.join("\n"));
+  btn.textContent = "Copied ✔";
+}
+
+// ---------- Rendering: Right Results Pane ----------
+function sorted(papers) {
+  const p = [...papers];
+  const rel = x => x.ai?.relevance ?? 0;
+  const isOpen = x => Boolean(x.pdf_url || x.is_oa || x.text_scope === "fulltext");
+  const grp = x => {
+    const sc = Boolean(x.index?.scopus_indexed), op = isOpen(x);
+    return (sc && op) ? 0 : (op ? 1 : (sc ? 2 : 3));
+  };
+  const hasPdf = x => x.pdf_url ? 0 : 1;
+  if (state.sort === "rank") p.sort((a,b) => grp(a) - grp(b) || hasPdf(a) - hasPdf(b) || a.index.tier - b.index.tier || a.index.sub - b.index.sub || rel(b) - rel(a));
+  if (state.sort === "relevance") p.sort((a,b) => rel(b) - rel(a) || grp(a) - grp(b) || a.index.tier - b.index.tier);
+  if (state.sort === "citations") p.sort((a,b) => (b.citations||0) - (a.citations||0));
+  if (state.sort === "year") p.sort((a,b) => (b.year||0) - (a.year||0));
+  return p;
+}
+
+function quartilePill(p) {
+  const ix = p.index || {};
+  const scopusHref = ix.scopus_url || ix.journal_links?.["Scopus.com (Quartile)"];
+  if (ix.quartile) {
+    const q = ix.quartile.toLowerCase();
+    const sjr = ix.sjr ? ` · SJR ${ix.sjr}` : "";
+    const lbl = `Scopus ${esc(ix.quartile)}${esc(sjr)}`;
+    return scopusHref
+      ? `<a class="pill ${q}" href="${esc(scopusHref)}" target="_blank" rel="noopener" title="Scopus.com quartile (${ix.percentile ?? ""}th pct)${sjr}">${lbl} ↗</a>`
+      : `<span class="pill ${q}">${lbl}</span>`;
+  }
+  if (ix.scopus_indexed) {
+    return scopusHref
+      ? `<a class="pill" href="${esc(scopusHref)}" target="_blank" rel="noopener" title="Indexed in Scopus — add ELSEVIER_API_KEY in ⚙️ API Keys for Q1–Q4, or click to view on Scopus.com">Scopus (check Q ↗)</a>`
+      : `<span class="pill">Scopus</span>`;
+  }
+  if (ix.sinta_level) {
+    const sh = ix.journal_links?.["SINTA Profile"];
+    return sh
+      ? `<a class="pill sinta" href="${esc(sh)}" target="_blank" rel="noopener">SINTA ${ix.sinta_level} ↗</a>`
+      : `<span class="pill sinta">SINTA ${ix.sinta_level}</span>`;
+  }
+  return "";
+}
+
+const decisions = {pending:"Unscreened", include:"Include", maybe:"Maybe", exclude:"Exclude"};
+// Comparison output is transient. Persist the user's criteria with the search,
+// not a second copy of full-text evidence in localStorage.
+const comparisons = new WeakMap();
+function snapshot(papers) {
+  const groups = new Map();
+  for (const p of papers) {
+    const cell=p.ai?.columns?.["Study type"];
+    const design=cell?.status==="verified" && cell.quote ? cell.value : "Design unclear";
+    const item=groups.get(design) || {total:0,full:0,yes:0,possibly:0,no:0};
+    item.total++;
+    if(p.text_scope==="fulltext") item.full++;
+    if(p.ai?.stance_quote && ["yes","possibly","no"].includes(p.ai.stance)) item[p.ai.stance]++;
+    groups.set(design,item);
+  }
+  return [...groups].sort((a,b)=>b[1].total-a[1].total);
+}
+function compareControls(t,papers) {
+  if(!papers.length) return "";
+  const values=t.reviewInputs||{};
+  const standing=t.data.mode==="stance";
+  const key=papers.map(p=>p.id).join(",");
+  const cached=comparisons.get(t);
+  const valid=cached?.key===key;
+  const summary=snapshot(papers).map(([name,row])=>
+    `<tr><td>${esc(name)}</td><td>${row.total}</td><td>${row.full}</td>${standing?`<td>${row.yes}</td><td>${row.possibly}</td><td>${row.no}</td><td>${row.total-row.yes-row.possibly-row.no}</td>`:""}</tr>`).join("");
+  return `<details class="review-panel" ${valid?"open":""}><summary>Compare evidence · ${papers.length} papers</summary>
+    <div class="tablewrap"><table><thead><tr><th>Study design</th><th>Papers</th><th>Full text</th>${standing?"<th>Yes</th><th>Mixed</th><th>No</th><th>Unclear</th>":""}</tr></thead><tbody>${summary}</tbody></table></div>
+    <p class="muted">Counts describe these search results. They do not measure evidence quality.</p>
+    <form data-comparison>
+      <label>Ask across all filtered papers<input name="question" maxlength="2000" value="${esc(values.question)}" placeholder="What limitations did the authors report?"></label>
+      <div class="phrase-grid"><label>Look for all phrases<input name="must" value="${esc(values.must)}" placeholder="adult patients, follow-up"></label>
+      <label>Flag any phrase<input name="avoid" value="${esc(values.avoid)}" placeholder="animal model, protocol"></label></div>
+      <div class="muted">Separate exact phrases with commas. Check matches in context before deciding. Uses cached full texts or abstracts.</div>
+      <div class="chips"><button class="btn sm primary" ${valid && cached.busy?"disabled":""}>Compare locally</button>
+      ${valid && cached.data?'<button type="button" class="btn sm" data-comparison-csv>Export comparison</button>':""}</div>
+    </form>
+    <div aria-live="polite" class="compare-output">${valid?compareOutput(cached,papers):""}</div>
+  </details>`;
+}
+function compareOutput(entry,papers) {
+  if(entry.busy) return "Checking passages across the selected papers…";
+  if(entry.error) return esc(entry.error);
+  const {rows,counts,total}=entry.data;
+  const map=new Map(papers.map(p=>[p.id,p]));
+  const labels={flagged:"Flagged for review",matched:"Required phrases present",uncertain:"Insufficient evidence",unchecked:""};
+  const coverage=entry.inputs.question?`${counts.answered||0} of ${total} with evidence`:"";
+  const screening=counts.unchecked===total?"":`${counts.matched||0} matched · ${counts.flagged||0} flagged · ${counts.uncertain||0} uncertain`;
+  return `<strong>${[coverage,screening].filter(Boolean).join(" · ")}</strong>`+rows.map(r=>{
+    const paper=map.get(r.id);
+    const citations=r.evidence.map(x=>`<blockquote>${esc(x.quote)}<br><small>[${esc(r.id)}] · 📍 Section: ${esc(x.section)}</small></blockquote>`).join("");
+    const checks=r.hits.map(h=>`<details><summary>${h.category==="flag"?"Flag":"Required"} · ${esc(h.term)} · ${h.quote?"found":"unconfirmed"}</summary>
+        ${h.quote?`<blockquote>${esc(h.quote)}<br><small>📍 Section: ${esc(h.section)}</small></blockquote>`:"No matching passage in the available text."}</details>`).join("");
+    return `<div class="compare-row"><button class="btn sm" data-jump-review="${esc(r.id)}">[${esc(r.id)}]</button> <b>${esc(paper?.title)}</b>
+      <div class="muted">${esc(r.scope)} · ${esc(labels[r.criteria])}</div>${citations || (entry.inputs.question?"No supporting passage found.":"")}${checks}</div>`;
+  }).join("");
+}
+function comparisonCSV(entry,papers) {
+  const header=["Paper","Title","DOI","Decision","Question","Scope","Screen","Type","Term","Section","Quote"];
+  const lines=[header];
+  for(const row of entry.data.rows) {
+    const p=papers.find(x=>x.id===row.id);
+    const prefix=[row.id,p?.title,p?.doi,p?.review||"pending",entry.inputs.question,row.scope,row.criteria];
+    if(entry.inputs.question && !row.evidence.length) lines.push([...prefix,"No evidence","","",""]);
+    for(const hit of row.evidence) lines.push([...prefix,"Answer","",hit.section,hit.quote]);
+    for(const h of row.hits) lines.push([...prefix,h.category,h.term,h.section,h.quote]);
+  }
+  return "\ufeff"+lines.map(row=>row.map(csvField).join(",")).join("\r\n");
+}
+function csvField(v) {
+  let value=String(v??"");
+  if (/^\s*[=+@-]/.test(value)) value="'"+value;
+  return '"'+value.replace(/"/g,'""')+'"';
+}
+$("resultsBody").addEventListener("submit", async e=>{
+  if(!e.target.hasAttribute("data-comparison")) return;
+  e.preventDefault();
+  const t=activeTurn(), papers=visiblePapers(t);
+  const inputs=Object.fromEntries(new FormData(e.target));
+  const split=s=>s.split(",").map(x=>x.trim()).filter(Boolean);
+  const entry={key:papers.map(p=>p.id).join(","),inputs,busy:true};
+  comparisons.set(t,entry);
+  t.reviewInputs=inputs;
+  saveAll();
+  renderResults();
+  try {
+    const selected=papers.map(p=>({id:p.id,title:p.title||"",abstract:p.abstract,doi:p.doi,url:p.url}));
+    const res=await fetch("/api/compare",{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({papers:selected,question:inputs.question.trim(),must:split(inputs.must),avoid:split(inputs.avoid)})});
+    const body=await res.json();
+    if(!res.ok) throw Error(typeof body.detail==="string"?body.detail:"Check paper inputs and limit each phrase list to 12 items.");
+    entry.data=body;
+  } catch(err) {entry.error=err.message||"Comparison failed.";}
+  entry.busy=false;
+  if(t===activeTurn() && comparisons.get(t)===entry) renderResults();
+});
+function reviewFields(p) {
+  return `<div class="review-fields">
+    <select aria-label="Screen paper ${esc(p.id)}" data-review="${esc(p.id)}">
+      ${Object.entries(decisions).map(([v,label])=>`<option value="${v}" ${v===(p.review||"pending")?"selected":""}>${label}</option>`).join("")}
+    </select>
+    <input aria-label="Screening reason for ${esc(p.id)}" maxlength="400" data-reason="${esc(p.id)}"
+      placeholder="Reason or note" value="${esc(p.reviewNote)}">
+  </div>`;
+}
+function reviewBar(t, visible) {
+  const all = t.data.papers;
+  const filter = t.reviewFilter || "all";
+  const buttons = Object.entries({all:"All", ...decisions}).map(([v,label])=>{
+    const count = v==="all" ? all.length : all.filter(p=>(p.review||"pending")===v).length;
+    return `<button type="button" data-filter-review="${v}" aria-pressed="${v===filter}" class="btn sm ${v===filter?"active":""}">${label} · ${count}</button>`;
+  }).join("");
+  const full = visible.filter(p=>p.text_scope==="fulltext").length;
+  const verified = visible.filter(p=>p.verified).length;
+  const methods = visible.filter(p=>p.ai?.columns?.Methods?.status==="verified").length;
+  const reviewed = all.filter(p=>p.review && p.review!=="pending").length;
+  return `<section class="review-bar" aria-label="Screening and evidence coverage">
+    <strong>Screen papers</strong> · ${reviewed} of ${all.length} reviewed
+    <progress max="${all.length || 1}" value="${reviewed}" aria-label="Papers reviewed"></progress>
+    <div class="chips">${buttons}</div>
+    <div class="muted">Across ${visible.length} filtered papers · ${full} full texts · ${verified} verified DOIs · ${methods} with verified methods</div>
+    <div class="chips"><button class="btn sm" type="button" data-review-export ${visible.length?"":"disabled"}>Export filtered evidence CSV</button>
+    <span class="muted">Decisions apply to this search only.</span></div>
+    ${compareControls(t,visible)}
+  </section>`;
+}
+$("resultsBody").addEventListener("change", e=>{
+  const el=e.target;
+  const id=el.dataset.review || el.dataset.reason;
+  if (!id) return;
+  const paper=findPaper(id);
+  if (!paper) return;
+  if (el.dataset.reason) paper.reviewNote = el.value.trim();
+  else if (Object.hasOwn(decisions,el.value)) paper.review=el.value;
+  saveAll();
+  if (el.dataset.review) renderResults();
+});
+$("resultsBody").addEventListener("click", e=>{
+  const t=activeTurn();
+  if (!t?.data) return;
+  if (e.target.dataset.jumpReview) jumpPaper(e.target.dataset.jumpReview,state.activeTurnIdx);
+  if (e.target.hasAttribute("data-comparison-csv")) {
+    const entry=comparisons.get(t);
+    if(entry?.data) download("comparison.csv",comparisonCSV(entry,visiblePapers(t)),"text/csv");
+  }
+  if (e.target.hasAttribute("data-review-export")) exportEvidence(t);
+  if (e.target.dataset.filterReview) {
+    t.reviewFilter=e.target.dataset.filterReview;
+    state.page=1;
+    saveAll();
+    renderResults();
+  }
+});
+function exportEvidence(t) {
+  const cols=state.columns;
+  const head=["Question","ID","Title","DOI","Source","Decision","Reason","Text scope","Stance","Stance quote",
+    ...cols.flatMap(c=>[c,c+" status",c+" section",c+" source quote"])];
+  const rows=visiblePapers(t).map(p=>[t.question,p.id,p.title,p.doi,p.url,decisions[p.review||"pending"],p.reviewNote,
+    p.text_scope,p.ai?.stance,p.ai?.stance_quote,...cols.flatMap(c=>{
+      const cell=p.ai?.columns?.[c];
+      return [cell?.status==="verified"?cell.value:"",cell?.status||"missing",cell?.section||"",cell?.status==="verified"?cell.quote:""];
+    })]);
+  download("screened-evidence.csv","\ufeff"+[head,...rows].map(row=>row.map(csvField).join(",")).join("\r\n"),"text/csv");
+}
+
+function visiblePapers(t) {
+  const d = t.data;
+  let papers = sorted(d.papers);
+  const sf = t.stanceFilter || "all";
+  if (d.mode === "stance" && d.consensus && sf !== "all") {
+    papers = papers.filter(p => {
+      const s = p.ai?.stance || "na";
+      return sf === "na" ? !["yes","possibly","no"].includes(s) : s === sf;
+    });
+  }
+  return !t.reviewFilter || t.reviewFilter==="all" ? papers :
+    papers.filter(p=>(p.review||"pending")===t.reviewFilter);
+}
+
+function goPage(p) {
+  state.page = Math.max(1, p);
+  saveAll();
+  renderResults();
+  $("resultsBody").scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderResults() {
+  $("vCards").setAttribute("aria-pressed", String(state.view === "cards"));
+  $("vTable").setAttribute("aria-pressed", String(state.view === "table"));
+  $("vCards").classList.toggle("active", state.view === "cards");
+  $("vTable").classList.toggle("active", state.view === "table");
+  const t = activeTurn();
+  $("mobileCount").textContent = "";
+  if (!t || t.loading) {
+    $("resTotal").textContent = "searching…";
+    $("resultsBody").innerHTML = Array.from({ length: 5 }, () => `
+      <div class="skel-row">
+        <div class="skel skel-num"></div>
+        <div>
+          <div class="skel skel-t"></div>
+          <div class="skel skel-l"></div>
+          <div class="skel skel-l2"></div>
+          <div class="skel-pills"><div class="skel skel-p"></div><div class="skel skel-p" style="width:110px"></div><div class="skel skel-p" style="width:72px"></div></div>
+        </div>
+      </div>`).join("");
+    return;
+  }
+  if (!t.data) {
+    $("resTotal").textContent = "0";
+    $("resultsBody").innerHTML = "";
+    return;
+  }
+  const d = t.data;
+  const papers = visiblePapers(t);
+  $("mobileCount").textContent = `(${papers.length})`;
+  $("resTotal").textContent = papers.length === d.stats.found ? papers.length : `${papers.length} of ${d.stats.found}`;
+  if (!papers.length) {
+    $("resultsBody").innerHTML = reviewBar(t, papers) + `<div class="muted">No papers match. Try All or adjust the filters.</div>`;
+    return;
+  }
+  const totalPages = Math.max(1, Math.ceil(papers.length / state.pageSize));
+  if (state.page > totalPages) state.page = totalPages;
+  const start = (state.page - 1) * state.pageSize;
+  const pagePapers = papers.slice(start, start + state.pageSize);
+
+  const body = state.view === "cards"
+    ? pagePapers.map((p, i) => paperRow(p, start + i + 1, t.question, state.activeTurnIdx)).join("")
+    : tableView(pagePapers, state.columns, t.question, state.activeTurnIdx, start);
+
+  const pager = `<div class="pager">
+      <button type="button" class="btn sm" onclick="goPage(${state.page - 1})" ${state.page <= 1 ? "disabled" : ""}>← Previous</button>
+      <span class="pager-info">Page <strong>${state.page}</strong> of ${totalPages} · Showing ${start + 1}–${start + pagePapers.length} of ${papers.length}</span>
+      <button type="button" class="btn sm" onclick="goPage(${state.page + 1})" ${state.page >= totalPages ? "disabled" : ""}>Next →</button>
+    </div>`;
+
+  $("resultsBody").innerHTML = reviewBar(t, papers) + body + pager;
+}
+
+function paperRow(p, num, topicStr, turnIdx) {
+  const m = matchInfo(p, topicStr);
+  const a = p.ai, st = a && STANCE[a.stance];
+  const findingText = (a?.matched_findings && a.matched_findings[0]) || m.findingSnippet || "";
+  const takeaway = findingText
+    ? `<mark class="finding-hl">${esc(findingText.length > 260 ? findingText.slice(0,257) + "…" : findingText)}</mark>`
+    : (a?.takeaway ? esc(a.takeaway) : "");
+  const authors = p.authors?.length ? (p.authors.length > 2 ? `${p.authors[0]} et al.` : p.authors.join(", ")) : "Unknown authors";
+  const idxBadges = (p.index.badges || []).filter(b => !b.text.startsWith("Scopus") && !b.text.startsWith("SINTA"))
+    .map(b => `<span class="pill">${esc(b.text)}</span>`).join("");
+  const sintaAlso = (p.index.scopus_indexed && p.index.sinta_level)
+    ? `<span class="pill sinta">SINTA ${p.index.sinta_level}</span>` : "";
+
+  return `<article class="paper-row" id="paper-${p.id}">
+    <div class="p-num">${num}</div>
+    <div style="min-width:0">
+      <h3 class="p-title"><a class="title-link" data-pid="${p.id}" data-turn="${turnIdx}" href="${esc(p.url || p.landing_url || "#")}" target="_blank" rel="noopener">${esc(p.title)}</a></h3>
+      ${reviewFields(p)}
+      ${takeaway ? `<div class="p-takeaway"><span class="kt">${findingText ? "Matched finding ·" : "Key takeaway ·"}</span>${takeaway}</div>` : ""}
+      ${st ? `<div class="quote-snippet"><strong style="font-style:normal;color:var(--${st[1]})">${st[0]}:</strong> “${esc(a.stance_quote)}”</div>` : ""}
+      <div class="p-pills">
+        ${quartilePill(p)}${sintaAlso}${idxBadges}
+        ${p.language && p.language !== "en" ? `<span class="pill" title="Language: ${esc(LANG_NAMES[p.language] || p.language.toUpperCase())}">🌐 ${esc(LANG_NAMES[p.language] || p.language.toUpperCase())}</span>` : ""}
+        ${p.text_scope === "fulltext"
+          ? `<span class="pill ok" title="${esc(p.text_source || "Full text analyzed")}">Full text analyzed</span>`
+          : p.text_scope === "title_only"
+          ? `<span class="pill warn" title="Neither full text nor abstract was available">Only title available</span>`
+          : `<span class="pill" title="Full text is paywalled or unavailable; summarized from abstract">Only abstract available</span>`}
+        ${m.parts.length ? `<span class="pill match" title="Matched keywords: ${esc(m.hits.join(", "))}">Matched: ${m.parts.map(x=>esc(x.label)).join(" · ")}</span>` : ""}
+        <span class="pill ${p.verified ? "ok" : "warn"}" title="${esc(p.verification)}">${p.verified ? "✔ DOI verified" : "⚠ Unverified"}</span>
+        ${a?.field ? `<span class="pill" title="Detected academic discipline">${esc(a.field)}</span>` : ""}
+        ${a?.contribution ? `<span class="pill" title="Paper contribution type">${esc(a.contribution)}</span>` : ""}
+        ${a?.columns?.["Study type"]?.status === "verified" ? `<span class="pill">${esc(a.columns["Study type"].value)}</span>` : ""}
+      </div>
+      <div class="p-meta-row">
+        <div class="p-meta-left">
+          <strong>${esc(p.year ?? "n.d.")}</strong>${p.citations != null ? ` · <strong>${p.citations.toLocaleString()}</strong> citations` : ""} · ${esc(authors)}
+          ${p.venue ? `<div class="p-venue">${esc(p.venue)}</div>` : ""}
+        </div>
+        ${p.pdf_url
+          ? `<a class="pdf-btn open" href="${esc(p.pdf_url)}" target="_blank" rel="noopener" title="Open-access PDF available">PDF</a>`
+          : (p.is_oa || p.text_scope === "fulltext")
+          ? `<a class="pdf-btn open" href="${esc(p.landing_url || p.url || "#")}" target="_blank" rel="noopener" title="Open-access full text available">Open Access</a>`
+          : `<a class="pdf-btn locked" href="${esc(p.url || p.landing_url || "#")}" target="_blank" rel="noopener" title="No open-access PDF found — open publisher page">Locked</a>`}
+      </div>
+      <div class="p-actions">
+        ${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ""}
+        ${p.landing_url && !p.landing_url.includes("doi.org") ? `<a href="${esc(p.landing_url)}" target="_blank" rel="noopener">Publisher ↗</a>` : ""}
+        <a href="https://scholar.google.com/scholar?q=${encodeURIComponent('"'+p.title+'"')}" target="_blank" rel="noopener">Scholar ↗</a>
+        ${Object.entries(p.index.journal_links || {}).map(([k,v]) => `<a href="${esc(v)}" target="_blank" rel="noopener">${esc(k)} ↗</a>`).join("")}
+        <button type="button" class="btn sm" onclick="togglePaperMore('${p.id}',this)">More explanation</button>
+        <button type="button" class="btn sm ask-paper" onclick="openPaperChat('${p.id}')">Ask this paper</button>
+        <button type="button" class="btn sm" onclick="copyCite('${p.id}',this)">Copy APA</button>
+      </div>
+      <div class="p-more" id="pmore-${p.id}">
+        ${a?.explanation?.context ? `<div class="pm-sec">Context &amp; Objective</div><div>${esc(a.explanation.context)}</div>` : ""}
+        ${a?.explanation?.methods ? `<div class="pm-sec">Methods &amp; Sample</div><div>${esc(a.explanation.methods)}</div>` : ""}
+        ${a?.explanation?.findings?.length ? `<div class="pm-sec">Detailed Findings</div><ul style="margin:2px 0 4px;padding-left:18px">${a.explanation.findings.map(f => `<li><mark class="finding-hl">${esc(f)}</mark></li>`).join("")}</ul>` : ""}
+        ${a?.explanation?.limitations ? `<div class="pm-sec">Limitations</div><div>${esc(a.explanation.limitations)}</div>` : ""}
+        ${p.abstract ? `<div class="pm-sec">Full Abstract</div><div>${highlightFindings(p.abstract, p, topicStr)}</div>` : `<div class="muted">No abstract available from the database.</div>`}
+      </div>
+    </div>
+  </article>`;
+}
+
+function tableView(papers, cols, topicStr, turnIdx, start=0) {
+  return `<div class="chips"><span class="muted">Columns:</span>
+      ${state.columns.map((c,i) => `<span class="chip">${esc(c)}<b onclick="delCol(${i})">✕</b></span>`).join("")}
+      ${["P-value","Confidence interval","Effect size","Limitations","Recommendations"].filter(v=>!cols.includes(v)).map(v=>`<button type="button" class="btn sm" onclick="addCol('${v}')">+ ${v}</button>`).join("")}
+      <input id="newcol" placeholder="+ add column (e.g. Country, Limitations)" style="padding:4px 9px;border:1px solid var(--line-strong);border-radius:7px;font-size:12px;width:210px" onkeydown="if(event.key==='Enter'){event.preventDefault();addCol(this.value)}">
+      <button type="button" class="btn sm" onclick="addCol($('newcol').value)">+ Add</button>
+    </div>
+    <div class="tablewrap"><table><thead><tr><th>#</th><th style="min-width:230px">Paper</th><th>Quartile / Index</th><th>Matched</th>${cols.map(c=>`<th style="min-width:140px">${esc(c)}</th>`).join("")}<th></th></tr></thead><tbody>
+    ${papers.map((p,i) => { const m = matchInfo(p, topicStr); return `<tr id="paper-${p.id}">
+      <td>${start+i+1}</td>
+      <td><a class="title-link" data-pid="${p.id}" data-turn="${turnIdx}" href="${esc(p.url||"#")}" target="_blank" rel="noopener" style="color:var(--text);font-weight:600">${esc(p.title)}</a><div class="muted">${esc((p.authors[0]||"")+(p.authors.length>1?" et al.":""))} · ${esc(p.year??"")}</div>${reviewFields(p)}</td>
+      <td>${quartilePill(p)}</td>
+      <td>${m.parts.length ? m.parts.map(x=>`<span class="pill match">${esc(x.label)}</span>`).join(" ") : "—"}</td>
+      ${cols.map(c => { const v = p.ai?.columns?.[c];
+        if (!v) return `<td class="muted">…</td>`;
+        if (v.status === "verified") return `<td>${esc(v.value)}${v.quote ? `<details class="source-quote"><summary>View evidence${v.section?" · "+esc(v.section):""}</summary>“${esc(v.quote)}”</details>` : ""}</td>`;
+        if (v.status === "removed") return `<td class="muted">removed</td>`;
+        return `<td class="muted">${esc(v.value)}</td>`; }).join("")}
+      <td><button class="btn sm" onclick="openPaperChat('${p.id}')">💬</button></td>
+    </tr>`; }).join("")}
+    </tbody></table></div>`;
+}
+async function addCol(v) {
+  v = (v || "").trim();
+  if (!v) return;
+  if (!state.columns.includes(v)) state.columns.push(v);
+  const t = activeTurn();
+  if (t?.data) {
+    if (!t.data.columns.includes(v)) t.data.columns.push(v);
+    renderResults();
+    try {
+      const slim = t.data.papers.map(({ ai, ...rest }) => rest);
+      const r = await fetch("/api/extract", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question: t.question, column: v, papers: slim }),
+      });
+      if (r.ok) {
+        const res = await r.json();
+        for (const p of t.data.papers) {
+          if (!p.ai) p.ai = { columns: {} };
+          if (!p.ai.columns) p.ai.columns = {};
+          if (res.cells[p.id]) p.ai.columns[v] = res.cells[p.id];
+        }
+      }
+    } catch {}
+  }
+  saveAll();
+  renderResults();
+}
+function delCol(i) {
+  const removed = state.columns[i];
+  state.columns.splice(i, 1);
+  const t = activeTurn();
+  if (t?.data?.columns) t.data.columns = t.data.columns.filter(c => c !== removed);
+  saveAll();
+  renderResults();
+}
+
+// ---------- Paper Lookup & Hover Preview ----------
+function findPaper(pid, turnIdx=null) {
+  const c = activeChat();
+  if (!c) return null;
+  const t = c.turns[turnIdx != null ? turnIdx : state.activeTurnIdx] || activeTurn();
+  return t?.data?.papers?.find(p => p.id === pid) || null;
+}
+
+const hc = $("hoverCard");
+let hcTimer = null;
+function showHover(el, pid, turnIdx) {
+  clearTimeout(hcTimer);
+  const c = activeChat();
+  const t = c?.turns[turnIdx] || activeTurn();
+  const p = t?.data?.papers?.find(x => x.id === pid);
+  if (!p) return;
+  const m = matchInfo(p, t?.question || "");
+  const absHtml = p.abstract
+    ? highlightFindings(p.abstract, p, t?.question || "")
+    : `<span class="muted">No abstract was returned by OpenAlex / Crossref / Semantic Scholar. Open the original source below.</span>`;
+  hc.innerHTML = `
+    <h4>${esc(p.title)}</h4>
+    <div class="muted" style="margin-bottom:8px">${esc(p.authors.join(", ") || "Unknown authors")} · ${esc(p.year ?? "n.d.")}${p.citations != null ? " · " + p.citations.toLocaleString() + " citations" : ""}</div>
+    <div class="p-pills">${quartilePill(p)}<span class="pill ${p.verified ? "ok" : "warn"}">${p.verified ? "✔ DOI verified" : "⚠ Unverified"}</span></div>
+    ${m.parts.length ? `<div class="hc-sec">Keyword match</div><div class="p-pills">${m.parts.map(x=>`<span class="pill match">${esc(x.label)}</span>`).join("")} <span class="muted">${m.hits.join(", ")}</span></div>` : ""}
+    <div class="hc-sec">Abstract</div>
+    <div class="hc-abs">${absHtml}</div>
+    <div class="hc-sec">Source details</div>
+    <dl class="hc-src">
+      <dt>Journal</dt><dd>${esc(p.venue || "—")}</dd>
+      <dt>Publisher</dt><dd>${esc(p.publisher || "—")}</dd>
+      <dt>ISSN</dt><dd>${esc((p.issns || []).join(", ") || "—")}</dd>
+      <dt>DOI</dt><dd>${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(p.doi)} ↗</a>` : "—"}</dd>
+      <dt>Retrieved</dt><dd>${esc((p.sources || []).join(", ") || "—")} · ${esc(p.verification || "")}</dd>
+      <dt>Text scope</dt><dd>${esc(p.text_source || (p.abstract ? "Only abstract available" : "Only title & metadata available"))}</dd>
+    </dl>
+    <div class="p-actions" style="margin-top:10px">
+      <a class="btn sm" href="${esc(p.url || p.landing_url || "#")}" target="_blank" rel="noopener">Open source ↗</a>
+      ${p.pdf_url
+        ? `<a class="pdf-btn open" href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF</a>`
+        : (p.is_oa || p.text_scope === "fulltext")
+        ? `<a class="pdf-btn open" href="${esc(p.landing_url || p.url || "#")}" target="_blank" rel="noopener">Open Access</a>`
+        : `<span class="pdf-btn locked">Locked</span>`}
+      <button type="button" class="btn sm primary" onclick="hideHover();openPaperChat('${p.id}')">Ask this paper</button>
+    </div>`;
+  hc.classList.add("show");
+  const r = el.getBoundingClientRect();
+  const cw = hc.offsetWidth, ch = hc.offsetHeight;
+  let left = Math.min(Math.max(12, r.left), window.innerWidth - cw - 12);
+  let top = r.bottom + 8;
+  if (top + ch > window.innerHeight - 12) top = Math.max(12, r.top - ch - 8);
+  hc.style.left = left + "px";
+  hc.style.top = top + "px";
+}
+function scheduleHideHover() { clearTimeout(hcTimer); hcTimer = setTimeout(() => hc.classList.remove("show"), 200); }
+function hideHover() { clearTimeout(hcTimer); hc.classList.remove("show"); }
+document.addEventListener("mouseover", (e) => {
+  const a = e.target.closest(".title-link");
+  if (a) showHover(a, a.dataset.pid, +a.dataset.turn);
+});
+document.addEventListener("mouseout", (e) => {
+  const a = e.target.closest(".title-link");
+  if (a && !a.contains(e.relatedTarget)) scheduleHideHover();
+});
+hc.addEventListener("mouseenter", () => clearTimeout(hcTimer));
+hc.addEventListener("mouseleave", scheduleHideHover);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { hideHover(); closePaperChat(); closeHistory(); closeDropdowns(); $("cfgModal").classList.remove("open"); }
+  if (e.key === "/" && !$("cfgModal").classList.contains("open") && !$("historyRail").classList.contains("open") && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement?.tagName)) {
+    e.preventDefault();
+    if ($("drawer").classList.contains("open")) return $("askq").focus();
+    showPane(false);
+    (document.body.classList.contains("landing") ? $("heroInput") : $("followInput")).focus();
+  }
+});
+
+// ---------- Citations & Export ----------
+function apa(p) {
+  const a = p.authors.length > 20 ? p.authors.slice(0,19).join(", ") + ", … " + p.authors.at(-1) : p.authors.join(", ");
+  return `${a} (${p.year ?? "n.d."}). ${p.title}.${p.venue ? " " + p.venue + "." : ""}${p.doi ? " https://doi.org/" + p.doi : (p.url ? " " + p.url : "")}`;
+}
+function copyCite(id, btn) { const p = findPaper(id); if (p) { navigator.clipboard.writeText(apa(p)); btn.textContent = "Copied ✔"; } }
+function download(name, text, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type})); a.download = name; a.click(); }
+function exportCSV() {
+  const d = activeTurn()?.data; if (!d) return;
+  const cols = d.columns, q = s => `"${String(s ?? "").replace(/"/g,'""')}"`;
+  const head = ["ID","Title","Authors","Year","Journal","ISSN","DOI","URL","PDF","Tier","Quartile","SJR","Index","Verified","Citations","Takeaway","Stance",...cols];
+  const rows = sorted(d.papers).map(p => [p.id,p.title,p.authors.join("; "),p.year,p.venue,p.issns.join(" "),p.doi,p.url,p.pdf_url,p.index.tier,p.index.quartile||"",p.index.sjr||"",
+    p.index.badges.map(b=>b.text).join("; "),p.verified,p.citations,p.ai?.takeaway,p.ai?.stance,...cols.map(c=>p.ai?.columns?.[c]?.value)]);
+  download("references.csv", "\ufeff" + [head,...rows].map(r => r.map(q).join(",")).join("\n"), "text/csv");
+}
+function exportBib() {
+  const d = activeTurn()?.data; if (!d) return;
+  download("references.bib", d.papers.map((p,i) => {
+    const key = ((p.authors[0]||"anon").split(" ").at(-1) + (p.year||"") + i).replace(/[^\w]/g,"");
+    return `@article{${key},\n  title={${p.title}},\n  author={${p.authors.join(" and ")}},\n  journal={${p.venue||""}},\n  year={${p.year||""}},\n  doi={${p.doi||""}},\n  url={${p.url||""}}\n}`;
+  }).join("\n\n"), "application/x-bibtex");
+}
+function exportRIS() {
+  const d = activeTurn()?.data; if (!d) return;
+  download("references.ris", d.papers.map(p => ["TY  - JOUR", `TI  - ${p.title}`, ...p.authors.map(a=>`AU  - ${a}`),
+    `PY  - ${p.year||""}`, `JO  - ${p.venue||""}`, `DO  - ${p.doi||""}`, `UR  - ${p.url||""}`, ...p.issns.map(s=>`SN  - ${s}`), "ER  - "].join("\n")).join("\n\n"), "application/x-research-info-systems");
+}
+
+// ---------- Ranking Status & API Keys Modal ----------
+async function loadStatus(reload=false) {
+  try {
+    const r = await fetch(reload ? "/api/indexes/refresh" : "/api/indexes", { method: reload ? "POST" : "GET" });
+    const d = await r.json();
+    const mStr = d.ai_metrics ? " · Models: " + Object.entries(d.ai_metrics).map(([k,v]) => `${k} ${Math.round(v.cv5_acc*100)}%`).join(", ") : "";
+    $("status").innerHTML = d.providers.map(p =>
+      `<span style="color:${p.live ? (p.full ? "var(--ok)" : "var(--warn)") : "var(--muted)"}">●</span> <strong>${esc(p.name)}</strong>: ${esc(p.detail)}`
+    ).join(" · ") + ` · <span style="color:var(--ok)">●</span> <strong>AI</strong>: ${esc(d.model)}${esc(mStr)} · ${d.cached_journals} cached`;
+  } catch {}
+}
+$("reloadIdx").onclick = () => loadStatus(true);
+
+$("openCfg").onclick = () => { closePaperChat(); $("cfgMsg").textContent = ""; $("cfgModal").classList.add("open"); $("kOpenai").focus(); };
+$("closeCfg").onclick = () => $("cfgModal").classList.remove("open");
+$("cfgModal").onclick = (e) => { if (e.target === $("cfgModal")) $("cfgModal").classList.remove("open"); };
+$("cfgForm").onsubmit = async (e) => {
+  e.preventDefault();
+  const body = {};
+  if ($("kOpenai").value.trim()) { body.openai_api_key = $("kOpenai").value.trim(); body.openai_model = $("kOpenaiModel").value; }
+  if ($("kElsevier").value.trim()) body.elsevier_api_key = $("kElsevier").value.trim();
+  if ($("kGemini").value.trim()) body.gemini_api_key = $("kGemini").value.trim();
+  if ($("kWos").value.trim()) body.wos_api_key = $("kWos").value.trim();
+  if ($("kSerp").value.trim()) body.serpapi_key = $("kSerp").value.trim();
+  if ($("kEmail").value.trim()) body.contact_email = $("kEmail").value.trim();
+  const r = await fetch("/api/config", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body) });
+  if (r.ok) {
+    ["kOpenai","kElsevier","kGemini","kWos","kSerp","kEmail"].forEach(id => $(id).value = "");
+    $("cfgModal").classList.remove("open");
+    await loadStatus();
+    if (activeTurn()) rerunCurrent();
+  } else {
+    $("cfgMsg").textContent = "Failed to save keys.";
+  }
+};
+
+// ---------- Paper Chat Drawer (SciSpace-style) ----------
+function openPaperChat(id) {
+  const p = findPaper(id);
+  if (!p) return;
+  state.chat = { paper: p, history: [] };
+  $("dTitle").textContent = p.title;
+  $("dSrc").textContent = p.text_source || "Answers come only from this paper's text, with verified quotes.";
+  const meta = [p.venue, p.year, p.index?.quartile ? `Scopus ${p.index.quartile}` : (p.index?.sinta_level ? `SINTA ${p.index.sinta_level}` : "")].filter(Boolean).join(" · ");
+  $("msgs").innerHTML = `<div class="msg ai">Hi! I'm ready to discuss <strong>${esc(p.title)}</strong>${meta ? ` <span class="muted">(${esc(meta)})</span>` : ""}.<br><br>Ask me anything — key findings, methods, variables, sector differences, credibility, plain-English explanation, or an APA citation for your paper.</div>`;
+  $("drawer").classList.add("open");
+  $("askq").focus();
+}
+$("dClose").onclick = () => $("drawer").classList.remove("open");
+document.querySelectorAll(".qp").forEach(b => b.onclick = () => askPaper(b.textContent));
+$("askf").onsubmit = (e) => { e.preventDefault(); const q = $("askq").value.trim(); if (q) askPaper(q); };
+async function askPaper(q) {
+  const c = state.chat; if (!c) return;
+  $("askq").value = "";
+  $("msgs").insertAdjacentHTML("beforeend", `<div class="msg user">${esc(q)}</div><div class="msg ai muted" id="pending">Reading the paper…</div>`);
+  try {
+    const { ai, ...paper } = c.paper;
+    const r = await fetch("/api/ask", { method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({ paper, question: q, history: c.history }) });
+    const rawText = await r.text();
+    let d;
+    try { d = JSON.parse(rawText); } catch { throw new Error(rawText.slice(0, 200) || `HTTP ${r.status}`); }
+    if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail : JSON.stringify(d.detail ?? d));
+    c.history.push({ role:"user", text: q }, { role:"assistant", text: d.answer });
+    $("dSrc").textContent = "Source: " + d.text_source;
+    // Render bold **text** and italic *text* cleanly
+    const ansHtml = esc(d.answer)
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+)\*/g, "<em style=\"color:var(--muted)\">$1</em>");
+    const quotes = d.quotes.length
+      ? `<details style="margin-top:8px"><summary class="muted" style="cursor:pointer">📎 Verified verbatim quotes (${d.quotes.length})</summary>${d.quotes.map((t,i) => `<div class="quote-snippet">[Q${i+1}] “${esc(t)}”</div>`).join("")}</details>`
+      : "";
+    const fups = (d.followups && d.followups.length)
+      ? `<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:5px">${d.followups.map(f => `<button type="button" class="btn sm" style="font-size:11.5px;background:var(--subtle)" onclick="askPaper(${esc(JSON.stringify(f))})">↳ ${esc(f)}</button>`).join("")}</div>`
+      : "";
+    const fbBtns = `<div style="margin-top:8px;display:flex;gap:6px;align-items:center"><span class="muted">Was this helpful?</span><button type="button" class="btn sm" onclick="sendFb(${esc(JSON.stringify(q))},true,this)">👍</button><button type="button" class="btn sm" onclick="sendFb(${esc(JSON.stringify(q))},false,this)">👎</button></div>`;
+    $("pending").outerHTML = `<div class="msg ai">${ansHtml}${quotes}${fups}${d.removed ? `<div class="muted" style="margin-top:6px">⚠ ${d.removed} unverifiable quote(s) removed.</div>` : ""}${fbBtns}</div>`;
+  } catch (e) { $("pending").outerHTML = `<div class="msg ai err">Error: ${esc(e.message)}</div>`; }
+  $("msgs").scrollTop = $("msgs").scrollHeight;
+}
+async function sendFb(question, helpful, btn) {
+  try {
+    await fetch("/api/feedback", { method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({ kind:"qa", text:question, label:helpful ? "helpful" : "unhelpful", helpful }) });
+    btn.parentElement.innerHTML = `<span class="muted">${helpful ? "✔ Saved to local training log" : "✔ Flagged for retraining"}</span>`;
+  } catch {}
+}
+
+// Init
+setMode(state.mode,false);
+loadAll();
+loadStatus();
+</script>
+</body>
+</html>

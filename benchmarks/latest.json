@@ -1,0 +1,1826 @@
+{
+  "version": 9,
+  "model_sha256": "41d67f4ce4ac4d7d3e24acf425f31169b8b3c2ebc7b6f77bf6d85f2996839dd7",
+  "scores": {
+    "titles/field": {
+      "correct": 101,
+      "n": 104,
+      "accuracy": 0.9712,
+      "macro_f1": 0.9089,
+      "represented_classes": 9
+    },
+    "source/finding": {
+      "correct": 3,
+      "n": 4,
+      "accuracy": 0.75,
+      "macro_f1": 0.7778,
+      "represented_classes": 3
+    },
+    "source/qa_passage": {
+      "correct": 3,
+      "n": 4,
+      "accuracy": 0.75,
+      "macro_f1": 0.8889,
+      "represented_classes": 3
+    },
+    "source/deep": {
+      "correct": 3,
+      "n": 3,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 2
+    },
+    "topics/field": {
+      "correct": 10,
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 10
+    },
+    "abstract/finding": {
+      "correct": 9,
+      "n": 9,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 3
+    },
+    "abstract/qa_passage": {
+      "correct": 9,
+      "n": 9,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 3
+    },
+    "paraphrase/deep": {
+      "correct": 10,
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 2
+    },
+    "paraphrase/stance": {
+      "correct": 9,
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.9222,
+      "represented_classes": 4
+    },
+    "paraphrase/explain": {
+      "correct": 10,
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 3
+    },
+    "intent_en/qa": {
+      "correct": 10,
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 7
+    },
+    "intent_id/qa": {
+      "correct": 10,
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "represented_classes": 8
+    },
+    "chat/ask": {
+      "correct": 10,
+      "n": 10
+    },
+    "chat/missing": {
+      "correct": 10,
+      "n": 10
+    }
+  },
+  "predictions": [
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1080/23311975.2024.2437137",
+      "model": "field",
+      "text": "The relationship between ESG, financial performance, and cost of debt: the role of independent assurance",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1108/ebr-09-2023-0276",
+      "model": "field",
+      "text": "Sustainable prosperity: unravelling the Nordic nexus of ESG, financial performance, and corporate governance",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3390/jrfm19110927",
+      "model": "field",
+      "text": "The ESG–Financial Performance Relationship in Emerging Asian Markets: Nonlinear Patterns and Industry Heterogeneity",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1111/basr.70020",
+      "model": "field",
+      "text": "Unpacking the ESG–financial performance nexus: The moderating effect of volatility on Indian companies",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1145/3686424.3686475",
+      "model": "field",
+      "text": "Visualization Analysis of ESG Financial Performance Research Based on Bibliometrics and VOSviewer",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.jairtraman.2026.102976",
+      "model": "field",
+      "text": "Sustainability and financial performance: How efficiency mediates the ESG-financial performance relationship in the Airline industry",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1080/29931282.2025.2560305",
+      "model": "field",
+      "text": "ESG-financial performance in the Gulf region: a bidirectional examination",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.55127/ae.v19i1.264",
+      "model": "field",
+      "text": "PENGARUH ENVIRONMENTAL, SOCIAL, AND GOVERNANCE (ESG) TERHADAP KINERJA KEUANGAN",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.36406/jam.v22i2.186",
+      "model": "field",
+      "text": "Pengaruh ESG score terhadap kinerja keuangan",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.33508/jima.v12i2.5353",
+      "model": "field",
+      "text": "PENGARUH ESG DISCLOSURE TERHADAP KINERJA KEUANGAN DIMODERASI DENGAN GENDER DIVERSITY",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.35137/jabk.v10i3.69",
+      "model": "field",
+      "text": "Pengaruh Environmental, Social, Governance (ESG) terhadap Kinerja Keuangan Perusahaan Indonesia:Berdasarkan Pedoman ESG Kementerian Keuangan Indonesia",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.30595/medek.v24i2.23687",
+      "model": "field",
+      "text": "Kinerja Keuangan Korporasi dan Faktor ESG: Studi Empiris pada Sektor Energi Indonesia",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.23887/jjpe.v15i2.78866",
+      "model": "field",
+      "text": "Dampak Kinerja Keuangan atas Enviroment Social Governance (ESG) Score Pada Perusahaan Terindeks IDX ESG Leader",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.35870/jemsi.v11i4.4433",
+      "model": "field",
+      "text": "Pengaruh Pengungkapan ESG, Leverage, dan Likuiditas Terhadap Kinerja Keuangan Perusahaan",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.37058/jak.v21i1.570",
+      "model": "field",
+      "text": "Praktik ESG dan Nilai Perusahaan: Analisis Mediasi Kinerja Keuangan pada Industri Perbankan di Indonesia",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.36407/akurasi.v6i3.964",
+      "model": "field",
+      "text": "Pengaruh ESG risk rating score, ukuran perusahaan, leverage, dan likuiditas terhadap kinerja keuangan perusahaan",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.31258/current.6.3.765-776",
+      "model": "field",
+      "text": "GENDER DIVERSITY DAN KINERJA ESG : PERAN MODERASI GENDER EQUALITY PADA PERUSAHAAN NON KEUANGAN DI INDONESIA",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.36407/akurasi.v7i3.1702",
+      "model": "field",
+      "text": "Pengaruh environmental, social, and governance (ESG), green innovation, dan eco-efficiency terhadap nilai perusahaan dengan kinerja keuangan sebagai moderasi",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.37481/sjr.v8i4.1275",
+      "model": "field",
+      "text": "Pengaruh Environmental Social Governance (ESG), Good Corporate Governance (GCG) dan Kebijakan Dividen terhadap Kinerja Keuangan Perusahaan",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.32877/eb.v7i2.1990",
+      "model": "field",
+      "text": "Pengaruh Environmental, Social, Governance (ESG) Disclosure, dan Kinerja Keuangan Terhadap Return Saham",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.34208/ejatsm.v5i3.2769",
+      "model": "field",
+      "text": "PENGARUH BOARD GENDER DIVERSITY DAN KINERJA KEUANGAN TERHADAP KINERJA ENVIRONMENTAL, SOCIAL, AND GOVERNANCE (ESG)",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.18690/um.fov.3.2026.18",
+      "model": "field",
+      "text": "Strategic Decoupling of Financial and ESG Stability: Evidence from Persistence",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.55493/5002.v14i2.5010",
+      "model": "field",
+      "text": "Tax avoidance practices: Effect of environmental, social, and governance, earning management, and company size as moderating variable (Study on LQ45 companies listed in Indonesia stock exchange)",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3390/su14031061",
+      "model": "field",
+      "text": "Earnings Management, Board Composition and Earnings Persistence in Emerging Market",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.frl.2025.108613",
+      "model": "field",
+      "text": "ESG ratings and financial reporting quality: Why social performance matters",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.20885/jaai.vol26.iss1.art5",
+      "model": "field",
+      "text": "Earnings management, board of directors, and earnings persistence: Indonesian evidence",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1007/s43979-022-00025-5",
+      "model": "field",
+      "text": "The impact of ESG on financial performance: a revisit with a regression discontinuity approach",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.ribaf.2024.102221",
+      "model": "field",
+      "text": "ESG and asset quality in the banking industry: The moderating role of financial performance",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3390/su132111663",
+      "model": "field",
+      "text": "ESG: Research Progress and Future Prospects",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3390/su16072878",
+      "model": "field",
+      "text": "Sustainable Finance and ESG Importance: A Systematic Literature Review and Research Agenda",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.55047/marginal.v4i3.1689",
+      "model": "field",
+      "text": "Audit Quality as a Moderation Variable in Environmental, Social and Governance on the Financial Performance of IDX ESG Leaders Company",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.30983/es.v9i2.10262",
+      "model": "field",
+      "text": "Integration of Sharia Compliance, Environmental,  Social, and Governance (Esg) on Financial Performance: an Empirical Study Across Sharia and Conventional Banks",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.61194/economics.v3i1.410",
+      "model": "field",
+      "text": "The Influence of Environmental Social Governance (ESG), Profitability, and Capital Structure on Firm Value in IDX ESG Leaders (2020-2023)",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.37034/infeb.v5i1.208",
+      "model": "field",
+      "text": "Pengaruh Good Corporate Governance dan Environmental Social Governance terhadap Nilai Perusahaan dengan Kinerja Keuangan Sebagai Moderasi",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.61796/ijeirc.v2i4.408",
+      "model": "field",
+      "text": "THE INFLUENCE OF GOOD CORPORATE GOVERNANCE AND ENVIRONMENTAL SOCIAL GOVERNANCE ON FINANCIAL PERFORMANCE",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.61796/icossh.v2i1.79",
+      "model": "field",
+      "text": "THE INFLUENCE OF ENVIRONMENTAL SOCIAL GOVERNANCE (ESG) ON FINANCIAL PERFORMANCE WITH AUDIT QUALITY AS A MODERATION IN LISTED HEALTH SECTOR COMPANIES ON THE IDX IN 2021-2023",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3390/risks11060112",
+      "model": "field",
+      "text": "ESG Disclosure and Firm Performance: An Asset-Pricing Approach",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.iref.2026.106085",
+      "model": "field",
+      "text": "Does ESG performance affect earnings management? The role of financial constraints",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.24843/matrik:jmbk.2026.v20.i02.p06",
+      "model": "field",
+      "text": "Revealing The ESG Paradox in 5-ASEAN Countries: Intellectual Capital Efficiency under Earnings Persistence and Sustainability Pressure",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.55493/5002.v15i3.5344",
+      "model": "field",
+      "text": "Do ESG disclosure scores drive financial success? A dynamic panel analysis of Thai firms",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.4197/islec.38-1.4",
+      "model": "field",
+      "text": "ESG Disclosure and Financial Stability of Islamic and Conventional Banks",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3390/su16062571",
+      "model": "field",
+      "text": "Peeking into Corporate Greenwashing through the Readability of ESG Disclosures",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1007/s43546-026-01162-0",
+      "model": "field",
+      "text": "Stock returns and environmental, social, and governance scores of banks",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.jet.2013.09.006",
+      "model": "field",
+      "text": "On the coexistence of money and higher-return assets and its social role",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.2143/ast.38.1.2030400",
+      "model": "field",
+      "text": "Allocation of Capital Between Assets and Liabilities",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.21121/eab.595407",
+      "model": "field",
+      "text": "The Performance of Fundamental Indexes: An Application on Istanbul Stock Exchange",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.4324/9780429272981-5",
+      "model": "field",
+      "text": "Measuring Financial Performance",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.18034/abr.v6i1.26",
+      "model": "field",
+      "text": "Measuring Financial Performance Based on CAMEL: A Study on Selected Islamic Banks in Bangladesh",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.29138/ijebd.v9i1.3529",
+      "model": "field",
+      "text": "Profitability Ratio Analysis to Measure Financial Performance",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1108/mbe-05-2020-0073",
+      "model": "field",
+      "text": "Measuring financial performance of Indian manufacturing firms: application of decision tree algorithms",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.2991/assehr.k.201014.103",
+      "model": "field",
+      "text": "Managerial Ability in Measuring Financial Performance",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1146/annurev-financial-012820-032249",
+      "model": "field",
+      "text": "Textual Analysis in Finance",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.36713/epra31543",
+      "model": "field",
+      "text": "TECHNOLOGICAL SCALABILITY ON PERFORMANCE OF FINANCIAL INSTITUTIONS IN KENYA",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3389/fpsyg.2026.1745412",
+      "model": "field",
+      "text": "Digitalization and organizational capabilities: a mechanism-based integrative review",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.35870/emt.v10i1.5818",
+      "model": "field",
+      "text": "A Systematic Literature Review of the Fraud Triangle Theory (2020-2025)",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.22441/jurnal_mix.2026.v16i3.001",
+      "model": "field",
+      "text": "Mapping Digital Resilient Organizational Capabilities: A Systematic Literature Review (2020–2025)",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.54259/akua.v5i1.6368",
+      "model": "field",
+      "text": "The Role of Information Technology in Enhancing Transparency and Relevance of Financial Reporting Values: Systematic Literature Review (2020–2025)",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1007/s11301-023-00389-7",
+      "model": "field",
+      "text": "CSR and employee outcomes: a systematic literature review",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1002/cb.70130",
+      "model": "field",
+      "text": "Consumer Acceptance of Conversational Bots: Systematic Literature Review and Meta‐Analysis",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1038/nsmb.2820",
+      "model": "field",
+      "text": "Cas1–Cas2 complex formation mediates spacer acquisition during CRISPR–Cas adaptive immunity",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1098/rstb.2018.0087",
+      "model": "field",
+      "text": "Origins and evolution of CRISPR-Cas systems",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1017/s0033583519000052",
+      "model": "field",
+      "text": "Development of CRISPR-Cas systems for genome editing and beyond",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3389/fmicb.2023.1060337",
+      "model": "field",
+      "text": "Mechanisms regulating the CRISPR-Cas systems",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.microb.2025.100344",
+      "model": "field",
+      "text": "CRISPR Cas systems: From bacterial defense mechanisms to revolutionary tools reshaping genetic research and translation therapeutics",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1002/9781119436812.ch71",
+      "model": "field",
+      "text": "Genome Editing by Targeted Nucleases and the CRISPR/Cas Revolution",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1007/s10123-021-00208-7",
+      "model": "field",
+      "text": "Digging into the lesser-known aspects of CRISPR biology",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.33545/26646781.2026.v8.i6a.685",
+      "model": "field",
+      "text": "Microplastic contamination from agricultural plastic waste: Soil microbiome disruption and cascading food chain risks-A systematic review",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.envint.2024.108508",
+      "model": "field",
+      "text": "Microplastics alter soil structure and microbial community composition",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1371/journal.pbio.3001130",
+      "model": "field",
+      "text": "Microplastic effects on carbon cycling processes in soils",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.4491/eer.2022.716",
+      "model": "field",
+      "text": "Effect of microplastics on soil microbial community and microbial degradation of microplastics in soil: A review",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3390/su18031524",
+      "model": "field",
+      "text": "Origin, Occurrence and Threats of Microplastics in Agricultural Soils: A Comprehensive Review",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1111/faf.12630",
+      "model": "field",
+      "text": "Attributes of climate resilience in fisheries: From theory to practice",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3389/fpsyt.2023.1218340",
+      "model": "field",
+      "text": "Effects of a mindfulness-based interventions on stress, burnout in nurses: a systematic review and meta-analysis",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.22373/psikoislamedia.v9i2.26581",
+      "model": "field",
+      "text": "KEBAHAGIAAN DOSEN DITINJAU DARI KONFLIK KERJA-KELUARGA: PERAN MINDFULNESS SEBAGAI MEDIATOR",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.33024/hjk.v19i7.1248",
+      "model": "field",
+      "text": "Analisis studi empiris tentang efektivitas mindfulness-based stress reduction untuk burnout perawat di rumah sakit: Kajian literatur",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.ijnurstu.2016.10.002",
+      "model": "field",
+      "text": "Effectiveness of a mindfulness-based intervention on oncology nurses’ burnout and compassion fatigue symptoms: A non-randomized study",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.3934/publichealth.2025007",
+      "model": "field",
+      "text": "A highly effective mindfulness intervention for burnout prevention and resiliency building in nurses",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.26539/pcr.521206",
+      "model": "field",
+      "text": "Mindfulness dan Workplace Well-being Untuk Mengurangi Burnout pada Perawat",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.31004/jn.v10i3.59040",
+      "model": "field",
+      "text": "Efektivitas Program Mindfulness Dalam Menurunkan Burnout Pada Perawat: Systematic Literature Review",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.20885/intervensipsikologi.vol15.iss1.art6",
+      "model": "field",
+      "text": "MINDFULNESS BASED STRESS REDUCTION (MBSR) TERHADAP PENURUNAN BURNOUT PADA PERAWAT",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.37034/infeb.v5i2.566",
+      "model": "field",
+      "text": "Pengaruh Beban Kerja dan Resiliensi terhadap Job Burnout dengan Stres Kerja sebagai Variabel Mediasi",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1111/nhs.12582",
+      "model": "field",
+      "text": "Mindfulness and burnout among bedside registered nurses: A cross‐sectional study",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1097/nna.0000000000001137",
+      "model": "field",
+      "text": "The Impact of Mindfulness on Stress and Burnout of New Graduate Nurses as a Component of a Nurse Residency Program",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1111/jonm.12771",
+      "model": "field",
+      "text": "Protecting emergency room nurses from burnout: The role of dispositional mindfulness, emotion regulation and empathy",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.46730/jiana.v23i2.8301",
+      "model": "field",
+      "text": "HUBUNGAN KESEIMBANGAN KEHIDUPAN KERJA DAN KELELAHAN KERJA PADA PEGAWAI DIREKTORAT JENDERAL PAJAK",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.51878/paedagogy.v5i3.4446",
+      "model": "field",
+      "text": "PENGARUH PELATIHAN MINDFULNESS TERHADAP KELELAHAN KERJA PERSONEL SATUAN BINMAS POLRES SIKKA",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.2991/icblt-18.2018.36",
+      "model": "field",
+      "text": "An Attempt of Returning Assets from Corruption in The Form of Tourist Attraction",
+      "expected": "Social Sciences & Law",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.17803/2713-0533.2023.4.26.817-846",
+      "model": "field",
+      "text": "The Practical Experience of Financial Investigations in the Republic of Kazakhstan: Problems of Searching and Returning Assets from Abroad",
+      "expected": "Social Sciences & Law",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.33080/mrj.v3i3.116",
+      "model": "field",
+      "text": "ROLE OF THE PUBLIC PROSECUTOR IN RETURNING ASSETS RESULTING FROM MONEY LAUNDERING IN CORRUPTION CASES",
+      "expected": "Social Sciences & Law",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.4337/9781849805162.00010",
+      "model": "field",
+      "text": "Gendered Poverty Across Space and Time: Introduction and Overview",
+      "expected": "Social Sciences & Law",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.59683/ijls.v4i1.152",
+      "model": "field",
+      "text": "Legal Review of Inclusive Education Policy: A Systematic  Literature Review 2015-2025",
+      "expected": "Social Sciences & Law",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.comnet.2021.108005",
+      "model": "field",
+      "text": "On the suitability of blockchain platforms for IoT applications: Architectures, security, privacy, and performance",
+      "expected": "Computer Science & AI",
+      "predicted": "Computer Science & AI"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.32996/jcsts.2026.5.1.2",
+      "model": "field",
+      "text": "Systematic Review and Meta-Analysis of 2024–2025 Studies on AI Arabic Translation, Linguistics and Pedagogy",
+      "expected": "Computer Science & AI",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1007/s40279-015-0372-1",
+      "model": "field",
+      "text": "A Review of Factors Influencing Athletes’ Food Choices",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.55563/clinexprheumatol/buhd2z",
+      "model": "field",
+      "text": "Fibromyalgia: one year in review 2025",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1177/10892532261437742",
+      "model": "field",
+      "text": "Year in Review 2025: Noteworthy Literature in Cardiac Anesthesiology",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1371/journal.pone.0301060",
+      "model": "field",
+      "text": "Progress and challenges in achieving tuberculosis elimination in India by 2025: A systematic review and meta-analysis",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1007/s40265-026-02365-3",
+      "model": "field",
+      "text": "GLP-1 Receptor Agonists and Musculoskeletal Outcomes: A Systematic Literature Review and Meta-Analysis",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.32996/ijls.2026.6.3.2",
+      "model": "field",
+      "text": "Augmented Reality in Computer-Assisted Language Learning: A Critical Review of Recent Literature (2020-2025)",
+      "expected": "Education & Pedagogy",
+      "predicted": "Computer Science & AI"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.31538/ndhq.v10i2.196",
+      "model": "field",
+      "text": "Transformational Leadership and the Challenges of Educational Digitalization: A Systematic Literature Review (2020-2025)",
+      "expected": "Education & Pedagogy",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.35445/alishlah.v17i4.8568",
+      "model": "field",
+      "text": "Teaching Materials Research: A Hybrid Systematic Literature Review and Bibliometric Analysis (2020-2025)",
+      "expected": "Education & Pedagogy",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.51276/edu.v6i2.1216",
+      "model": "field",
+      "text": "Literature Review: Differentiated E-Worksheets to Boost Primary School Learning Outcomes Between 2020-2025",
+      "expected": "Education & Pedagogy",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.26877/lpt.v4i3.24894",
+      "model": "field",
+      "text": "Content Analysis of Socio-Scientific Issues Research in Physics Learning 2020-2025: Systematic Literature Review",
+      "expected": "Education & Pedagogy",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "split": "titles",
+      "source": "https://doi.org/10.1016/j.compind.2021.103469",
+      "model": "field",
+      "text": "Digital twin paradigm: A systematic literature review",
+      "expected": "Engineering & Energy",
+      "predicted": "Engineering & Energy"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "finding",
+      "text": "There was a significant gain of knowledge and skill in the group that received instruction.",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "qa_passage",
+      "text": "There was a significant gain of knowledge and skill in the group that received instruction.",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22657939/",
+      "model": "qa_passage",
+      "text": "To evaluate the effect of case-based questions contained in computer modules on learning efficacy.",
+      "expected": "objective",
+      "predicted": "objective"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/20709856/",
+      "model": "finding",
+      "text": "Government standards are now in place for children's school meals but not for lunches prepared at home.",
+      "expected": "background",
+      "predicted": "background"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33818557/",
+      "model": "finding",
+      "text": "A total of 27 studies were included in this review.",
+      "expected": "finding",
+      "predicted": "method"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33818557/",
+      "model": "qa_passage",
+      "text": "A total of 27 studies were included in this review.",
+      "expected": "findings",
+      "predicted": "sample"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40340966/",
+      "model": "finding",
+      "text": "A literature review involving five databases was conducted, identifying 441 articles for screening.",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40340966/",
+      "model": "qa_passage",
+      "text": "A literature review involving five databases was conducted, identifying 441 articles for screening.",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/18274211/",
+      "model": "deep",
+      "text": "Effect of a pedometer-based intervention on daily step counts of community-dwelling older adults.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/32466242/",
+      "model": "deep",
+      "text": "Depression and Objectively Measured Physical Activity: A Systematic Review and Meta-Analysis.",
+      "expected": "review_synthesis",
+      "predicted": "review_synthesis"
+    },
+    {
+      "split": "source",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24821756/",
+      "model": "deep",
+      "text": "To test the hypothesis that lecturing maximizes learning and course performance, we metaanalyzed 225 studies",
+      "expected": "review_synthesis",
+      "predicted": "review_synthesis"
+    },
+    {
+      "split": "topics",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "model": "field",
+      "text": "Influenza prevention with masks and hand hygiene in young adults",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "model": "finding",
+      "text": "Participants were assigned to face mask and hand hygiene, face mask only, or control group during the study.",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "model": "qa_passage",
+      "text": "Participants were assigned to face mask and hand hygiene, face mask only, or control group during the study.",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "model": "deep",
+      "text": "A cluster-randomized trial compared infection prevention strategies across university residences.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "model": "stance",
+      "text": "During weeks three to six, the intervention significantly reduced influenza-like illness.",
+      "expected": "yes",
+      "predicted": "yes"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "model": "explain",
+      "text": "The trial took place during the 2007–08 influenza season.",
+      "expected": "other",
+      "predicted": "other"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "model": "qa",
+      "text": "How were the mask groups allocated?",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "model": "qa",
+      "text": "Apa prosedur pembagian kelompok masker?",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "split": "topics",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "model": "field",
+      "text": "Transformer network architecture for neural machine translation",
+      "expected": "Computer Science & AI",
+      "predicted": "Computer Science & AI"
+    },
+    {
+      "split": "abstract",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "model": "finding",
+      "text": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "split": "abstract",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "model": "qa_passage",
+      "text": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "model": "deep",
+      "text": "An experimental comparison of machine translation architectures on two language pairs.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "model": "stance",
+      "text": "The proposed model surpassed the previous English-to-French single-model translation benchmark.",
+      "expected": "yes",
+      "predicted": "yes"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "model": "explain",
+      "text": "The Transformer processes sequences through attention instead of recurrence.",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "model": "qa",
+      "text": "What replaces recurrence in the Transformer?",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "model": "qa",
+      "text": "Bagaimana cara kerja arsitektur Transformer?",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "split": "topics",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "model": "field",
+      "text": "Detection of gravitational waves from merging black holes",
+      "expected": "Physics & Chemistry",
+      "predicted": "Physics & Chemistry"
+    },
+    {
+      "split": "abstract",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "model": "finding",
+      "text": "This is the first direct detection of gravitational waves and the first observation of a binary black hole merger.",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "split": "abstract",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "model": "qa_passage",
+      "text": "This is the first direct detection of gravitational waves and the first observation of a binary black hole merger.",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "model": "deep",
+      "text": "Two observatories recorded the same transient signal from a compact binary merger.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "model": "stance",
+      "text": "The observations support the existence of paired stellar-mass black holes.",
+      "expected": "yes",
+      "predicted": "yes"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "model": "explain",
+      "text": "The detectors recorded a signal in September 2015.",
+      "expected": "other",
+      "predicted": "other"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "model": "qa",
+      "text": "What did the observatories discover?",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "model": "qa",
+      "text": "Apa temuan tentang gelombang gravitasi?",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "topics",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "model": "field",
+      "text": "Change in North American bird abundance and biodiversity",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "model": "finding",
+      "text": "Integration of range-wide population trajectories and size estimates indicates a net loss approaching 3 billion birds, or 29% of 1970 abundance.",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "model": "qa_passage",
+      "text": "Integration of range-wide population trajectories and size estimates indicates a net loss approaching 3 billion birds, or 29% of 1970 abundance.",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "model": "deep",
+      "text": "Monitoring networks and radar observations were combined to estimate changes in bird abundance.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "model": "stance",
+      "text": "Independent monitoring records support a substantial decline in bird abundance.",
+      "expected": "yes",
+      "predicted": "possibly"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "model": "explain",
+      "text": "Weather radar was used to estimate trends in migrating bird biomass.",
+      "expected": "application",
+      "predicted": "application"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "model": "qa",
+      "text": "How large was the reported loss of birds?",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "model": "qa",
+      "text": "Apa implikasinya bagi konservasi burung?",
+      "expected": "implications",
+      "predicted": "implications"
+    },
+    {
+      "split": "topics",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "model": "field",
+      "text": "Engineering wake models for offshore wind turbine performance",
+      "expected": "Engineering & Energy",
+      "predicted": "Engineering & Energy"
+    },
+    {
+      "split": "abstract",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "model": "finding",
+      "text": "Validating engineering wake models under real-world operational conditions is essential for improving wind farm performance predictions.",
+      "expected": "background",
+      "predicted": "background"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "model": "deep",
+      "text": "A field evaluation compared four wake models against operational measurements from an offshore wind farm.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "model": "stance",
+      "text": "The authors evaluate wake prediction models with operational measurements.",
+      "expected": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "model": "explain",
+      "text": "Wake models are used to predict the performance of wind farms.",
+      "expected": "application",
+      "predicted": "application"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "model": "qa",
+      "text": "What data were collected at the wind farm?",
+      "expected": "sample",
+      "predicted": "sample"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "model": "qa",
+      "text": "Bagaimana validasi model dilakukan?",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "split": "topics",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "model": "field",
+      "text": "Pacific ocean temperature and Holocene climate reconstruction",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "model": "finding",
+      "text": "We used high-resolution proxy records from sediment cores to extend these observations in the Pacific 10,000 years beyond the instrumental record.",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "model": "qa_passage",
+      "text": "We used high-resolution proxy records from sediment cores to extend these observations in the Pacific 10,000 years beyond the instrumental record.",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "model": "deep",
+      "text": "Reconstruction of Pacific temperature trends from measurements of sediment cores.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "model": "stance",
+      "text": "The study reconstructs historical temperatures using marine sediment records.",
+      "expected": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "model": "explain",
+      "text": "Sediment cores allow researchers to reconstruct temperatures before instrument readings were available.",
+      "expected": "application",
+      "predicted": "application"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "model": "qa",
+      "text": "Which technique extends the temperature record?",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "model": "qa",
+      "text": "Apa indikator yang dipakai untuk mengukur suhu?",
+      "expected": "variables",
+      "predicted": "variables"
+    },
+    {
+      "split": "topics",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "field",
+      "text": "Student instruction and feedback in surgical education",
+      "expected": "Education & Pedagogy",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "finding",
+      "text": "There was a significant gain of knowledge and skill in the group that received instruction.",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "qa_passage",
+      "text": "There was a significant gain of knowledge and skill in the group that received instruction.",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "deep",
+      "text": "An experiment randomly assigned medical students to groups to assess feedback instruction.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "stance",
+      "text": "Students receiving instruction improved their skills and knowledge.",
+      "expected": "yes",
+      "predicted": "yes"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "explain",
+      "text": "Participants were allocated to feedback or compliments.",
+      "expected": "other",
+      "predicted": "other"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "qa",
+      "text": "How did the student groups differ?",
+      "expected": "compare_subgroups",
+      "predicted": "compare_subgroups"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "model": "qa",
+      "text": "Apa hasil belajar mahasiswa?",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "topics",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "model": "field",
+      "text": "Meditation programs for psychological stress and anxiety",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "model": "finding",
+      "text": "We found no evidence that meditation programs were better than any active treatment (ie, drugs, exercise, and other behavioral therapies).",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "split": "abstract",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "model": "qa_passage",
+      "text": "We found no evidence that meditation programs were better than any active treatment (ie, drugs, exercise, and other behavioral therapies).",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "model": "deep",
+      "text": "Systematic review of meditation interventions and their psychological effects.",
+      "expected": "review_synthesis",
+      "predicted": "review_synthesis"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "model": "stance",
+      "text": "The review found no evidence of superiority over active controls.",
+      "expected": "no",
+      "predicted": "no"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "model": "explain",
+      "text": "Meditation programs were evaluated for use in managing psychological distress.",
+      "expected": "application",
+      "predicted": "application"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "model": "qa",
+      "text": "Was the evidence for anxiety relief reliable?",
+      "expected": "critique_quality",
+      "predicted": "critique_quality"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "model": "qa",
+      "text": "Apa keterbatasan bukti tentang meditasi?",
+      "expected": "limitations",
+      "predicted": "limitations"
+    },
+    {
+      "split": "topics",
+      "source": "https://www.nber.org/papers/w21156",
+      "model": "field",
+      "text": "Housing voucher policy and childhood exposure to neighborhood poverty",
+      "expected": "Social Sciences & Law",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "split": "abstract",
+      "source": "https://www.nber.org/papers/w21156",
+      "model": "finding",
+      "text": "These children also live in better neighborhoods themselves as adults and are less likely to become single parents.",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "split": "abstract",
+      "source": "https://www.nber.org/papers/w21156",
+      "model": "qa_passage",
+      "text": "These children also live in better neighborhoods themselves as adults and are less likely to become single parents.",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://www.nber.org/papers/w21156",
+      "model": "deep",
+      "text": "An evaluation of a housing voucher experiment linked childhood relocation to adult income.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://www.nber.org/papers/w21156",
+      "model": "stance",
+      "text": "The benefits of relocation depended on children's age at the time of the move.",
+      "expected": "possibly",
+      "predicted": "possibly"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://www.nber.org/papers/w21156",
+      "model": "explain",
+      "text": "Longer exposure to a better environment may explain the advantages of moving earlier.",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://www.nber.org/papers/w21156",
+      "model": "qa",
+      "text": "Does the effect differ by age at relocation?",
+      "expected": "compare_subgroups",
+      "predicted": "compare_subgroups"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://www.nber.org/papers/w21156",
+      "model": "qa",
+      "text": "Ringkas eksperimen bantuan perumahan ini.",
+      "expected": "summary",
+      "predicted": "summary"
+    },
+    {
+      "split": "topics",
+      "source": "https://www.nber.org/papers/w10719",
+      "model": "field",
+      "text": "Trading activity and returns in international stock markets",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "split": "abstract",
+      "source": "https://www.nber.org/papers/w10719",
+      "model": "qa_passage",
+      "text": "This paper investigates the dynamic relation between market-wide trading activity and returns in 46 markets.",
+      "expected": "objective",
+      "predicted": "objective"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://www.nber.org/papers/w10719",
+      "model": "deep",
+      "text": "A cross-market analysis examined trading activity and returns across 46 markets.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://www.nber.org/papers/w10719",
+      "model": "stance",
+      "text": "The strength of the turnover-return relation varies across investor types.",
+      "expected": "possibly",
+      "predicted": "possibly"
+    },
+    {
+      "split": "paraphrase",
+      "source": "https://www.nber.org/papers/w10719",
+      "model": "explain",
+      "text": "Investors may trade more because past gains make market participation look more attractive.",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "split": "intent_en",
+      "source": "https://www.nber.org/papers/w10719",
+      "model": "qa",
+      "text": "How do I cite this paper on trading activity?",
+      "expected": "cite_use",
+      "predicted": "cite_use"
+    },
+    {
+      "split": "intent_id",
+      "source": "https://www.nber.org/papers/w10719",
+      "model": "qa",
+      "text": "Jelaskan hubungan ini dalam bahasa sederhana.",
+      "expected": "simple_explain",
+      "predicted": "simple_explain"
+    }
+  ],
+  "chat": [
+    {
+      "split": "ask",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "question": "Which groups were participants assigned to?",
+      "passed": true,
+      "answer": "Here’s how the authors describe their approach.\n\n**📍 Section: Abstract**\nParticipants were assigned to face mask and hand hygiene, face mask only, or control group during the study. [Q1]",
+      "quotes": [
+        "Participants were assigned to face mask and hand hygiene, face mask only, or control group during the study."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+      "question": "What was the brand of the face mask?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "question": "What is the Transformer based on?",
+      "passed": true,
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Abstract**\nWe propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. [Q1]",
+      "quotes": [
+        "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "question": "How many GPUs were used to train the Transformer?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "question": "What was the first direct detection?",
+      "passed": true,
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Abstract**\nThis is the first direct detection of gravitational waves and the first observation of a binary black hole merger. [Q1]",
+      "quotes": [
+        "This is the first direct detection of gravitational waves and the first observation of a binary black hole merger."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://arxiv.org/abs/1602.03837",
+      "question": "What was the distance to the black hole merger?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "question": "What net loss of birds was reported?",
+      "passed": true,
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Abstract**\nIntegration of range-wide population trajectories and size estimates indicates a net loss approaching 3 billion birds, or 29% of 1970 abundance. [Q1]",
+      "quotes": [
+        "Integration of range-wide population trajectories and size estimates indicates a net loss approaching 3 billion birds, or 29% of 1970 abundance."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+      "question": "How many birds were lost in Alaska?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "question": "What is essential for improving wind farm performance predictions?",
+      "passed": true,
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Abstract**\nValidating engineering wake models under real-world operational conditions is essential for improving wind farm performance predictions. [Q1]",
+      "quotes": [
+        "Validating engineering wake models under real-world operational conditions is essential for improving wind farm performance predictions."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://arxiv.org/abs/2601.21035",
+      "question": "What is the annual wind farm revenue?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "question": "What did the authors use to extend the observations?",
+      "passed": true,
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Abstract**\nWe used high-resolution proxy records from sediment cores to extend these observations in the Pacific 10,000 years beyond the instrumental record. [Q1]",
+      "quotes": [
+        "We used high-resolution proxy records from sediment cores to extend these observations in the Pacific 10,000 years beyond the instrumental record."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+      "question": "How deep were the sediment cores?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "question": "What did the group that received instruction gain?",
+      "passed": true,
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Abstract**\nThere was a significant gain of knowledge and skill in the group that received instruction. [Q1]",
+      "quotes": [
+        "There was a significant gain of knowledge and skill in the group that received instruction."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+      "question": "What were the examination scores for female students?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "question": "Were meditation programs better than active treatment?",
+      "passed": true,
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Abstract**\nWe found no evidence that meditation programs were better than any active treatment (ie, drugs, exercise, and other behavioral therapies). [Q1]",
+      "quotes": [
+        "We found no evidence that meditation programs were better than any active treatment (ie, drugs, exercise, and other behavioral therapies)."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+      "question": "What was the cost of meditation programs?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://www.nber.org/papers/w21156",
+      "question": "Where do these children live as adults?",
+      "passed": true,
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Abstract**\nThese children also live in better neighborhoods themselves as adults and are less likely to become single parents. [Q1]",
+      "quotes": [
+        "These children also live in better neighborhoods themselves as adults and are less likely to become single parents."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://www.nber.org/papers/w21156",
+      "question": "How many children moved to Chicago?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    },
+    {
+      "split": "ask",
+      "source": "https://www.nber.org/papers/w10719",
+      "question": "How many markets does the paper investigate?",
+      "passed": true,
+      "answer": "Here’s what the paper reports about the sample.\n\n**📍 Section: Abstract**\nThis paper investigates the dynamic relation between market-wide trading activity and returns in 46 markets. [Q1]",
+      "quotes": [
+        "This paper investigates the dynamic relation between market-wide trading activity and returns in 46 markets."
+      ]
+    },
+    {
+      "split": "missing",
+      "source": "https://www.nber.org/papers/w10719",
+      "question": "What were the returns in Indonesia?",
+      "passed": true,
+      "answer": "I couldn't find a passage that answers this in the available abstract.",
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "version": 9,
+  "scores": {
+    "stance": [
+      6,
+      12,
+      42.8
+    ],
+    "explain": [
+      9,
+      12,
+      74.76
+    ],
+    "finding": [
+      9,
+      12,
+      73.21
+    ],
+    "deep": [
+      11,
+      12,
+      91.43
+    ],
+    "field": [
+      25,
+      30,
+      82.05
+    ],
+    "qa": [
+      24,
+      36,
+      65.34
+    ],
+    "qa_passage": [
+      16,
+      24,
+      65.62
+    ]
+  },
+  "results": [
+    {
+      "model": "stance",
+      "text": "Whether remote instruction outperforms seminars remains our research question.",
+      "expected": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "model": "stance",
+      "text": "Kami hendak mengetahui apakah paparan tersebut berkaitan dengan kualitas tidur.",
+      "expected": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "model": "stance",
+      "text": "The primary endpoint was the difference in retention at week 12.",
+      "expected": "neutral",
+      "predicted": "no"
+    },
+    {
+      "model": "stance",
+      "text": "The apparent association was no longer statistically significant after adjustment.",
+      "expected": "no",
+      "predicted": "no"
+    },
+    {
+      "model": "stance",
+      "text": "Neither intervention conferred an advantage over standard teaching.",
+      "expected": "no",
+      "predicted": "no"
+    },
+    {
+      "model": "stance",
+      "text": "Tidak ada hubungan yang signifikan setelah usia dikendalikan.",
+      "expected": "no",
+      "predicted": "no"
+    },
+    {
+      "model": "stance",
+      "text": "The advantage was largely restricted to those who had enrolled late.",
+      "expected": "possibly",
+      "predicted": "neutral"
+    },
+    {
+      "model": "stance",
+      "text": "No difference emerged overall, although participants under age 40 benefited.",
+      "expected": "possibly",
+      "predicted": "no"
+    },
+    {
+      "model": "stance",
+      "text": "Hubungan itu berbalik arah pada kelompok yang lebih tua.",
+      "expected": "possibly",
+      "predicted": "possibly"
+    },
+    {
+      "model": "stance",
+      "text": "Coaching led to greater accuracy relative to unsupervised practice.",
+      "expected": "yes",
+      "predicted": "no"
+    },
+    {
+      "model": "stance",
+      "text": "Compared with controls, participants showed sustained gains at follow-up.",
+      "expected": "yes",
+      "predicted": "no"
+    },
+    {
+      "model": "stance",
+      "text": "Peningkatan yang bermakna ditemukan sesudah program pendampingan.",
+      "expected": "yes",
+      "predicted": "no"
+    },
+    {
+      "model": "explain",
+      "text": "We use the term retention to mean remaining enrolled through graduation.",
+      "expected": "definition",
+      "predicted": "application"
+    },
+    {
+      "model": "explain",
+      "text": "In this context latency is the time between request and response.",
+      "expected": "definition",
+      "predicted": "definition"
+    },
+    {
+      "model": "explain",
+      "text": "Yang dimaksud dengan likuiditas adalah kemampuan memenuhi kewajiban jangka pendek.",
+      "expected": "definition",
+      "predicted": "definition"
+    },
+    {
+      "model": "explain",
+      "text": "The cycle repeats as lower pressure draws fluid back into the chamber.",
+      "expected": "mechanism",
+      "predicted": "other"
+    },
+    {
+      "model": "explain",
+      "text": "One possible explanation is that prolonged training reduces attentional demands.",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "explain",
+      "text": "Penguapan mengurangi suhu karena panas dibawa oleh uap air.",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "explain",
+      "text": "Inspectors rely on these maps to prioritize repairs.",
+      "expected": "application",
+      "predicted": "application"
+    },
+    {
+      "model": "explain",
+      "text": "In hospitals the tool can be deployed to flag records for review.",
+      "expected": "application",
+      "predicted": "application"
+    },
+    {
+      "model": "explain",
+      "text": "Indeks tersebut bermanfaat untuk memilih lokasi fasilitas umum.",
+      "expected": "application",
+      "predicted": "application"
+    },
+    {
+      "model": "explain",
+      "text": "An anonymized copy of the records is available on request.",
+      "expected": "other",
+      "predicted": "definition"
+    },
+    {
+      "model": "explain",
+      "text": "A second round of interviews took place in March.",
+      "expected": "other",
+      "predicted": "other"
+    },
+    {
+      "model": "explain",
+      "text": "Rekaman wawancara disalin ke media penyimpanan.",
+      "expected": "other",
+      "predicted": "other"
+    },
+    {
+      "model": "finding",
+      "text": "Physical inactivity is common among university entrants.",
+      "expected": "background",
+      "predicted": "background"
+    },
+    {
+      "model": "finding",
+      "text": "Little is known about the distribution of this resource.",
+      "expected": "background",
+      "predicted": "background"
+    },
+    {
+      "model": "finding",
+      "text": "Perubahan ini menjadi perhatian masyarakat internasional.",
+      "expected": "background",
+      "predicted": "background"
+    },
+    {
+      "model": "finding",
+      "text": "Responses were analyzed with a multilevel logistic model.",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "model": "finding",
+      "text": "A prospective cohort was followed over two academic years.",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "model": "finding",
+      "text": "Wawancara dilakukan secara terpisah untuk setiap peserta.",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "model": "finding",
+      "text": "Fewer than one in five respondents met the recommended threshold.",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "model": "finding",
+      "text": "At follow-up the average error was 12.4 points lower in the intervention arm.",
+      "expected": "finding",
+      "predicted": "limitation"
+    },
+    {
+      "model": "finding",
+      "text": "Skor akhir kelompok perlakuan lebih tinggi daripada kelompok kontrol.",
+      "expected": "finding",
+      "predicted": "limitation"
+    },
+    {
+      "model": "finding",
+      "text": "Survey nonresponse could have biased the observed association.",
+      "expected": "limitation",
+      "predicted": "background"
+    },
+    {
+      "model": "finding",
+      "text": "The lack of baseline measurements rules out estimation of change.",
+      "expected": "limitation",
+      "predicted": "limitation"
+    },
+    {
+      "model": "finding",
+      "text": "Karena data berasal dari satu provinsi, temuan ini harus ditafsirkan dengan hati-hati.",
+      "expected": "limitation",
+      "predicted": "limitation"
+    },
+    {
+      "model": "deep",
+      "text": "Evidence map of existing evaluations of urban heat policy.",
+      "expected": "review_synthesis",
+      "predicted": "review_synthesis"
+    },
+    {
+      "model": "deep",
+      "text": "A pooled analysis of individual participant data from thirteen cohorts.",
+      "expected": "review_synthesis",
+      "predicted": "review_synthesis"
+    },
+    {
+      "model": "deep",
+      "text": "Kami menelaah literatur yang terbit selama dua dekade terakhir.",
+      "expected": "review_synthesis",
+      "predicted": "review_synthesis"
+    },
+    {
+      "model": "deep",
+      "text": "A three-wave survey of small enterprises following a trade reform.",
+      "expected": "empirical_primary",
+      "predicted": "review_synthesis"
+    },
+    {
+      "model": "deep",
+      "text": "We interviewed caregivers and analyzed transcripts from four clinics.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "model": "deep",
+      "text": "Eksperimen lapangan ini mengukur perubahan ketepatan siswa.",
+      "expected": "empirical_primary",
+      "predicted": "empirical_primary"
+    },
+    {
+      "model": "deep",
+      "text": "A theory of decision making under uncertainty with formal propositions.",
+      "expected": "theoretical_framework",
+      "predicted": "theoretical_framework"
+    },
+    {
+      "model": "deep",
+      "text": "We extend the existing framework by introducing a latent state variable.",
+      "expected": "theoretical_framework",
+      "predicted": "theoretical_framework"
+    },
+    {
+      "model": "deep",
+      "text": "Kerangka pemikiran baru tentang hubungan risiko dan imbal hasil.",
+      "expected": "theoretical_framework",
+      "predicted": "theoretical_framework"
+    },
+    {
+      "model": "deep",
+      "text": "Professional standards for reporting model validation in practice.",
+      "expected": "policy_practice",
+      "predicted": "policy_practice"
+    },
+    {
+      "model": "deep",
+      "text": "A decision guide for municipalities planning bus routes.",
+      "expected": "policy_practice",
+      "predicted": "policy_practice"
+    },
+    {
+      "model": "deep",
+      "text": "Rekomendasi kebijakan untuk meningkatkan mutu sekolah.",
+      "expected": "policy_practice",
+      "predicted": "policy_practice"
+    },
+    {
+      "model": "field",
+      "text": "Emergency admissions after coronary bypass surgery.",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "model": "field",
+      "text": "Intensive care outcomes in neonates with respiratory distress.",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "model": "field",
+      "text": "Kepatuhan pasien dalam menjalani pengobatan hipertensi.",
+      "expected": "Medicine & Health",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "model": "field",
+      "text": "Memory allocation in parallel database systems.",
+      "expected": "Computer Science & AI",
+      "predicted": "Computer Science & AI"
+    },
+    {
+      "model": "field",
+      "text": "Model pruning for low latency speech recognition.",
+      "expected": "Computer Science & AI",
+      "predicted": "Computer Science & AI"
+    },
+    {
+      "model": "field",
+      "text": "Analisis performa jaringan komputer berbasis serat optik.",
+      "expected": "Computer Science & AI",
+      "predicted": "Computer Science & AI"
+    },
+    {
+      "model": "field",
+      "text": "Spectral signatures of distant galaxies.",
+      "expected": "Physics & Chemistry",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "model": "field",
+      "text": "Ionic diffusion in crystalline solids at high temperature.",
+      "expected": "Physics & Chemistry",
+      "predicted": "Physics & Chemistry"
+    },
+    {
+      "model": "field",
+      "text": "Pengaruh tekanan terhadap struktur kristal.",
+      "expected": "Physics & Chemistry",
+      "predicted": "Engineering & Energy"
+    },
+    {
+      "model": "field",
+      "text": "How native pollinators shape plant reproductive success.",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "model": "field",
+      "text": "Evolution of mating preferences among island birds.",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "model": "field",
+      "text": "Variasi morfologi daun pada populasi anggrek.",
+      "expected": "Biology & Life Sciences",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "model": "field",
+      "text": "Retrofitting steel bridges for cyclic load resistance.",
+      "expected": "Engineering & Energy",
+      "predicted": "Medicine & Health"
+    },
+    {
+      "model": "field",
+      "text": "Thermal management of electric vehicle batteries.",
+      "expected": "Engineering & Energy",
+      "predicted": "Engineering & Energy"
+    },
+    {
+      "model": "field",
+      "text": "Optimalisasi daya keluaran pembangkit listrik tenaga air.",
+      "expected": "Engineering & Energy",
+      "predicted": "Engineering & Energy"
+    },
+    {
+      "model": "field",
+      "text": "Reconstruction of precipitation from lake deposits.",
+      "expected": "Environment & Earth",
+      "predicted": "Biology & Life Sciences"
+    },
+    {
+      "model": "field",
+      "text": "Mapping coastal flood hazards using satellite observations.",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "model": "field",
+      "text": "Perubahan tutupan lahan dan debit sungai.",
+      "expected": "Environment & Earth",
+      "predicted": "Environment & Earth"
+    },
+    {
+      "model": "field",
+      "text": "Mentoring new teachers in rural secondary schools.",
+      "expected": "Education & Pedagogy",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "model": "field",
+      "text": "Peer feedback in university composition courses.",
+      "expected": "Education & Pedagogy",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "model": "field",
+      "text": "Pengaruh strategi mengajar terhadap pemahaman bacaan siswa.",
+      "expected": "Education & Pedagogy",
+      "predicted": "Education & Pedagogy"
+    },
+    {
+      "model": "field",
+      "text": "Cognitive control during emotional distraction.",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "model": "field",
+      "text": "The interplay of loneliness and self-esteem in adolescence.",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "model": "field",
+      "text": "Hubungan stres akademik dan regulasi diri.",
+      "expected": "Psychology & Cognitive",
+      "predicted": "Psychology & Cognitive"
+    },
+    {
+      "model": "field",
+      "text": "Procedural rights of defendants in criminal appeals.",
+      "expected": "Social Sciences & Law",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "model": "field",
+      "text": "Electoral participation after the introduction of postal voting.",
+      "expected": "Social Sciences & Law",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "model": "field",
+      "text": "Peran lembaga peradilan dalam perlindungan hak warga.",
+      "expected": "Social Sciences & Law",
+      "predicted": "Social Sciences & Law"
+    },
+    {
+      "model": "field",
+      "text": "The transmission of inflation to household budgets.",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "model": "field",
+      "text": "Dividend policies and shareholder wealth in emerging exchanges.",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "model": "field",
+      "text": "Dampak struktur modal terhadap nilai perusahaan.",
+      "expected": "Business & Economics",
+      "predicted": "Business & Economics"
+    },
+    {
+      "model": "qa",
+      "text": "What is the article actually about?",
+      "expected": "summary",
+      "predicted": "summary"
+    },
+    {
+      "model": "qa",
+      "text": "Boil this down to its main points.",
+      "expected": "summary",
+      "predicted": "simple_explain"
+    },
+    {
+      "model": "qa",
+      "text": "Tolong beri gambaran singkat riset ini.",
+      "expected": "summary",
+      "predicted": "summary"
+    },
+    {
+      "model": "qa",
+      "text": "Explain it as if I were new to statistics.",
+      "expected": "simple_explain",
+      "predicted": "simple_explain"
+    },
+    {
+      "model": "qa",
+      "text": "What does it mean in nontechnical language?",
+      "expected": "simple_explain",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "qa",
+      "text": "Gunakan bahasa awam untuk menjelaskan artikel ini.",
+      "expected": "simple_explain",
+      "predicted": "simple_explain"
+    },
+    {
+      "model": "qa",
+      "text": "Which effects remained after adjustment?",
+      "expected": "findings",
+      "predicted": "sample"
+    },
+    {
+      "model": "qa",
+      "text": "How much did response time fall?",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "model": "qa",
+      "text": "Seberapa besar perubahan yang dilaporkan?",
+      "expected": "findings",
+      "predicted": "critique_quality"
+    },
+    {
+      "model": "qa",
+      "text": "What procedure did they follow?",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "model": "qa",
+      "text": "How were records matched across years?",
+      "expected": "methods",
+      "predicted": "compare_subgroups"
+    },
+    {
+      "model": "qa",
+      "text": "Apa rancangan eksperimen mereka?",
+      "expected": "methods",
+      "predicted": "implications"
+    },
+    {
+      "model": "qa",
+      "text": "Who met the eligibility requirements?",
+      "expected": "sample",
+      "predicted": "sample"
+    },
+    {
+      "model": "qa",
+      "text": "How many participants completed follow-up?",
+      "expected": "sample",
+      "predicted": "sample"
+    },
+    {
+      "model": "qa",
+      "text": "Dari mana asal responden?",
+      "expected": "sample",
+      "predicted": "sample"
+    },
+    {
+      "model": "qa",
+      "text": "What counts as exposure in this analysis?",
+      "expected": "variables",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "qa",
+      "text": "Which instrument captured perceived wellbeing?",
+      "expected": "variables",
+      "predicted": "variables"
+    },
+    {
+      "model": "qa",
+      "text": "Bagaimana variabel bebas diukur?",
+      "expected": "variables",
+      "predicted": "variables"
+    },
+    {
+      "model": "qa",
+      "text": "Where might the study be biased?",
+      "expected": "limitations",
+      "predicted": "limitations"
+    },
+    {
+      "model": "qa",
+      "text": "What constrains the generalizability of the estimates?",
+      "expected": "limitations",
+      "predicted": "limitations"
+    },
+    {
+      "model": "qa",
+      "text": "Apa kekurangan desain riset ini?",
+      "expected": "limitations",
+      "predicted": "summary"
+    },
+    {
+      "model": "qa",
+      "text": "What further work is needed?",
+      "expected": "implications",
+      "predicted": "summary"
+    },
+    {
+      "model": "qa",
+      "text": "Should local governments change their policy?",
+      "expected": "implications",
+      "predicted": "cite_use"
+    },
+    {
+      "model": "qa",
+      "text": "Apa rekomendasi praktis untuk pengelola?",
+      "expected": "implications",
+      "predicted": "implications"
+    },
+    {
+      "model": "qa",
+      "text": "How can we explain the observed pattern?",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "qa",
+      "text": "What biological pathway is proposed?",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "qa",
+      "text": "Apa alasan di balik hubungan ini?",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "qa",
+      "text": "How much confidence should we have in the results?",
+      "expected": "critique_quality",
+      "predicted": "findings"
+    },
+    {
+      "model": "qa",
+      "text": "Is the methodology rigorous enough?",
+      "expected": "critique_quality",
+      "predicted": "critique_quality"
+    },
+    {
+      "model": "qa",
+      "text": "Seberapa kuat dasar kesimpulan ini?",
+      "expected": "critique_quality",
+      "predicted": "critique_quality"
+    },
+    {
+      "model": "qa",
+      "text": "Which sector had the larger improvement?",
+      "expected": "compare_subgroups",
+      "predicted": "compare_subgroups"
+    },
+    {
+      "model": "qa",
+      "text": "Did younger and older participants respond differently?",
+      "expected": "compare_subgroups",
+      "predicted": "compare_subgroups"
+    },
+    {
+      "model": "qa",
+      "text": "Apakah hasil bervariasi antar daerah?",
+      "expected": "compare_subgroups",
+      "predicted": "compare_subgroups"
+    },
+    {
+      "model": "qa",
+      "text": "Could you provide a formatted reference?",
+      "expected": "cite_use",
+      "predicted": "simple_explain"
+    },
+    {
+      "model": "qa",
+      "text": "Where would this fit in my literature review?",
+      "expected": "cite_use",
+      "predicted": "cite_use"
+    },
+    {
+      "model": "qa",
+      "text": "Tuliskan referensi menurut format APA.",
+      "expected": "cite_use",
+      "predicted": "cite_use"
+    },
+    {
+      "model": "qa_passage",
+      "text": "The current work seeks to quantify disparities in access.",
+      "expected": "objective",
+      "predicted": "objective"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Our intention was to characterize seasonal fluctuations.",
+      "expected": "objective",
+      "predicted": "objective"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Studi ini dimaksudkan untuk menguji pengaruh ukuran kelas.",
+      "expected": "objective",
+      "predicted": "objective"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Repeated measurements were analyzed with robust standard errors.",
+      "expected": "methods",
+      "predicted": "findings"
+    },
+    {
+      "model": "qa_passage",
+      "text": "We performed a retrospective chart review at two centers.",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Pengumpulan data dilakukan melalui wawancara mendalam.",
+      "expected": "methods",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Eligible participants were aged 40 to 65 years.",
+      "expected": "sample",
+      "predicted": "findings"
+    },
+    {
+      "model": "qa_passage",
+      "text": "The dataset comprises 850 firms from twelve economies.",
+      "expected": "sample",
+      "predicted": "sample"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Sebanyak 120 siswa dari dua sekolah berpartisipasi.",
+      "expected": "sample",
+      "predicted": "sample"
+    },
+    {
+      "model": "qa_passage",
+      "text": "The exposure was coded as hours per week.",
+      "expected": "variables",
+      "predicted": "variables"
+    },
+    {
+      "model": "qa_passage",
+      "text": "We used the mean questionnaire score as the primary endpoint.",
+      "expected": "variables",
+      "predicted": "methods"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Indikator yang digunakan adalah rasio laba terhadap aset.",
+      "expected": "variables",
+      "predicted": "variables"
+    },
+    {
+      "model": "qa_passage",
+      "text": "By the end of follow-up 24 participants had withdrawn.",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Only 13% met the recommended target.",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Perbedaan antara kelompok tidak bermakna secara statistik.",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Competitive pressure may account for the observed fall in prices.",
+      "expected": "mechanism",
+      "predicted": "limitations"
+    },
+    {
+      "model": "qa_passage",
+      "text": "The proposed pathway involves a reduction in perceived effort.",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Efek tersebut timbul akibat perubahan motivasi.",
+      "expected": "mechanism",
+      "predicted": "mechanism"
+    },
+    {
+      "model": "qa_passage",
+      "text": "The study lacked power to detect small changes.",
+      "expected": "limitations",
+      "predicted": "objective"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Misclassification of exposure cannot be excluded.",
+      "expected": "limitations",
+      "predicted": "limitations"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Sampel yang kecil membatasi keterwakilan responden.",
+      "expected": "limitations",
+      "predicted": "limitations"
+    },
+    {
+      "model": "qa_passage",
+      "text": "We encourage investigators to replicate this work in other settings.",
+      "expected": "implications",
+      "predicted": "objective"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Subsequent studies could compare longer exposure windows.",
+      "expected": "implications",
+      "predicted": "findings"
+    },
+    {
+      "model": "qa_passage",
+      "text": "Diperlukan penelitian lanjutan pada populasi lain.",
+      "expected": "implications",
+      "predicted": "implications"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "version": 8,
+  "scores": {
+    "finding": [
+      10,
+      12
+    ],
+    "qa_passage": [
+      3,
+      8
+    ],
+    "direction": [
+      4,
+      9
+    ],
+    "supported": [
+      5,
+      7
+    ],
+    "abstain": [
+      8,
+      8
+    ]
+  },
+  "results": [
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40185469/",
+      "expected": "background",
+      "predicted": "background",
+      "correct": true
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41126133/",
+      "expected": "background",
+      "predicted": "background",
+      "correct": true
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31988481/",
+      "expected": "background",
+      "predicted": "background",
+      "correct": true
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/20628173/",
+      "expected": "background",
+      "predicted": "background",
+      "correct": true
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39415144/",
+      "expected": "method",
+      "predicted": "method",
+      "correct": true
+    },
+    {
+      "task": "qa_passage",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39415144/",
+      "expected": "methods",
+      "predicted": "limitations",
+      "correct": false
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29154068/",
+      "expected": "method",
+      "predicted": "method",
+      "correct": true
+    },
+    {
+      "task": "qa_passage",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29154068/",
+      "expected": "methods",
+      "predicted": "methods",
+      "correct": true
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40170003/",
+      "expected": "method",
+      "predicted": "method",
+      "correct": true
+    },
+    {
+      "task": "qa_passage",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40170003/",
+      "expected": "methods",
+      "predicted": "methods",
+      "correct": true
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31101114/",
+      "expected": "method",
+      "predicted": "method",
+      "correct": true
+    },
+    {
+      "task": "qa_passage",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31101114/",
+      "expected": "methods",
+      "predicted": "objective",
+      "correct": false
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36397104/",
+      "expected": "finding",
+      "predicted": "finding",
+      "correct": true
+    },
+    {
+      "task": "qa_passage",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36397104/",
+      "expected": "findings",
+      "predicted": "limitations",
+      "correct": false
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35239733/",
+      "expected": "finding",
+      "predicted": "finding",
+      "correct": true
+    },
+    {
+      "task": "qa_passage",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35239733/",
+      "expected": "findings",
+      "predicted": "sample",
+      "correct": false
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/32943017/",
+      "expected": "finding",
+      "predicted": "method",
+      "correct": false
+    },
+    {
+      "task": "qa_passage",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/32943017/",
+      "expected": "findings",
+      "predicted": "limitations",
+      "correct": false
+    },
+    {
+      "task": "finding",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41126133/",
+      "expected": "finding",
+      "predicted": "method",
+      "correct": false
+    },
+    {
+      "task": "qa_passage",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41126133/",
+      "expected": "findings",
+      "predicted": "findings",
+      "correct": true
+    },
+    {
+      "task": "direction",
+      "question": "Does training increase attendance?",
+      "text": "Training increased attendance significantly in the main sample.",
+      "expected": "yes",
+      "predicted": "yes",
+      "correct": true
+    },
+    {
+      "task": "direction",
+      "question": "Does training decrease attendance?",
+      "text": "Training increased attendance significantly in the main sample.",
+      "expected": "no",
+      "predicted": "yes",
+      "correct": false
+    },
+    {
+      "task": "direction",
+      "question": "Does training reduce errors?",
+      "text": "Training significantly reduced errors among participants.",
+      "expected": "yes",
+      "predicted": "yes",
+      "correct": true
+    },
+    {
+      "task": "direction",
+      "question": "Does training increase errors?",
+      "text": "Training significantly reduced errors among participants.",
+      "expected": "no",
+      "predicted": "yes",
+      "correct": false
+    },
+    {
+      "task": "direction",
+      "question": "Does training increase attendance?",
+      "text": "Training did not increase attendance in the intervention arm.",
+      "expected": "no",
+      "predicted": "no",
+      "correct": true
+    },
+    {
+      "task": "direction",
+      "question": "Does training increase attendance?",
+      "text": "Training increased attendance only for new employees.",
+      "expected": "possibly",
+      "predicted": "possibly",
+      "correct": true
+    },
+    {
+      "task": "direction",
+      "question": "Does training increase attendance?",
+      "text": "Our hypothesis is that training will significantly increase attendance.",
+      "expected": "na",
+      "predicted": "yes",
+      "correct": false
+    },
+    {
+      "task": "direction",
+      "question": "Does training increase attendance?",
+      "text": "Solar panels significantly increased generation efficiency.",
+      "expected": "na",
+      "predicted": "yes",
+      "correct": false
+    },
+    {
+      "task": "direction",
+      "question": "Does training increase attendance?",
+      "text": "Training significantly increased job satisfaction.",
+      "expected": "na",
+      "predicted": "yes",
+      "correct": false
+    },
+    {
+      "task": "supported",
+      "question": "Apa hasil tentang kinerja keuangan?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": false
+    },
+    {
+      "task": "supported",
+      "question": "How many teachers participated?",
+      "answer": "Here’s what the paper reports about the sample.\n\n**📍 Section: Methods**\nA total of 156 teachers participated in the evaluation. [Q1]",
+      "correct": true
+    },
+    {
+      "task": "supported",
+      "question": "What is the p-value for attendance?",
+      "answer": "Here’s the closest evidence I found.\n\n**📍 Section: Results**\nAttendance increased by 7 percent in the intervention group (p = 0.027). [Q1]",
+      "correct": true
+    },
+    {
+      "task": "supported",
+      "question": "How much did attendance increase?",
+      "answer": "Here’s what the authors report.\n\n**📍 Section: Results**\nAttendance increased by 7 percent in the intervention group (p = 0.027). [Q1]",
+      "correct": true
+    },
+    {
+      "task": "supported",
+      "question": "What are the limitations?",
+      "answer": "These passages are worth keeping in mind when interpreting the results.\n\n**📍 Section: Limitations**\nOne limitation was recruitment from a single region. [Q1]",
+      "correct": true
+    },
+    {
+      "task": "supported",
+      "question": "What are the recommendations for future study?",
+      "answer": "Here’s what the authors suggest.\n\n**📍 Section: Discussion**\nFuture studies should examine replication in other regions. [Q1]",
+      "correct": true
+    },
+    {
+      "task": "supported",
+      "question": "Apa saran penelitian selanjutnya?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": false
+    },
+    {
+      "task": "abstain",
+      "question": "What is the p-value for teacher retention?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": true
+    },
+    {
+      "task": "abstain",
+      "question": "How many nurses participated?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": true
+    },
+    {
+      "task": "abstain",
+      "question": "What were the findings about financial performance in Egypt?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": true
+    },
+    {
+      "task": "abstain",
+      "question": "What was the effect size in Brazil?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": true
+    },
+    {
+      "task": "abstain",
+      "question": "How much did financial performance increase?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": true
+    },
+    {
+      "task": "abstain",
+      "question": "What did the study find about test anxiety?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": true
+    },
+    {
+      "task": "abstain",
+      "question": "How much did attendance increase in 1998?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": true
+    },
+    {
+      "task": "abstain",
+      "question": "How many teachers participated in the rural subgroup?",
+      "answer": "I couldn't find a passage that answers this in the available full text.",
+      "correct": true
+    }
+  ]
+}

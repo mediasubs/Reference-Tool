@@ -1,0 +1,141 @@
+{
+  "version": 8,
+  "scores": {
+    "finding": [
+      6,
+      12
+    ],
+    "qa_passage": [
+      4,
+      9
+    ]
+  },
+  "predictions": [
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29165126/",
+      "model": "finding",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29165126/",
+      "model": "qa_passage",
+      "expected": "findings",
+      "predicted": "limitations"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36264928/",
+      "model": "finding",
+      "expected": "method",
+      "predicted": "limitation"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36264928/",
+      "model": "qa_passage",
+      "expected": "methods",
+      "predicted": "sample"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36264928/",
+      "model": "finding",
+      "expected": "finding",
+      "predicted": "method"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36264928/",
+      "model": "qa_passage",
+      "expected": "findings",
+      "predicted": "limitations"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40150805/",
+      "model": "finding",
+      "expected": "background",
+      "predicted": "method"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38427525/",
+      "model": "finding",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38427525/",
+      "model": "qa_passage",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24489857/",
+      "model": "finding",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24489857/",
+      "model": "qa_passage",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27076888/",
+      "model": "finding",
+      "expected": "method",
+      "predicted": "finding"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27076888/",
+      "model": "qa_passage",
+      "expected": "methods",
+      "predicted": "objective"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34467810/",
+      "model": "finding",
+      "expected": "background",
+      "predicted": "limitation"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35417289/",
+      "model": "finding",
+      "expected": "background",
+      "predicted": "background"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35417289/",
+      "model": "finding",
+      "expected": "finding",
+      "predicted": "finding"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35417289/",
+      "model": "qa_passage",
+      "expected": "findings",
+      "predicted": "findings"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35248565/",
+      "model": "finding",
+      "expected": "method",
+      "predicted": "method"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35248565/",
+      "model": "qa_passage",
+      "expected": "methods",
+      "predicted": "methods"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36436815/",
+      "model": "finding",
+      "expected": "finding",
+      "predicted": "method"
+    },
+    {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36436815/",
+      "model": "qa_passage",
+      "expected": "findings",
+      "predicted": "sample"
+    }
+  ]
+}

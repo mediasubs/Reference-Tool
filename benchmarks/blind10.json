@@ -1,0 +1,476 @@
+{
+  "stance": {
+    "neutral": {
+      "en": [
+        "The protocol asks if adding a second tutor will halve the dropout rate.",
+        "That the rebate makes solar panels more affordable is the hypothesis awaiting a test."
+      ],
+      "id": [
+        "Benarkah jam masuk yang lebih siang bisa menekan angka keterlambatan? Itulah pertanyaan riset kami.",
+        "Dugaan bahwa tabungan petani naik berkat koperasi masih akan kami uji."
+      ]
+    },
+    "yes": {
+      "en": [
+        "Contrary to the forecast of no benefit, every clinic saw shorter queues under the new rota.",
+        "Compared with the standard seal, the new gasket kept out twice as much moisture."
+      ],
+      "id": [
+        "Perkiraan awal meleset. Setelah jadwal diubah, keterlambatan di semua cabang turun separuh.",
+        "Dibandingkan dengan buku lama, modul ini membuat murid dua kali lebih cepat mengenali huruf."
+      ]
+    },
+    "no": {
+      "en": [
+        "The promised savings never materialised. Households on the new tariff paid just as much as controls.",
+        "Far from improving grip, the coating made the handles more slippery in every test."
+      ],
+      "id": [
+        "Klaim bahwa kelas tambahan mendongkrak nilai terbantahkan. Nilai kedua kelas tetap sama.",
+        "Alih-alih memangkas antrean seperti yang dijanjikan, loket baru justru memperpanjang waktu tunggu."
+      ]
+    },
+    "possibly": {
+      "en": [
+        "At week two the patch relieved pain. By week six the advantage over placebo had vanished.",
+        "The bonus raised output on weekdays, whereas at weekends output actually fell."
+      ],
+      "id": [
+        "Di pesisir, bibit baru menghasilkan panen lebih banyak. Di pegunungan hasilnya justru lebih sedikit.",
+        "Program itu sempat memperbaiki kehadiran pada semester ganjil, lalu manfaatnya lenyap pada semester genap."
+      ]
+    }
+  },
+  "explain": {
+    "definition": {
+      "en": [
+        "Throughout the audit, a ‘return’ is any unscheduled visit within seven days of discharge.",
+        "By canopy cover the authors mean the share of ground shaded by tree crowns at noon."
+      ],
+      "id": [
+        "Sebutan rumah tangga rentan di sini merujuk pada keluarga tanpa dana darurat sebulan pun.",
+        "Yang kami maksud dengan jeda layanan ialah selang antara dua kedatangan bus berturut-turut."
+      ]
+    },
+    "mechanism": {
+      "en": [
+        "The beads swell as water enters their pores, sealing the cracks from within.",
+        "Shorter queues arise because the second desk diverts routine enquiries away from the cashier."
+      ],
+      "id": [
+        "Ketika uap mengembun, panas dilepas sehingga suhu ruang di sekitarnya naik.",
+        "Rongga kecil pada panel memerangkap udara sehingga aliran panas ke atap melambat."
+      ]
+    },
+    "application": {
+      "en": [
+        "On the wards, nurses rely on the colour chart to decide when to call the duty doctor.",
+        "At harvest time growers put the forecast to work scheduling their picking crews."
+      ],
+      "id": [
+        "Di lapangan petugas mengandalkan peta ini untuk memilih jalur evakuasi.",
+        "Puskesmas memanfaatkan dasbor itu saat menyusun jadwal kunjungan rumah."
+      ]
+    },
+    "other": {
+      "en": [
+        "A correction to the section on binding mechanisms appeared in the June issue.",
+        "The editorial office received a revised glossary three days before publication."
+      ],
+      "id": [
+        "Lampiran berisi daftar istilah sudah dipindahkan ke halaman terakhir.",
+        "Biaya cetak petunjuk penggunaan alat ditanggung oleh fakultas."
+      ]
+    }
+  },
+  "finding": {
+    "background": {
+      "en": [
+        "For decades, erratic ferry schedules have been a concern for families on outlying islands.",
+        "Whether first-generation students benefit from peer feedback is still an open question in the literature."
+      ],
+      "id": [
+        "Selama puluhan tahun, musim kering menjadi tantangan bagi petani di wilayah tadah hujan.",
+        "Sejauh ini pustaka tentang dampak kerja malam pada pengasuh lansia masih jarang ditemui."
+      ]
+    },
+    "finding": {
+      "en": [
+        "At discharge, eleven of the twelve patients could climb a flight of stairs unaided.",
+        "Once school size was taken into account, the attendance gap shrank from nine points to two."
+      ],
+      "id": [
+        "Pada akhir pengamatan, dua dari lima sumur yang diperiksa sudah mengering.",
+        "Seusai pelatihan, waktu tunggu rata-rata tinggal enam menit, separuh dari angka semula."
+      ]
+    },
+    "method": {
+      "en": [
+        "A coin toss determined which of the two clinics opened on Saturdays.",
+        "To guard against recall bias, diaries were collected at the close of each shift."
+      ],
+      "id": [
+        "Setiap berkas kelima kami ambil dari arsip lalu kami samarkan nama pemiliknya.",
+        "Agar urutan soal tidak memengaruhi jawaban, urutannya diacak untuk tiap kelas."
+      ]
+    },
+    "limitation": {
+      "en": [
+        "Without records of those who left early, we cannot rule out a distorted estimate of satisfaction.",
+        "Pooling the two districts obscures any neighbourhood differences that might otherwise be visible."
+      ],
+      "id": [
+        "Karena tak ada catatan sebelum banjir, besarnya perubahan tak bisa kami pastikan.",
+        "Hanya sekolah perkotaan yang terwakili sehingga kesimpulan ini belum tentu berlaku di desa."
+      ]
+    }
+  },
+  "deep": {
+    "empirical_primary": {
+      "en": [
+        "Beyond the published accounts, our team spent a winter shadowing dispatchers and recording every handover.",
+        "With the policy debate as a backdrop, we ran a field trial at six bus depots."
+      ],
+      "id": [
+        "Untuk menanggapi perdebatan teori itu, tim kami mewawancarai sendiri para perajin di tiga pulau.",
+        "Selama satu musim kami memasang perangkap di tiap kebun dan mencatat tangkapan setiap pagi."
+      ]
+    },
+    "policy_practice": {
+      "en": [
+        "The handbook sets out the steps school principals should take when a pupil reports bullying.",
+        "Drawing on trial results, this guidance specifies when district clinics should refer cases to hospital."
+      ],
+      "id": [
+        "Dokumen ini menetapkan tata cara yang perlu diikuti petugas loket saat menerima pengaduan.",
+        "Berbekal bukti dari beberapa survei, kami menyusun panduan pengadaan pangan untuk pemerintah daerah."
+      ]
+    },
+    "review_synthesis": {
+      "en": [
+        "We searched six bibliographic databases and combined the reported risk ratios from eligible trials.",
+        "This article maps where the findings of published ethnographies of night work converge and diverge."
+      ],
+      "id": [
+        "Dari ratusan publikasi yang tersaring, kami memadukan taksiran dampak dari dua puluh uji terkontrol.",
+        "Kami menelaah ulang laporan penelitian terdahulu lalu merangkum pola yang konsisten lintas studi."
+      ]
+    },
+    "theoretical_framework": {
+      "en": [
+        "Starting from three axioms of reciprocity, we derive propositions about how trust might spread.",
+        "Our contribution is a conceptual account linking household bargaining, time costs and school choice."
+      ],
+      "id": [
+        "Dari asumsi rasionalitas terbatas kami menurunkan serangkaian proposisi tentang perilaku pemilih.",
+        "Tulisan ini mengajukan bangunan teori yang mengaitkan norma sosial dengan pembentukan identitas."
+      ]
+    }
+  },
+  "field": {
+    "Medicine & Health": {
+      "en": [
+        "Postoperative wound infection in patients discharged after appendectomy, assessed with phone photographs",
+        "Readmission following heart failure treatment in a hospital serving factory workers"
+      ],
+      "id": [
+        "Kekambuhan asma pada pasien anak setelah penghentian terapi pemeliharaan",
+        "Risiko perdarahan pascapersalinan pada ibu dengan anemia di rumah sakit pendidikan"
+      ]
+    },
+    "Computer Science & AI": {
+      "en": [
+        "Reducing peak memory during neural network training on pathology slides",
+        "A faster graph indexing algorithm for search over legal document collections"
+      ],
+      "id": [
+        "Pemangkasan parameter model bahasa untuk mempercepat inferensi pada teks kedokteran",
+        "Perbandingan algoritma kompresi citra satelit berdasarkan pemakaian memori"
+      ]
+    },
+    "Physics & Chemistry": {
+      "en": [
+        "Electron tunnelling across ultrathin barriers in a biosensor junction",
+        "Reaction kinetics of ester hydrolysis in a model pharmaceutical solution"
+      ],
+      "id": [
+        "Spektrum serapan dan keadaan elektronik molekul pewarna pada suhu rendah",
+        "Laju reaksi oksidasi etanol pada permukaan katalis platina"
+      ]
+    },
+    "Biology & Life Sciences": {
+      "en": [
+        "Phylogenetic relationships among island lizards inferred from mitochondrial sequences",
+        "Gene regulation during root development revealed by automated microscopy"
+      ],
+      "id": [
+        "Pewarisan sifat warna bunga pada persilangan dua galur anggrek",
+        "Keragaman genetik populasi lebah liar di sekitar perkebunan kopi"
+      ]
+    },
+    "Engineering & Energy": {
+      "en": [
+        "Fault-tolerant control of a battery inverter for a rural clinic microgrid",
+        "Optimising blade pitch to maximise energy yield from offshore wind turbines"
+      ],
+      "id": [
+        "Rancang bangun penukar panas untuk meningkatkan efisiensi pembangkit listrik",
+        "Pengendalian getaran pada struktur jembatan baja dengan peredam pasif"
+      ]
+    },
+    "Environment & Earth": {
+      "en": [
+        "Satellite observations of retreating glacier margins and changes in watershed runoff",
+        "Tracing the spread of groundwater contamination downstream of an electronics plant"
+      ],
+      "id": [
+        "Pemetaan kerentanan longsor lereng vulkanik dengan citra radar",
+        "Perubahan garis pantai dan laju abrasi selama dua dasawarsa terakhir"
+      ]
+    },
+    "Education & Pedagogy": {
+      "en": [
+        "Teaching fractions through peer instruction in primary school mathematics classrooms",
+        "Assessment rubrics and feedback strategies for teaching clinical writing to nursing students"
+      ],
+      "id": [
+        "Strategi guru mengajarkan literasi awal melalui permainan di kelas rendah",
+        "Pengembangan kurikulum dan penilaian pembelajaran berbasis proyek di sekolah kejuruan"
+      ]
+    },
+    "Psychology & Cognitive": {
+      "en": [
+        "Attentional capture by emotional faces during a visual working memory task",
+        "Rumination and perceived stress among nurses following an overnight shift"
+      ],
+      "id": [
+        "Peran regulasi emosi dalam kecemasan sosial pada mahasiswa teknik",
+        "Bias perhatian terhadap ancaman dalam tugas pengenalan ekspresi wajah"
+      ]
+    },
+    "Social Sciences & Law": {
+      "en": [
+        "Judicial interpretation of constitutional protections for workers in online markets",
+        "Patterns of civic participation and political representation in fishing communities"
+      ],
+      "id": [
+        "Kedudukan hukum masyarakat adat dalam sengketa hak atas tanah",
+        "Partisipasi politik pemilih muda dalam pemilihan kepala daerah"
+      ]
+    },
+    "Business & Economics": {
+      "en": [
+        "Financing constraints and profit margins among small renewable energy firms",
+        "Pass-through of exchange rate shocks to retail prices of imported medicines"
+      ],
+      "id": [
+        "Pengaruh suku bunga kredit terhadap investasi perusahaan teknologi",
+        "Elastisitas permintaan rumah tangga terhadap harga listrik dan pendapatan"
+      ]
+    }
+  },
+  "qa": {
+    "cite_use": {
+      "en": [
+        "I'm adding this to my bibliography. What would the entry look like in APA style?",
+        "Which surname and year go in parentheses when I refer to this paper?"
+      ],
+      "id": [
+        "Kalau masuk daftar pustaka skripsi, penulisan artikel ini seperti apa?",
+        "Untuk sitasi dalam teks, nama siapa dan tahun berapa yang perlu saya tulis?"
+      ]
+    },
+    "compare_subgroups": {
+      "en": [
+        "Did the drop in absenteeism look the same for apprentices and permanent staff?",
+        "Split the results by region for me. Which region gained more?"
+      ],
+      "id": [
+        "Kalau dipisahkan menurut usia, siapa yang mendapat manfaat paling besar?",
+        "Apakah besarnya dampak di desa sama dengan di kota?"
+      ]
+    },
+    "critique_quality": {
+      "en": [
+        "Would you put much weight on the authors' central claim given their design?",
+        "How convincing is the evidence behind the reported improvement?"
+      ],
+      "id": [
+        "Seberapa kuat bukti yang mendasari klaim penulis itu menurut Anda?",
+        "Layakkah kesimpulannya saya percaya jika menilik rancangan penelitiannya?"
+      ]
+    },
+    "findings": {
+      "en": [
+        "When the dust settled, what did the team actually discover?",
+        "I know how they measured it. What was the observed change in turnout?"
+      ],
+      "id": [
+        "Setelah semua data diolah, apa yang berhasil mereka ungkap?",
+        "Saya sudah paham caranya. Berapa besar penurunan biaya yang tercatat?"
+      ]
+    },
+    "implications": {
+      "en": [
+        "If the authors had funding for a follow-up, what would they investigate next?",
+        "What changes to classroom practice do the authors propose in light of this work?"
+      ],
+      "id": [
+        "Menurut penulis, apa yang sebaiknya diteliti pada tahap berikutnya?",
+        "Langkah apa yang dianjurkan bagi kepala sekolah setelah membaca hasil ini?"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Which blind spots in the study do the authors themselves acknowledge?",
+        "Where might bias have crept into the estimates?"
+      ],
+      "id": [
+        "Kekurangan apa yang diakui sendiri oleh tim peneliti?",
+        "Apa yang menghalangi penerapan kesimpulan ini pada populasi yang lebih luas?"
+      ]
+    },
+    "mechanism": {
+      "en": [
+        "What chain of events links the reminders to better attendance?",
+        "The change is clear. What explains why the effect wears off after lunch?"
+      ],
+      "id": [
+        "Lewat jalur apa insentif itu bisa mengubah perilaku menabung?",
+        "Mengapa pemberian jeda bisa membuat ingatan bertahan lebih lama?"
+      ]
+    },
+    "methods": {
+      "en": [
+        "Walk me through how they assigned villages to the two arms.",
+        "Once the recordings were in, how did the researchers analyse them?"
+      ],
+      "id": [
+        "Sesudah wawancara selesai, bagaimana mereka mengolah transkripnya?",
+        "Ceritakan urutan pelaksanaan percobaan dari awal sampai akhir."
+      ]
+    },
+    "sample": {
+      "en": [
+        "Who qualified to take part, and how many of them enrolled?",
+        "Give me a head count of the households in the final analysis."
+      ],
+      "id": [
+        "Siapa saja yang memenuhi syarat ikut serta dalam studi ini?",
+        "Total berapa keluarga yang masuk ke analisis akhir?"
+      ]
+    },
+    "simple_explain": {
+      "en": [
+        "Could you unpack the argument without any of the technical jargon?",
+        "How would you explain this to a twelve-year-old who's never studied statistics?"
+      ],
+      "id": [
+        "Bisa terangkan maksudnya pakai bahasa sehari-hari tanpa istilah teknis?",
+        "Saya awam soal ini. Tolong jelaskan supaya anak SMP pun paham."
+      ]
+    },
+    "summary": {
+      "en": [
+        "Give me a three-sentence overview of the whole article from aims to conclusions.",
+        "What is the gist of this paper as a whole?"
+      ],
+      "id": [
+        "Buat ikhtisar seluruh tulisan ini dalam satu paragraf, dari tujuan sampai kesimpulan.",
+        "Apa garis besar artikel ini secara keseluruhan?"
+      ]
+    },
+    "variables": {
+      "en": [
+        "Which questionnaire supplied the score for emotional exhaustion?",
+        "What counted as a successful return to work in the analysis?"
+      ],
+      "id": [
+        "Skala mana yang dipakai untuk mengukur rasa percaya diri?",
+        "Dalam model mereka, mana yang menjadi prediktor dan mana yang menjadi variabel terikat?"
+      ]
+    }
+  },
+  "qa_passage": {
+    "objective": {
+      "en": [
+        "Our central question was whether late buses deterred pupils from joining after-school clubs.",
+        "We set out to establish how long the gains from rehearsal would last."
+      ],
+      "id": [
+        "Hal yang hendak kami selidiki ialah apakah biaya perjalanan menghambat akses ke pasar.",
+        "Fokus riset ini adalah menilai kaitan antara waktu istirahat dan ketelitian kerja."
+      ]
+    },
+    "sample": {
+      "en": [
+        "The final cohort comprised 73 midwives, each with at least a year of service.",
+        "Only households with a child under five were eligible for inclusion."
+      ],
+      "id": [
+        "Dari 300 orang yang diundang, 214 perawat bersedia ikut serta.",
+        "Peserta yang memenuhi syarat ialah pengemudi berusia minimal dua puluh satu tahun."
+      ]
+    },
+    "methods": {
+      "en": [
+        "Two reviewers coded the transcripts independently and resolved disagreements by discussion.",
+        "We drew lots to decide which wards would switch first, then repeated the audit monthly."
+      ],
+      "id": [
+        "Rekaman kami transkripsikan kata demi kata lalu kami kelompokkan menurut tema.",
+        "Penempatan kelas ke masing-masing perlakuan ditentukan lewat undian tertutup."
+      ]
+    },
+    "variables": {
+      "en": [
+        "For the primary endpoint, recovery meant seven consecutive days without symptoms.",
+        "The predictor was weekly commuting time, and the response was the number of shifts missed."
+      ],
+      "id": [
+        "Kepatuhan didefinisikan sebagai persentase dosis yang diminum tepat waktu.",
+        "Sebagai indikator kelelahan, kami memakai skor total dari delapan butir pertanyaan."
+      ]
+    },
+    "findings": {
+      "en": [
+        "By the last visit, the median waiting time had fallen from 31 minutes to 18.",
+        "Nine out of ten trainees passed the practical exam on their first attempt."
+      ],
+      "id": [
+        "Pada bulan keenam selisih antara kedua kelompok tinggal tiga poin.",
+        "Dari seluruh pesanan yang dipantau, hampir sepertiganya tiba terlambat."
+      ]
+    },
+    "limitations": {
+      "en": [
+        "The lack of a baseline makes it impossible to tell how much changed after enrolment.",
+        "Our reliance on volunteers may have skewed the results towards more motivated workers."
+      ],
+      "id": [
+        "Tanpa kelompok pembanding, dampak program sulit dipisahkan dari perubahan musiman.",
+        "Kehilangan banyak peserta saat tindak lanjut berpotensi menimbulkan bias."
+      ]
+    },
+    "implications": {
+      "en": [
+        "The next step is to repeat the trial outside urban teaching hospitals.",
+        "We urge school leaders to set aside time for joint planning before the term starts."
+      ],
+      "id": [
+        "Peneliti selanjutnya sebaiknya menelusuri dampaknya hingga dua tahun setelah kelulusan.",
+        "Atas dasar temuan ini, pengelola pasar dianjurkan menambah titik pengumpulan sampah."
+      ]
+    },
+    "mechanism": {
+      "en": [
+        "Reminders bring the appointment back to mind, which in turn reduces missed visits.",
+        "The extra layer slows heat loss by trapping pockets of still air against the skin."
+      ],
+      "id": [
+        "Umpan balik segera memutus kebiasaan mengulang kesalahan sehingga keterampilan lebih cepat terbentuk.",
+        "Akar menahan partikel tanah dan dengan demikian memperlambat pengikisan lereng."
+      ]
+    }
+  }
+}

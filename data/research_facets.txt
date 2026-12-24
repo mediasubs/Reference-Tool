@@ -1,0 +1,99 @@
+systematic review|tinjauan sistematis
+meta-analysis|meta-analisis
+scoping review|tinjauan cakupan
+literature review|tinjauan pustaka
+narrative review|tinjauan naratif
+bibliometric analysis|analisis bibliometrik
+evidence synthesis|sintesis bukti
+research trends|tren penelitian
+citation analysis|analisis sitasi
+knowledge gaps|kesenjangan pengetahuan
+historical development|perkembangan historis
+emerging research|penelitian terkini
+international comparison|perbandingan internasional
+case studies|studi kasus
+comparative analysis|analisis komparatif
+cross-sectional analysis|analisis lintas bagian
+longitudinal analysis|analisis longitudinal
+observational data|data observasional
+experimental evidence|bukti eksperimental
+empirical studies|studi empiris
+field research|penelitian lapangan
+laboratory studies|studi laboratorium
+qualitative research|penelitian kualitatif
+quantitative research|penelitian kuantitatif
+mixed methods|metode campuran
+data collection|pengumpulan data
+data analysis|analisis data
+data quality|kualitas data
+data availability|ketersediaan data
+open datasets|kumpulan data terbuka
+secondary analysis|analisis sekunder
+statistical methods|metode statistik
+statistical inference|inferensi statistik
+measurement methods|metode pengukuran
+measurement error|kesalahan pengukuran
+measurement uncertainty|ketidakpastian pengukuran
+measurement validity|validitas pengukuran
+reliability assessment|penilaian keandalan
+sampling methods|metode pengambilan sampel
+sample selection|pemilihan sampel
+study design|desain penelitian
+confounding factors|faktor perancu
+selection bias|bias seleksi
+publication bias|bias publikasi
+research limitations|keterbatasan penelitian
+methodological challenges|tantangan metodologis
+evidence quality|kualitas bukti
+sensitivity analysis|analisis sensitivitas
+robustness checks|uji ketahanan
+replication studies|studi replikasi
+reproducibility|keterulangan hasil
+external validation|validasi eksternal
+model validation|validasi model
+model selection|pemilihan model
+mathematical modeling|pemodelan matematika
+predictive modeling|pemodelan prediktif
+simulation studies|studi simulasi
+computational methods|metode komputasi
+numerical analysis|analisis numerik
+time series analysis|analisis deret waktu
+spatial analysis|analisis spasial
+multivariate analysis|analisis multivariat
+regression analysis|analisis regresi
+correlation analysis|analisis korelasi
+linear models|model linear
+nonlinear models|model nonlinier
+Bayesian analysis|analisis Bayesian
+parameter estimation|estimasi parameter
+uncertainty analysis|analisis ketidakpastian
+experimental design|rancangan eksperimen
+theoretical foundations|landasan teori
+conceptual framework|kerangka konseptual
+operational definitions|definisi operasional
+underlying mechanisms|mekanisme yang mendasari
+explanatory models|model penjelasan
+classification methods|metode klasifikasi
+evaluation criteria|kriteria evaluasi
+performance indicators|indikator kinerja
+reference standards|standar acuan
+benchmark datasets|data pembanding
+validation studies|studi validasi
+research protocols|protokol penelitian
+reporting standards|standar pelaporan
+quality assessment|penilaian kualitas
+evidence mapping|pemetaan bukti
+real-world applications|penerapan di lapangan
+practical implications|implikasi praktis
+policy implications|implikasi kebijakan
+cost analysis|analisis biaya
+risk assessment|penilaian risiko
+long-term effects|efek jangka panjang
+short-term effects|efek jangka pendek
+contextual factors|faktor kontekstual
+alternative approaches|pendekatan alternatif
+interdisciplinary research|penelitian lintas disiplin
+critical appraisal|telaah kritis
+future directions|arah penelitian selanjutnya
+recent advances|kemajuan terkini
+open questions|pertanyaan penelitian terbuka

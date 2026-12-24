@@ -1,0 +1,62 @@
+{
+ "stance":{
+ "neutral":["Whether remote instruction outperforms seminars remains our research question.","Kami hendak mengetahui apakah paparan tersebut berkaitan dengan kualitas tidur.","The primary endpoint was the difference in retention at week 12."],
+ "no":["The apparent association was no longer statistically significant after adjustment.","Neither intervention conferred an advantage over standard teaching.","Tidak ada hubungan yang signifikan setelah usia dikendalikan."],
+ "possibly":["The advantage was largely restricted to those who had enrolled late.","No difference emerged overall, although participants under age 40 benefited.","Hubungan itu berbalik arah pada kelompok yang lebih tua."],
+ "yes":["Coaching led to greater accuracy relative to unsupervised practice.","Compared with controls, participants showed sustained gains at follow-up.","Peningkatan yang bermakna ditemukan sesudah program pendampingan."]
+ },
+ "explain":{
+ "definition":["We use the term retention to mean remaining enrolled through graduation.","In this context latency is the time between request and response.","Yang dimaksud dengan likuiditas adalah kemampuan memenuhi kewajiban jangka pendek."],
+ "mechanism":["The cycle repeats as lower pressure draws fluid back into the chamber.","One possible explanation is that prolonged training reduces attentional demands.","Penguapan mengurangi suhu karena panas dibawa oleh uap air."],
+ "application":["Inspectors rely on these maps to prioritize repairs.","In hospitals the tool can be deployed to flag records for review.","Indeks tersebut bermanfaat untuk memilih lokasi fasilitas umum."],
+ "other":["An anonymized copy of the records is available on request.","A second round of interviews took place in March.","Rekaman wawancara disalin ke media penyimpanan."]
+ },
+ "finding":{
+ "background":["Physical inactivity is common among university entrants.","Little is known about the distribution of this resource.","Perubahan ini menjadi perhatian masyarakat internasional."],
+ "method":["Responses were analyzed with a multilevel logistic model.","A prospective cohort was followed over two academic years.","Wawancara dilakukan secara terpisah untuk setiap peserta."],
+ "finding":["Fewer than one in five respondents met the recommended threshold.","At follow-up the average error was 12.4 points lower in the intervention arm.","Skor akhir kelompok perlakuan lebih tinggi daripada kelompok kontrol."],
+ "limitation":["Survey nonresponse could have biased the observed association.","The lack of baseline measurements rules out estimation of change.","Karena data berasal dari satu provinsi, temuan ini harus ditafsirkan dengan hati-hati."]
+ },
+ "deep":{
+ "review_synthesis":["Evidence map of existing evaluations of urban heat policy.","A pooled analysis of individual participant data from thirteen cohorts.","Kami menelaah literatur yang terbit selama dua dekade terakhir."],
+ "empirical_primary":["A three-wave survey of small enterprises following a trade reform.","We interviewed caregivers and analyzed transcripts from four clinics.","Eksperimen lapangan ini mengukur perubahan ketepatan siswa."],
+ "theoretical_framework":["A theory of decision making under uncertainty with formal propositions.","We extend the existing framework by introducing a latent state variable.","Kerangka pemikiran baru tentang hubungan risiko dan imbal hasil."],
+ "policy_practice":["Professional standards for reporting model validation in practice.","A decision guide for municipalities planning bus routes.","Rekomendasi kebijakan untuk meningkatkan mutu sekolah."]
+ },
+ "field":{
+ "Medicine & Health":["Emergency admissions after coronary bypass surgery.","Intensive care outcomes in neonates with respiratory distress.","Kepatuhan pasien dalam menjalani pengobatan hipertensi."],
+ "Computer Science & AI":["Memory allocation in parallel database systems.","Model pruning for low latency speech recognition.","Analisis performa jaringan komputer berbasis serat optik."],
+ "Physics & Chemistry":["Spectral signatures of distant galaxies.","Ionic diffusion in crystalline solids at high temperature.","Pengaruh tekanan terhadap struktur kristal."],
+ "Biology & Life Sciences":["How native pollinators shape plant reproductive success.","Evolution of mating preferences among island birds.","Variasi morfologi daun pada populasi anggrek."],
+ "Engineering & Energy":["Retrofitting steel bridges for cyclic load resistance.","Thermal management of electric vehicle batteries.","Optimalisasi daya keluaran pembangkit listrik tenaga air."],
+ "Environment & Earth":["Reconstruction of precipitation from lake deposits.","Mapping coastal flood hazards using satellite observations.","Perubahan tutupan lahan dan debit sungai."],
+ "Education & Pedagogy":["Mentoring new teachers in rural secondary schools.","Peer feedback in university composition courses.","Pengaruh strategi mengajar terhadap pemahaman bacaan siswa."],
+ "Psychology & Cognitive":["Cognitive control during emotional distraction.","The interplay of loneliness and self-esteem in adolescence.","Hubungan stres akademik dan regulasi diri."],
+ "Social Sciences & Law":["Procedural rights of defendants in criminal appeals.","Electoral participation after the introduction of postal voting.","Peran lembaga peradilan dalam perlindungan hak warga."],
+ "Business & Economics":["The transmission of inflation to household budgets.","Dividend policies and shareholder wealth in emerging exchanges.","Dampak struktur modal terhadap nilai perusahaan."]
+ },
+ "qa":{
+ "summary":["What is the article actually about?","Boil this down to its main points.","Tolong beri gambaran singkat riset ini."],
+ "simple_explain":["Explain it as if I were new to statistics.","What does it mean in nontechnical language?","Gunakan bahasa awam untuk menjelaskan artikel ini."],
+ "findings":["Which effects remained after adjustment?","How much did response time fall?","Seberapa besar perubahan yang dilaporkan?"],
+ "methods":["What procedure did they follow?","How were records matched across years?","Apa rancangan eksperimen mereka?"],
+ "sample":["Who met the eligibility requirements?","How many participants completed follow-up?","Dari mana asal responden?"],
+ "variables":["What counts as exposure in this analysis?","Which instrument captured perceived wellbeing?","Bagaimana variabel bebas diukur?"],
+ "limitations":["Where might the study be biased?","What constrains the generalizability of the estimates?","Apa kekurangan desain riset ini?"],
+ "implications":["What further work is needed?","Should local governments change their policy?","Apa rekomendasi praktis untuk pengelola?"],
+ "mechanism":["How can we explain the observed pattern?","What biological pathway is proposed?","Apa alasan di balik hubungan ini?"],
+ "critique_quality":["How much confidence should we have in the results?","Is the methodology rigorous enough?","Seberapa kuat dasar kesimpulan ini?"],
+ "compare_subgroups":["Which sector had the larger improvement?","Did younger and older participants respond differently?","Apakah hasil bervariasi antar daerah?"],
+ "cite_use":["Could you provide a formatted reference?","Where would this fit in my literature review?","Tuliskan referensi menurut format APA."]
+ },
+ "qa_passage":{
+ "objective":["The current work seeks to quantify disparities in access.","Our intention was to characterize seasonal fluctuations.","Studi ini dimaksudkan untuk menguji pengaruh ukuran kelas."],
+ "methods":["Repeated measurements were analyzed with robust standard errors.","We performed a retrospective chart review at two centers.","Pengumpulan data dilakukan melalui wawancara mendalam."],
+ "sample":["Eligible participants were aged 40 to 65 years.","The dataset comprises 850 firms from twelve economies.","Sebanyak 120 siswa dari dua sekolah berpartisipasi."],
+ "variables":["The exposure was coded as hours per week.","We used the mean questionnaire score as the primary endpoint.","Indikator yang digunakan adalah rasio laba terhadap aset."],
+ "findings":["By the end of follow-up 24 participants had withdrawn.","Only 13% met the recommended target.","Perbedaan antara kelompok tidak bermakna secara statistik."],
+ "mechanism":["Competitive pressure may account for the observed fall in prices.","The proposed pathway involves a reduction in perceived effort.","Efek tersebut timbul akibat perubahan motivasi."],
+ "limitations":["The study lacked power to detect small changes.","Misclassification of exposure cannot be excluded.","Sampel yang kecil membatasi keterwakilan responden."],
+ "implications":["We encourage investigators to replicate this work in other settings.","Subsequent studies could compare longer exposure windows.","Diperlukan penelitian lanjutan pada populasi lain."]
+ }
+}

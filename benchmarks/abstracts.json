@@ -1,0 +1,282 @@
+[
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22295066/",
+    "field": "Medicine & Health",
+    "topic": "Influenza prevention with masks and hand hygiene in young adults",
+    "excerpt": "Participants were assigned to face mask and hand hygiene, face mask only, or control group during the study.",
+    "finding": "method",
+    "qa_passage": "methods",
+    "deep": [
+      "A cluster-randomized trial compared infection prevention strategies across university residences.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "During weeks three to six, the intervention significantly reduced influenza-like illness.",
+      "yes"
+    ],
+    "explain": [
+      "The trial took place during the 2007–08 influenza season.",
+      "other"
+    ],
+    "qa": [
+      "How were the mask groups allocated?",
+      "methods",
+      "Apa prosedur pembagian kelompok masker?",
+      "methods"
+    ],
+    "ask": "Which groups were participants assigned to?",
+    "missing": "What was the brand of the face mask?"
+  },
+  {
+    "source": "https://arxiv.org/abs/1706.03762",
+    "field": "Computer Science & AI",
+    "topic": "Transformer network architecture for neural machine translation",
+    "excerpt": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+    "finding": "method",
+    "qa_passage": "methods",
+    "deep": [
+      "An experimental comparison of machine translation architectures on two language pairs.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "The proposed model surpassed the previous English-to-French single-model translation benchmark.",
+      "yes"
+    ],
+    "explain": [
+      "The Transformer processes sequences through attention instead of recurrence.",
+      "mechanism"
+    ],
+    "qa": [
+      "What replaces recurrence in the Transformer?",
+      "mechanism",
+      "Bagaimana cara kerja arsitektur Transformer?",
+      "mechanism"
+    ],
+    "ask": "What is the Transformer based on?",
+    "missing": "How many GPUs were used to train the Transformer?"
+  },
+  {
+    "source": "https://arxiv.org/abs/1602.03837",
+    "field": "Physics & Chemistry",
+    "topic": "Detection of gravitational waves from merging black holes",
+    "excerpt": "This is the first direct detection of gravitational waves and the first observation of a binary black hole merger.",
+    "finding": "finding",
+    "qa_passage": "findings",
+    "deep": [
+      "Two observatories recorded the same transient signal from a compact binary merger.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "The observations support the existence of paired stellar-mass black holes.",
+      "yes"
+    ],
+    "explain": [
+      "The detectors recorded a signal in September 2015.",
+      "other"
+    ],
+    "qa": [
+      "What did the observatories discover?",
+      "findings",
+      "Apa temuan tentang gelombang gravitasi?",
+      "findings"
+    ],
+    "ask": "What was the first direct detection?",
+    "missing": "What was the distance to the black hole merger?"
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31604313/",
+    "field": "Biology & Life Sciences",
+    "topic": "Change in North American bird abundance and biodiversity",
+    "excerpt": "Integration of range-wide population trajectories and size estimates indicates a net loss approaching 3 billion birds, or 29% of 1970 abundance.",
+    "finding": "finding",
+    "qa_passage": "findings",
+    "deep": [
+      "Monitoring networks and radar observations were combined to estimate changes in bird abundance.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "Independent monitoring records support a substantial decline in bird abundance.",
+      "yes"
+    ],
+    "explain": [
+      "Weather radar was used to estimate trends in migrating bird biomass.",
+      "application"
+    ],
+    "qa": [
+      "How large was the reported loss of birds?",
+      "findings",
+      "Apa implikasinya bagi konservasi burung?",
+      "implications"
+    ],
+    "ask": "What net loss of birds was reported?",
+    "missing": "How many birds were lost in Alaska?"
+  },
+  {
+    "source": "https://arxiv.org/abs/2601.21035",
+    "field": "Engineering & Energy",
+    "topic": "Engineering wake models for offshore wind turbine performance",
+    "excerpt": "Validating engineering wake models under real-world operational conditions is essential for improving wind farm performance predictions.",
+    "finding": "background",
+    "qa_passage": null,
+    "deep": [
+      "A field evaluation compared four wake models against operational measurements from an offshore wind farm.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "The authors evaluate wake prediction models with operational measurements.",
+      "neutral"
+    ],
+    "explain": [
+      "Wake models are used to predict the performance of wind farms.",
+      "application"
+    ],
+    "qa": [
+      "What data were collected at the wind farm?",
+      "sample",
+      "Bagaimana validasi model dilakukan?",
+      "methods"
+    ],
+    "ask": "What is essential for improving wind farm performance predictions?",
+    "missing": "What is the annual wind farm revenue?"
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24179224/",
+    "field": "Environment & Earth",
+    "topic": "Pacific ocean temperature and Holocene climate reconstruction",
+    "excerpt": "We used high-resolution proxy records from sediment cores to extend these observations in the Pacific 10,000 years beyond the instrumental record.",
+    "finding": "method",
+    "qa_passage": "methods",
+    "deep": [
+      "Reconstruction of Pacific temperature trends from measurements of sediment cores.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "The study reconstructs historical temperatures using marine sediment records.",
+      "neutral"
+    ],
+    "explain": [
+      "Sediment cores allow researchers to reconstruct temperatures before instrument readings were available.",
+      "application"
+    ],
+    "qa": [
+      "Which technique extends the temperature record?",
+      "methods",
+      "Apa indikator yang dipakai untuk mengukur suhu?",
+      "variables"
+    ],
+    "ask": "What did the authors use to extend the observations?",
+    "missing": "How deep were the sediment cores?"
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22075119/",
+    "field": "Education & Pedagogy",
+    "topic": "Student instruction and feedback in surgical education",
+    "excerpt": "There was a significant gain of knowledge and skill in the group that received instruction.",
+    "finding": "finding",
+    "qa_passage": "findings",
+    "deep": [
+      "An experiment randomly assigned medical students to groups to assess feedback instruction.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "Students receiving instruction improved their skills and knowledge.",
+      "yes"
+    ],
+    "explain": [
+      "Participants were allocated to feedback or compliments.",
+      "other"
+    ],
+    "qa": [
+      "How did the student groups differ?",
+      "compare_subgroups",
+      "Apa hasil belajar mahasiswa?",
+      "findings"
+    ],
+    "ask": "What did the group that received instruction gain?",
+    "missing": "What were the examination scores for female students?"
+  },
+  {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24395196/",
+    "field": "Psychology & Cognitive",
+    "topic": "Meditation programs for psychological stress and anxiety",
+    "excerpt": "We found no evidence that meditation programs were better than any active treatment (ie, drugs, exercise, and other behavioral therapies).",
+    "finding": "finding",
+    "qa_passage": "findings",
+    "deep": [
+      "Systematic review of meditation interventions and their psychological effects.",
+      "review_synthesis"
+    ],
+    "stance": [
+      "The review found no evidence of superiority over active controls.",
+      "no"
+    ],
+    "explain": [
+      "Meditation programs were evaluated for use in managing psychological distress.",
+      "application"
+    ],
+    "qa": [
+      "Was the evidence for anxiety relief reliable?",
+      "critique_quality",
+      "Apa keterbatasan bukti tentang meditasi?",
+      "limitations"
+    ],
+    "ask": "Were meditation programs better than active treatment?",
+    "missing": "What was the cost of meditation programs?"
+  },
+  {
+    "source": "https://www.nber.org/papers/w21156",
+    "field": "Social Sciences & Law",
+    "topic": "Housing voucher policy and childhood exposure to neighborhood poverty",
+    "excerpt": "These children also live in better neighborhoods themselves as adults and are less likely to become single parents.",
+    "finding": "finding",
+    "qa_passage": "findings",
+    "deep": [
+      "An evaluation of a housing voucher experiment linked childhood relocation to adult income.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "The benefits of relocation depended on children's age at the time of the move.",
+      "possibly"
+    ],
+    "explain": [
+      "Longer exposure to a better environment may explain the advantages of moving earlier.",
+      "mechanism"
+    ],
+    "qa": [
+      "Does the effect differ by age at relocation?",
+      "compare_subgroups",
+      "Ringkas eksperimen bantuan perumahan ini.",
+      "summary"
+    ],
+    "ask": "Where do these children live as adults?",
+    "missing": "How many children moved to Chicago?"
+  },
+  {
+    "source": "https://www.nber.org/papers/w10719",
+    "field": "Business & Economics",
+    "topic": "Trading activity and returns in international stock markets",
+    "excerpt": "This paper investigates the dynamic relation between market-wide trading activity and returns in 46 markets.",
+    "finding": null,
+    "qa_passage": "objective",
+    "deep": [
+      "A cross-market analysis examined trading activity and returns across 46 markets.",
+      "empirical_primary"
+    ],
+    "stance": [
+      "The strength of the turnover-return relation varies across investor types.",
+      "possibly"
+    ],
+    "explain": [
+      "Investors may trade more because past gains make market participation look more attractive.",
+      "mechanism"
+    ],
+    "qa": [
+      "How do I cite this paper on trading activity?",
+      "cite_use",
+      "Jelaskan hubungan ini dalam bahasa sederhana.",
+      "simple_explain"
+    ],
+    "ask": "How many markets does the paper investigate?",
+    "missing": "What were the returns in Indonesia?"
+  }
+]

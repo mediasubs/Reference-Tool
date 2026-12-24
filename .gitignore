@@ -1,0 +1,14 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local runtime caches & OS files
+data/.cache/
+.DS_Store

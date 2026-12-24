@@ -1,0 +1,1595 @@
+{
+  "test_sha256": "ee18f3410a954c3c4893d47127799d976238d4221966fc0856660fe3c7ec205c",
+  "n": 184,
+  "training_overlap": 0,
+  "version": 9,
+  "bundle_sha256": "41d67f4ce4ac4d7d3e24acf425f31169b8b3c2ebc7b6f77bf6d85f2996839dd7",
+  "correct": 101,
+  "scores": {
+    "stance": [
+      7,
+      16,
+      40.71
+    ],
+    "explain": [
+      6,
+      16,
+      36.59
+    ],
+    "finding": [
+      8,
+      16,
+      52.38
+    ],
+    "deep": [
+      8,
+      16,
+      46.31
+    ],
+    "field": [
+      36,
+      40,
+      89.88
+    ],
+    "qa": [
+      25,
+      48,
+      52.89
+    ],
+    "qa_passage": [
+      11,
+      32,
+      33.12
+    ]
+  },
+  "by_language": {
+    "en": {
+      "stance": [
+        3,
+        8,
+        37.5
+      ],
+      "explain": [
+        3,
+        8,
+        26.79
+      ],
+      "finding": [
+        2,
+        8,
+        25.0
+      ],
+      "deep": [
+        5,
+        8,
+        61.67
+      ],
+      "field": [
+        18,
+        20,
+        89.33
+      ],
+      "qa": [
+        15,
+        24,
+        63.1
+      ],
+      "qa_passage": [
+        6,
+        16,
+        30.83
+      ]
+    },
+    "id": {
+      "stance": [
+        4,
+        8,
+        43.45
+      ],
+      "explain": [
+        3,
+        8,
+        29.17
+      ],
+      "finding": [
+        6,
+        8,
+        74.17
+      ],
+      "deep": [
+        3,
+        8,
+        26.79
+      ],
+      "field": [
+        18,
+        20,
+        89.33
+      ],
+      "qa": [
+        10,
+        24,
+        39.48
+      ],
+      "qa_passage": [
+        5,
+        16,
+        30.83
+      ]
+    }
+  },
+  "results": [
+    {
+      "model": "stance",
+      "expected": "neutral",
+      "language": "en",
+      "text": "The protocol asks if adding a second tutor will halve the dropout rate.",
+      "predicted": "neutral",
+      "correct": true
+    },
+    {
+      "model": "stance",
+      "expected": "neutral",
+      "language": "en",
+      "text": "That the rebate makes solar panels more affordable is the hypothesis awaiting a test.",
+      "predicted": "yes",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "neutral",
+      "language": "id",
+      "text": "Benarkah jam masuk yang lebih siang bisa menekan angka keterlambatan? Itulah pertanyaan riset kami.",
+      "predicted": "neutral",
+      "correct": true
+    },
+    {
+      "model": "stance",
+      "expected": "neutral",
+      "language": "id",
+      "text": "Dugaan bahwa tabungan petani naik berkat koperasi masih akan kami uji.",
+      "predicted": "no",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "yes",
+      "language": "en",
+      "text": "Contrary to the forecast of no benefit, every clinic saw shorter queues under the new rota.",
+      "predicted": "no",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "yes",
+      "language": "en",
+      "text": "Compared with the standard seal, the new gasket kept out twice as much moisture.",
+      "predicted": "no",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "yes",
+      "language": "id",
+      "text": "Perkiraan awal meleset. Setelah jadwal diubah, keterlambatan di semua cabang turun separuh.",
+      "predicted": "no",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "yes",
+      "language": "id",
+      "text": "Dibandingkan dengan buku lama, modul ini membuat murid dua kali lebih cepat mengenali huruf.",
+      "predicted": "neutral",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "no",
+      "language": "en",
+      "text": "The promised savings never materialised. Households on the new tariff paid just as much as controls.",
+      "predicted": "no",
+      "correct": true
+    },
+    {
+      "model": "stance",
+      "expected": "no",
+      "language": "en",
+      "text": "Far from improving grip, the coating made the handles more slippery in every test.",
+      "predicted": "neutral",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "no",
+      "language": "id",
+      "text": "Klaim bahwa kelas tambahan mendongkrak nilai terbantahkan. Nilai kedua kelas tetap sama.",
+      "predicted": "no",
+      "correct": true
+    },
+    {
+      "model": "stance",
+      "expected": "no",
+      "language": "id",
+      "text": "Alih-alih memangkas antrean seperti yang dijanjikan, loket baru justru memperpanjang waktu tunggu.",
+      "predicted": "no",
+      "correct": true
+    },
+    {
+      "model": "stance",
+      "expected": "possibly",
+      "language": "en",
+      "text": "At week two the patch relieved pain. By week six the advantage over placebo had vanished.",
+      "predicted": "no",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "possibly",
+      "language": "en",
+      "text": "The bonus raised output on weekdays, whereas at weekends output actually fell.",
+      "predicted": "possibly",
+      "correct": true
+    },
+    {
+      "model": "stance",
+      "expected": "possibly",
+      "language": "id",
+      "text": "Di pesisir, bibit baru menghasilkan panen lebih banyak. Di pegunungan hasilnya justru lebih sedikit.",
+      "predicted": "no",
+      "correct": false
+    },
+    {
+      "model": "stance",
+      "expected": "possibly",
+      "language": "id",
+      "text": "Program itu sempat memperbaiki kehadiran pada semester ganjil, lalu manfaatnya lenyap pada semester genap.",
+      "predicted": "possibly",
+      "correct": true
+    },
+    {
+      "model": "explain",
+      "expected": "definition",
+      "language": "en",
+      "text": "Throughout the audit, a ‘return’ is any unscheduled visit within seven days of discharge.",
+      "predicted": "application",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "definition",
+      "language": "en",
+      "text": "By canopy cover the authors mean the share of ground shaded by tree crowns at noon.",
+      "predicted": "mechanism",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "definition",
+      "language": "id",
+      "text": "Sebutan rumah tangga rentan di sini merujuk pada keluarga tanpa dana darurat sebulan pun.",
+      "predicted": "definition",
+      "correct": true
+    },
+    {
+      "model": "explain",
+      "expected": "definition",
+      "language": "id",
+      "text": "Yang kami maksud dengan jeda layanan ialah selang antara dua kedatangan bus berturut-turut.",
+      "predicted": "mechanism",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "mechanism",
+      "language": "en",
+      "text": "The beads swell as water enters their pores, sealing the cracks from within.",
+      "predicted": "other",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "mechanism",
+      "language": "en",
+      "text": "Shorter queues arise because the second desk diverts routine enquiries away from the cashier.",
+      "predicted": "mechanism",
+      "correct": true
+    },
+    {
+      "model": "explain",
+      "expected": "mechanism",
+      "language": "id",
+      "text": "Ketika uap mengembun, panas dilepas sehingga suhu ruang di sekitarnya naik.",
+      "predicted": "application",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "mechanism",
+      "language": "id",
+      "text": "Rongga kecil pada panel memerangkap udara sehingga aliran panas ke atap melambat.",
+      "predicted": "other",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "application",
+      "language": "en",
+      "text": "On the wards, nurses rely on the colour chart to decide when to call the duty doctor.",
+      "predicted": "other",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "application",
+      "language": "en",
+      "text": "At harvest time growers put the forecast to work scheduling their picking crews.",
+      "predicted": "other",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "application",
+      "language": "id",
+      "text": "Di lapangan petugas mengandalkan peta ini untuk memilih jalur evakuasi.",
+      "predicted": "application",
+      "correct": true
+    },
+    {
+      "model": "explain",
+      "expected": "application",
+      "language": "id",
+      "text": "Puskesmas memanfaatkan dasbor itu saat menyusun jadwal kunjungan rumah.",
+      "predicted": "application",
+      "correct": true
+    },
+    {
+      "model": "explain",
+      "expected": "other",
+      "language": "en",
+      "text": "A correction to the section on binding mechanisms appeared in the June issue.",
+      "predicted": "other",
+      "correct": true
+    },
+    {
+      "model": "explain",
+      "expected": "other",
+      "language": "en",
+      "text": "The editorial office received a revised glossary three days before publication.",
+      "predicted": "other",
+      "correct": true
+    },
+    {
+      "model": "explain",
+      "expected": "other",
+      "language": "id",
+      "text": "Lampiran berisi daftar istilah sudah dipindahkan ke halaman terakhir.",
+      "predicted": "definition",
+      "correct": false
+    },
+    {
+      "model": "explain",
+      "expected": "other",
+      "language": "id",
+      "text": "Biaya cetak petunjuk penggunaan alat ditanggung oleh fakultas.",
+      "predicted": "application",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "background",
+      "language": "en",
+      "text": "For decades, erratic ferry schedules have been a concern for families on outlying islands.",
+      "predicted": "background",
+      "correct": true
+    },
+    {
+      "model": "finding",
+      "expected": "background",
+      "language": "en",
+      "text": "Whether first-generation students benefit from peer feedback is still an open question in the literature.",
+      "predicted": "limitation",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "background",
+      "language": "id",
+      "text": "Selama puluhan tahun, musim kering menjadi tantangan bagi petani di wilayah tadah hujan.",
+      "predicted": "background",
+      "correct": true
+    },
+    {
+      "model": "finding",
+      "expected": "background",
+      "language": "id",
+      "text": "Sejauh ini pustaka tentang dampak kerja malam pada pengasuh lansia masih jarang ditemui.",
+      "predicted": "background",
+      "correct": true
+    },
+    {
+      "model": "finding",
+      "expected": "finding",
+      "language": "en",
+      "text": "At discharge, eleven of the twelve patients could climb a flight of stairs unaided.",
+      "predicted": "limitation",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "finding",
+      "language": "en",
+      "text": "Once school size was taken into account, the attendance gap shrank from nine points to two.",
+      "predicted": "method",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "finding",
+      "language": "id",
+      "text": "Pada akhir pengamatan, dua dari lima sumur yang diperiksa sudah mengering.",
+      "predicted": "finding",
+      "correct": true
+    },
+    {
+      "model": "finding",
+      "expected": "finding",
+      "language": "id",
+      "text": "Seusai pelatihan, waktu tunggu rata-rata tinggal enam menit, separuh dari angka semula.",
+      "predicted": "finding",
+      "correct": true
+    },
+    {
+      "model": "finding",
+      "expected": "method",
+      "language": "en",
+      "text": "A coin toss determined which of the two clinics opened on Saturdays.",
+      "predicted": "limitation",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "method",
+      "language": "en",
+      "text": "To guard against recall bias, diaries were collected at the close of each shift.",
+      "predicted": "method",
+      "correct": true
+    },
+    {
+      "model": "finding",
+      "expected": "method",
+      "language": "id",
+      "text": "Setiap berkas kelima kami ambil dari arsip lalu kami samarkan nama pemiliknya.",
+      "predicted": "method",
+      "correct": true
+    },
+    {
+      "model": "finding",
+      "expected": "method",
+      "language": "id",
+      "text": "Agar urutan soal tidak memengaruhi jawaban, urutannya diacak untuk tiap kelas.",
+      "predicted": "limitation",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "limitation",
+      "language": "en",
+      "text": "Without records of those who left early, we cannot rule out a distorted estimate of satisfaction.",
+      "predicted": "method",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "limitation",
+      "language": "en",
+      "text": "Pooling the two districts obscures any neighbourhood differences that might otherwise be visible.",
+      "predicted": "method",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "limitation",
+      "language": "id",
+      "text": "Karena tak ada catatan sebelum banjir, besarnya perubahan tak bisa kami pastikan.",
+      "predicted": "finding",
+      "correct": false
+    },
+    {
+      "model": "finding",
+      "expected": "limitation",
+      "language": "id",
+      "text": "Hanya sekolah perkotaan yang terwakili sehingga kesimpulan ini belum tentu berlaku di desa.",
+      "predicted": "limitation",
+      "correct": true
+    },
+    {
+      "model": "deep",
+      "expected": "empirical_primary",
+      "language": "en",
+      "text": "Beyond the published accounts, our team spent a winter shadowing dispatchers and recording every handover.",
+      "predicted": "theoretical_framework",
+      "correct": false
+    },
+    {
+      "model": "deep",
+      "expected": "empirical_primary",
+      "language": "en",
+      "text": "With the policy debate as a backdrop, we ran a field trial at six bus depots.",
+      "predicted": "empirical_primary",
+      "correct": true
+    },
+    {
+      "model": "deep",
+      "expected": "empirical_primary",
+      "language": "id",
+      "text": "Untuk menanggapi perdebatan teori itu, tim kami mewawancarai sendiri para perajin di tiga pulau.",
+      "predicted": "theoretical_framework",
+      "correct": false
+    },
+    {
+      "model": "deep",
+      "expected": "empirical_primary",
+      "language": "id",
+      "text": "Selama satu musim kami memasang perangkap di tiap kebun dan mencatat tangkapan setiap pagi.",
+      "predicted": "review_synthesis",
+      "correct": false
+    },
+    {
+      "model": "deep",
+      "expected": "policy_practice",
+      "language": "en",
+      "text": "The handbook sets out the steps school principals should take when a pupil reports bullying.",
+      "predicted": "review_synthesis",
+      "correct": false
+    },
+    {
+      "model": "deep",
+      "expected": "policy_practice",
+      "language": "en",
+      "text": "Drawing on trial results, this guidance specifies when district clinics should refer cases to hospital.",
+      "predicted": "policy_practice",
+      "correct": true
+    },
+    {
+      "model": "deep",
+      "expected": "policy_practice",
+      "language": "id",
+      "text": "Dokumen ini menetapkan tata cara yang perlu diikuti petugas loket saat menerima pengaduan.",
+      "predicted": "theoretical_framework",
+      "correct": false
+    },
+    {
+      "model": "deep",
+      "expected": "policy_practice",
+      "language": "id",
+      "text": "Berbekal bukti dari beberapa survei, kami menyusun panduan pengadaan pangan untuk pemerintah daerah.",
+      "predicted": "theoretical_framework",
+      "correct": false
+    },
+    {
+      "model": "deep",
+      "expected": "review_synthesis",
+      "language": "en",
+      "text": "We searched six bibliographic databases and combined the reported risk ratios from eligible trials.",
+      "predicted": "empirical_primary",
+      "correct": false
+    },
+    {
+      "model": "deep",
+      "expected": "review_synthesis",
+      "language": "en",
+      "text": "This article maps where the findings of published ethnographies of night work converge and diverge.",
+      "predicted": "review_synthesis",
+      "correct": true
+    },
+    {
+      "model": "deep",
+      "expected": "review_synthesis",
+      "language": "id",
+      "text": "Dari ratusan publikasi yang tersaring, kami memadukan taksiran dampak dari dua puluh uji terkontrol.",
+      "predicted": "empirical_primary",
+      "correct": false
+    },
+    {
+      "model": "deep",
+      "expected": "review_synthesis",
+      "language": "id",
+      "text": "Kami menelaah ulang laporan penelitian terdahulu lalu merangkum pola yang konsisten lintas studi.",
+      "predicted": "review_synthesis",
+      "correct": true
+    },
+    {
+      "model": "deep",
+      "expected": "theoretical_framework",
+      "language": "en",
+      "text": "Starting from three axioms of reciprocity, we derive propositions about how trust might spread.",
+      "predicted": "theoretical_framework",
+      "correct": true
+    },
+    {
+      "model": "deep",
+      "expected": "theoretical_framework",
+      "language": "en",
+      "text": "Our contribution is a conceptual account linking household bargaining, time costs and school choice.",
+      "predicted": "theoretical_framework",
+      "correct": true
+    },
+    {
+      "model": "deep",
+      "expected": "theoretical_framework",
+      "language": "id",
+      "text": "Dari asumsi rasionalitas terbatas kami menurunkan serangkaian proposisi tentang perilaku pemilih.",
+      "predicted": "theoretical_framework",
+      "correct": true
+    },
+    {
+      "model": "deep",
+      "expected": "theoretical_framework",
+      "language": "id",
+      "text": "Tulisan ini mengajukan bangunan teori yang mengaitkan norma sosial dengan pembentukan identitas.",
+      "predicted": "theoretical_framework",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Medicine & Health",
+      "language": "en",
+      "text": "Postoperative wound infection in patients discharged after appendectomy, assessed with phone photographs",
+      "predicted": "Medicine & Health",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Medicine & Health",
+      "language": "en",
+      "text": "Readmission following heart failure treatment in a hospital serving factory workers",
+      "predicted": "Medicine & Health",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Medicine & Health",
+      "language": "id",
+      "text": "Kekambuhan asma pada pasien anak setelah penghentian terapi pemeliharaan",
+      "predicted": "Medicine & Health",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Medicine & Health",
+      "language": "id",
+      "text": "Risiko perdarahan pascapersalinan pada ibu dengan anemia di rumah sakit pendidikan",
+      "predicted": "Medicine & Health",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Computer Science & AI",
+      "language": "en",
+      "text": "Reducing peak memory during neural network training on pathology slides",
+      "predicted": "Computer Science & AI",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Computer Science & AI",
+      "language": "en",
+      "text": "A faster graph indexing algorithm for search over legal document collections",
+      "predicted": "Computer Science & AI",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Computer Science & AI",
+      "language": "id",
+      "text": "Pemangkasan parameter model bahasa untuk mempercepat inferensi pada teks kedokteran",
+      "predicted": "Computer Science & AI",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Computer Science & AI",
+      "language": "id",
+      "text": "Perbandingan algoritma kompresi citra satelit berdasarkan pemakaian memori",
+      "predicted": "Computer Science & AI",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Physics & Chemistry",
+      "language": "en",
+      "text": "Electron tunnelling across ultrathin barriers in a biosensor junction",
+      "predicted": "Environment & Earth",
+      "correct": false
+    },
+    {
+      "model": "field",
+      "expected": "Physics & Chemistry",
+      "language": "en",
+      "text": "Reaction kinetics of ester hydrolysis in a model pharmaceutical solution",
+      "predicted": "Physics & Chemistry",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Physics & Chemistry",
+      "language": "id",
+      "text": "Spektrum serapan dan keadaan elektronik molekul pewarna pada suhu rendah",
+      "predicted": "Physics & Chemistry",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Physics & Chemistry",
+      "language": "id",
+      "text": "Laju reaksi oksidasi etanol pada permukaan katalis platina",
+      "predicted": "Physics & Chemistry",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Biology & Life Sciences",
+      "language": "en",
+      "text": "Phylogenetic relationships among island lizards inferred from mitochondrial sequences",
+      "predicted": "Biology & Life Sciences",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Biology & Life Sciences",
+      "language": "en",
+      "text": "Gene regulation during root development revealed by automated microscopy",
+      "predicted": "Biology & Life Sciences",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Biology & Life Sciences",
+      "language": "id",
+      "text": "Pewarisan sifat warna bunga pada persilangan dua galur anggrek",
+      "predicted": "Physics & Chemistry",
+      "correct": false
+    },
+    {
+      "model": "field",
+      "expected": "Biology & Life Sciences",
+      "language": "id",
+      "text": "Keragaman genetik populasi lebah liar di sekitar perkebunan kopi",
+      "predicted": "Biology & Life Sciences",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Engineering & Energy",
+      "language": "en",
+      "text": "Fault-tolerant control of a battery inverter for a rural clinic microgrid",
+      "predicted": "Engineering & Energy",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Engineering & Energy",
+      "language": "en",
+      "text": "Optimising blade pitch to maximise energy yield from offshore wind turbines",
+      "predicted": "Engineering & Energy",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Engineering & Energy",
+      "language": "id",
+      "text": "Rancang bangun penukar panas untuk meningkatkan efisiensi pembangkit listrik",
+      "predicted": "Engineering & Energy",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Engineering & Energy",
+      "language": "id",
+      "text": "Pengendalian getaran pada struktur jembatan baja dengan peredam pasif",
+      "predicted": "Engineering & Energy",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Environment & Earth",
+      "language": "en",
+      "text": "Satellite observations of retreating glacier margins and changes in watershed runoff",
+      "predicted": "Environment & Earth",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Environment & Earth",
+      "language": "en",
+      "text": "Tracing the spread of groundwater contamination downstream of an electronics plant",
+      "predicted": "Environment & Earth",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Environment & Earth",
+      "language": "id",
+      "text": "Pemetaan kerentanan longsor lereng vulkanik dengan citra radar",
+      "predicted": "Environment & Earth",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Environment & Earth",
+      "language": "id",
+      "text": "Perubahan garis pantai dan laju abrasi selama dua dasawarsa terakhir",
+      "predicted": "Environment & Earth",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Education & Pedagogy",
+      "language": "en",
+      "text": "Teaching fractions through peer instruction in primary school mathematics classrooms",
+      "predicted": "Education & Pedagogy",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Education & Pedagogy",
+      "language": "en",
+      "text": "Assessment rubrics and feedback strategies for teaching clinical writing to nursing students",
+      "predicted": "Education & Pedagogy",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Education & Pedagogy",
+      "language": "id",
+      "text": "Strategi guru mengajarkan literasi awal melalui permainan di kelas rendah",
+      "predicted": "Education & Pedagogy",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Education & Pedagogy",
+      "language": "id",
+      "text": "Pengembangan kurikulum dan penilaian pembelajaran berbasis proyek di sekolah kejuruan",
+      "predicted": "Education & Pedagogy",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Psychology & Cognitive",
+      "language": "en",
+      "text": "Attentional capture by emotional faces during a visual working memory task",
+      "predicted": "Psychology & Cognitive",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Psychology & Cognitive",
+      "language": "en",
+      "text": "Rumination and perceived stress among nurses following an overnight shift",
+      "predicted": "Psychology & Cognitive",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Psychology & Cognitive",
+      "language": "id",
+      "text": "Peran regulasi emosi dalam kecemasan sosial pada mahasiswa teknik",
+      "predicted": "Psychology & Cognitive",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Psychology & Cognitive",
+      "language": "id",
+      "text": "Bias perhatian terhadap ancaman dalam tugas pengenalan ekspresi wajah",
+      "predicted": "Computer Science & AI",
+      "correct": false
+    },
+    {
+      "model": "field",
+      "expected": "Social Sciences & Law",
+      "language": "en",
+      "text": "Judicial interpretation of constitutional protections for workers in online markets",
+      "predicted": "Social Sciences & Law",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Social Sciences & Law",
+      "language": "en",
+      "text": "Patterns of civic participation and political representation in fishing communities",
+      "predicted": "Social Sciences & Law",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Social Sciences & Law",
+      "language": "id",
+      "text": "Kedudukan hukum masyarakat adat dalam sengketa hak atas tanah",
+      "predicted": "Social Sciences & Law",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Social Sciences & Law",
+      "language": "id",
+      "text": "Partisipasi politik pemilih muda dalam pemilihan kepala daerah",
+      "predicted": "Social Sciences & Law",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Business & Economics",
+      "language": "en",
+      "text": "Financing constraints and profit margins among small renewable energy firms",
+      "predicted": "Engineering & Energy",
+      "correct": false
+    },
+    {
+      "model": "field",
+      "expected": "Business & Economics",
+      "language": "en",
+      "text": "Pass-through of exchange rate shocks to retail prices of imported medicines",
+      "predicted": "Business & Economics",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Business & Economics",
+      "language": "id",
+      "text": "Pengaruh suku bunga kredit terhadap investasi perusahaan teknologi",
+      "predicted": "Business & Economics",
+      "correct": true
+    },
+    {
+      "model": "field",
+      "expected": "Business & Economics",
+      "language": "id",
+      "text": "Elastisitas permintaan rumah tangga terhadap harga listrik dan pendapatan",
+      "predicted": "Business & Economics",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "cite_use",
+      "language": "en",
+      "text": "I'm adding this to my bibliography. What would the entry look like in APA style?",
+      "predicted": "cite_use",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "cite_use",
+      "language": "en",
+      "text": "Which surname and year go in parentheses when I refer to this paper?",
+      "predicted": "summary",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "cite_use",
+      "language": "id",
+      "text": "Kalau masuk daftar pustaka skripsi, penulisan artikel ini seperti apa?",
+      "predicted": "cite_use",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "cite_use",
+      "language": "id",
+      "text": "Untuk sitasi dalam teks, nama siapa dan tahun berapa yang perlu saya tulis?",
+      "predicted": "sample",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "compare_subgroups",
+      "language": "en",
+      "text": "Did the drop in absenteeism look the same for apprentices and permanent staff?",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "compare_subgroups",
+      "language": "en",
+      "text": "Split the results by region for me. Which region gained more?",
+      "predicted": "compare_subgroups",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "compare_subgroups",
+      "language": "id",
+      "text": "Kalau dipisahkan menurut usia, siapa yang mendapat manfaat paling besar?",
+      "predicted": "sample",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "compare_subgroups",
+      "language": "id",
+      "text": "Apakah besarnya dampak di desa sama dengan di kota?",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "critique_quality",
+      "language": "en",
+      "text": "Would you put much weight on the authors' central claim given their design?",
+      "predicted": "methods",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "critique_quality",
+      "language": "en",
+      "text": "How convincing is the evidence behind the reported improvement?",
+      "predicted": "critique_quality",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "critique_quality",
+      "language": "id",
+      "text": "Seberapa kuat bukti yang mendasari klaim penulis itu menurut Anda?",
+      "predicted": "critique_quality",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "critique_quality",
+      "language": "id",
+      "text": "Layakkah kesimpulannya saya percaya jika menilik rancangan penelitiannya?",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "findings",
+      "language": "en",
+      "text": "When the dust settled, what did the team actually discover?",
+      "predicted": "findings",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "findings",
+      "language": "en",
+      "text": "I know how they measured it. What was the observed change in turnout?",
+      "predicted": "variables",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "findings",
+      "language": "id",
+      "text": "Setelah semua data diolah, apa yang berhasil mereka ungkap?",
+      "predicted": "variables",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "findings",
+      "language": "id",
+      "text": "Saya sudah paham caranya. Berapa besar penurunan biaya yang tercatat?",
+      "predicted": "sample",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "implications",
+      "language": "en",
+      "text": "If the authors had funding for a follow-up, what would they investigate next?",
+      "predicted": "implications",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "implications",
+      "language": "en",
+      "text": "What changes to classroom practice do the authors propose in light of this work?",
+      "predicted": "implications",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "implications",
+      "language": "id",
+      "text": "Menurut penulis, apa yang sebaiknya diteliti pada tahap berikutnya?",
+      "predicted": "mechanism",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "implications",
+      "language": "id",
+      "text": "Langkah apa yang dianjurkan bagi kepala sekolah setelah membaca hasil ini?",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "limitations",
+      "language": "en",
+      "text": "Which blind spots in the study do the authors themselves acknowledge?",
+      "predicted": "methods",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "limitations",
+      "language": "en",
+      "text": "Where might bias have crept into the estimates?",
+      "predicted": "limitations",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "limitations",
+      "language": "id",
+      "text": "Kekurangan apa yang diakui sendiri oleh tim peneliti?",
+      "predicted": "methods",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "limitations",
+      "language": "id",
+      "text": "Apa yang menghalangi penerapan kesimpulan ini pada populasi yang lebih luas?",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "mechanism",
+      "language": "en",
+      "text": "What chain of events links the reminders to better attendance?",
+      "predicted": "mechanism",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "mechanism",
+      "language": "en",
+      "text": "The change is clear. What explains why the effect wears off after lunch?",
+      "predicted": "mechanism",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "mechanism",
+      "language": "id",
+      "text": "Lewat jalur apa insentif itu bisa mengubah perilaku menabung?",
+      "predicted": "mechanism",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "mechanism",
+      "language": "id",
+      "text": "Mengapa pemberian jeda bisa membuat ingatan bertahan lebih lama?",
+      "predicted": "mechanism",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "methods",
+      "language": "en",
+      "text": "Walk me through how they assigned villages to the two arms.",
+      "predicted": "summary",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "methods",
+      "language": "en",
+      "text": "Once the recordings were in, how did the researchers analyse them?",
+      "predicted": "methods",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "methods",
+      "language": "id",
+      "text": "Sesudah wawancara selesai, bagaimana mereka mengolah transkripnya?",
+      "predicted": "mechanism",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "methods",
+      "language": "id",
+      "text": "Ceritakan urutan pelaksanaan percobaan dari awal sampai akhir.",
+      "predicted": "limitations",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "sample",
+      "language": "en",
+      "text": "Who qualified to take part, and how many of them enrolled?",
+      "predicted": "sample",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "sample",
+      "language": "en",
+      "text": "Give me a head count of the households in the final analysis.",
+      "predicted": "summary",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "sample",
+      "language": "id",
+      "text": "Siapa saja yang memenuhi syarat ikut serta dalam studi ini?",
+      "predicted": "sample",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "sample",
+      "language": "id",
+      "text": "Total berapa keluarga yang masuk ke analisis akhir?",
+      "predicted": "sample",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "simple_explain",
+      "language": "en",
+      "text": "Could you unpack the argument without any of the technical jargon?",
+      "predicted": "simple_explain",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "simple_explain",
+      "language": "en",
+      "text": "How would you explain this to a twelve-year-old who's never studied statistics?",
+      "predicted": "simple_explain",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "simple_explain",
+      "language": "id",
+      "text": "Bisa terangkan maksudnya pakai bahasa sehari-hari tanpa istilah teknis?",
+      "predicted": "simple_explain",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "simple_explain",
+      "language": "id",
+      "text": "Saya awam soal ini. Tolong jelaskan supaya anak SMP pun paham.",
+      "predicted": "simple_explain",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "summary",
+      "language": "en",
+      "text": "Give me a three-sentence overview of the whole article from aims to conclusions.",
+      "predicted": "summary",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "summary",
+      "language": "en",
+      "text": "What is the gist of this paper as a whole?",
+      "predicted": "summary",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "summary",
+      "language": "id",
+      "text": "Buat ikhtisar seluruh tulisan ini dalam satu paragraf, dari tujuan sampai kesimpulan.",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "summary",
+      "language": "id",
+      "text": "Apa garis besar artikel ini secara keseluruhan?",
+      "predicted": "summary",
+      "correct": true
+    },
+    {
+      "model": "qa",
+      "expected": "variables",
+      "language": "en",
+      "text": "Which questionnaire supplied the score for emotional exhaustion?",
+      "predicted": "sample",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "variables",
+      "language": "en",
+      "text": "What counted as a successful return to work in the analysis?",
+      "predicted": "methods",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "variables",
+      "language": "id",
+      "text": "Skala mana yang dipakai untuk mengukur rasa percaya diri?",
+      "predicted": "methods",
+      "correct": false
+    },
+    {
+      "model": "qa",
+      "expected": "variables",
+      "language": "id",
+      "text": "Dalam model mereka, mana yang menjadi prediktor dan mana yang menjadi variabel terikat?",
+      "predicted": "variables",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "objective",
+      "language": "en",
+      "text": "Our central question was whether late buses deterred pupils from joining after-school clubs.",
+      "predicted": "objective",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "objective",
+      "language": "en",
+      "text": "We set out to establish how long the gains from rehearsal would last.",
+      "predicted": "objective",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "objective",
+      "language": "id",
+      "text": "Hal yang hendak kami selidiki ialah apakah biaya perjalanan menghambat akses ke pasar.",
+      "predicted": "mechanism",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "objective",
+      "language": "id",
+      "text": "Fokus riset ini adalah menilai kaitan antara waktu istirahat dan ketelitian kerja.",
+      "predicted": "objective",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "sample",
+      "language": "en",
+      "text": "The final cohort comprised 73 midwives, each with at least a year of service.",
+      "predicted": "sample",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "sample",
+      "language": "en",
+      "text": "Only households with a child under five were eligible for inclusion.",
+      "predicted": "variables",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "sample",
+      "language": "id",
+      "text": "Dari 300 orang yang diundang, 214 perawat bersedia ikut serta.",
+      "predicted": "sample",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "sample",
+      "language": "id",
+      "text": "Peserta yang memenuhi syarat ialah pengemudi berusia minimal dua puluh satu tahun.",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "methods",
+      "language": "en",
+      "text": "Two reviewers coded the transcripts independently and resolved disagreements by discussion.",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "methods",
+      "language": "en",
+      "text": "We drew lots to decide which wards would switch first, then repeated the audit monthly.",
+      "predicted": "methods",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "methods",
+      "language": "id",
+      "text": "Rekaman kami transkripsikan kata demi kata lalu kami kelompokkan menurut tema.",
+      "predicted": "objective",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "methods",
+      "language": "id",
+      "text": "Penempatan kelas ke masing-masing perlakuan ditentukan lewat undian tertutup.",
+      "predicted": "sample",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "variables",
+      "language": "en",
+      "text": "For the primary endpoint, recovery meant seven consecutive days without symptoms.",
+      "predicted": "variables",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "variables",
+      "language": "en",
+      "text": "The predictor was weekly commuting time, and the response was the number of shifts missed.",
+      "predicted": "variables",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "variables",
+      "language": "id",
+      "text": "Kepatuhan didefinisikan sebagai persentase dosis yang diminum tepat waktu.",
+      "predicted": "mechanism",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "variables",
+      "language": "id",
+      "text": "Sebagai indikator kelelahan, kami memakai skor total dari delapan butir pertanyaan.",
+      "predicted": "variables",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "findings",
+      "language": "en",
+      "text": "By the last visit, the median waiting time had fallen from 31 minutes to 18.",
+      "predicted": "limitations",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "findings",
+      "language": "en",
+      "text": "Nine out of ten trainees passed the practical exam on their first attempt.",
+      "predicted": "objective",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "findings",
+      "language": "id",
+      "text": "Pada bulan keenam selisih antara kedua kelompok tinggal tiga poin.",
+      "predicted": "limitations",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "findings",
+      "language": "id",
+      "text": "Dari seluruh pesanan yang dipantau, hampir sepertiganya tiba terlambat.",
+      "predicted": "sample",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "limitations",
+      "language": "en",
+      "text": "The lack of a baseline makes it impossible to tell how much changed after enrolment.",
+      "predicted": "objective",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "limitations",
+      "language": "en",
+      "text": "Our reliance on volunteers may have skewed the results towards more motivated workers.",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "limitations",
+      "language": "id",
+      "text": "Tanpa kelompok pembanding, dampak program sulit dipisahkan dari perubahan musiman.",
+      "predicted": "mechanism",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "limitations",
+      "language": "id",
+      "text": "Kehilangan banyak peserta saat tindak lanjut berpotensi menimbulkan bias.",
+      "predicted": "limitations",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "implications",
+      "language": "en",
+      "text": "The next step is to repeat the trial outside urban teaching hospitals.",
+      "predicted": "objective",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "implications",
+      "language": "en",
+      "text": "We urge school leaders to set aside time for joint planning before the term starts.",
+      "predicted": "methods",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "implications",
+      "language": "id",
+      "text": "Peneliti selanjutnya sebaiknya menelusuri dampaknya hingga dua tahun setelah kelulusan.",
+      "predicted": "implications",
+      "correct": true
+    },
+    {
+      "model": "qa_passage",
+      "expected": "implications",
+      "language": "id",
+      "text": "Atas dasar temuan ini, pengelola pasar dianjurkan menambah titik pengumpulan sampah.",
+      "predicted": "mechanism",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "mechanism",
+      "language": "en",
+      "text": "Reminders bring the appointment back to mind, which in turn reduces missed visits.",
+      "predicted": "objective",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "mechanism",
+      "language": "en",
+      "text": "The extra layer slows heat loss by trapping pockets of still air against the skin.",
+      "predicted": "findings",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "mechanism",
+      "language": "id",
+      "text": "Umpan balik segera memutus kebiasaan mengulang kesalahan sehingga keterampilan lebih cepat terbentuk.",
+      "predicted": "limitations",
+      "correct": false
+    },
+    {
+      "model": "qa_passage",
+      "expected": "mechanism",
+      "language": "id",
+      "text": "Akar menahan partikel tanah dan dengan demikian memperlambat pengikisan lereng.",
+      "predicted": "variables",
+      "correct": false
+    }
+  ]
+}

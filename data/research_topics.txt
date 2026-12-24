@@ -1,0 +1,510 @@
+[Medicine & Health]
+primary health care|pelayanan kesehatan primer
+hospital readmission|rawat inap ulang
+community health|kesehatan masyarakat
+maternal mortality|kematian ibu
+child nutrition|gizi anak
+nursing workload|beban kerja perawat
+quality of care|mutu pelayanan kesehatan
+health insurance|asuransi kesehatan
+patient safety|keselamatan pasien
+clinical outcomes|luaran klinis
+health literacy|literasi kesehatan
+chronic kidney disease|penyakit ginjal kronis
+type 2 diabetes|diabetes tipe 2
+blood pressure|tekanan darah
+heart failure|gagal jantung
+cardiac rehabilitation|rehabilitasi jantung
+stroke recovery|pemulihan stroke
+breast cancer|kanker payudara
+cancer screening|skrining kanker
+palliative care|perawatan paliatif
+postoperative pain|nyeri pascaoperasi
+medication adherence|kepatuhan minum obat
+clinical pharmacy|farmasi klinis
+public health surveillance|surveilans kesehatan masyarakat
+occupational health|kesehatan kerja
+geriatric care|perawatan lansia
+childhood obesity|obesitas anak
+physical therapy|fisioterapi
+dental health|kesehatan gigi
+telemedicine|telemedisin
+electronic health records|rekam medis elektronik
+emergency care|pelayanan gawat darurat
+critical care nursing|keperawatan kritis
+patient satisfaction|kepuasan pasien
+health disparities|kesenjangan kesehatan
+prenatal care|pelayanan antenatal
+child stunting|stunting pada anak
+anemia prevention|pencegahan anemia
+health promotion|promosi kesehatan
+sleep disorders|gangguan tidur
+asthma management|pengelolaan asma
+chronic pain|nyeri kronis
+mental health services|layanan kesehatan mental
+clinical nutrition|gizi klinis
+hospital management|manajemen rumah sakit
+medical imaging|pencitraan medis
+surgical outcomes|hasil pembedahan
+rehabilitation medicine|kedokteran rehabilitasi
+preventive medicine|kedokteran pencegahan
+health service access|akses layanan kesehatan
+[Computer Science & AI]
+machine learning|pembelajaran mesin
+artificial intelligence|kecerdasan buatan
+deep learning|pembelajaran mendalam
+neural networks|jaringan saraf tiruan
+natural language processing|pemrosesan bahasa alami
+large language models|model bahasa besar
+machine translation|penerjemahan mesin
+text classification|klasifikasi teks
+sentiment analysis|analisis sentimen
+speech recognition|pengenalan suara
+image segmentation|segmentasi citra
+computer vision|visi komputer
+information retrieval|temu kembali informasi
+search engines|mesin pencari
+recommendation systems|sistem rekomendasi
+topic modeling|pemodelan topik
+data mining|penambangan data
+data visualization|visualisasi data
+pattern recognition|pengenalan pola
+knowledge graphs|graf pengetahuan
+software engineering|rekayasa perangkat lunak
+software testing|pengujian perangkat lunak
+database systems|sistem basis data
+cloud computing|komputasi awan
+distributed computing|komputasi terdistribusi
+parallel computing|komputasi paralel
+computer networks|jaringan komputer
+computer architecture|arsitektur komputer
+operating systems|sistem operasi
+human computer interaction|interaksi manusia dan komputer
+user experience|pengalaman pengguna
+web accessibility|aksesibilitas web
+mobile applications|aplikasi seluler
+data privacy|privasi data
+information systems|sistem informasi
+algorithm complexity|kompleksitas algoritma
+data structures|struktur data
+graph algorithms|algoritma graf
+computational linguistics|linguistik komputasional
+question answering systems|sistem tanya jawab
+automatic summarization|peringkasan otomatis
+optical character recognition|pengenalan karakter optik
+reinforcement learning|pembelajaran penguatan
+transfer learning|pembelajaran transfer
+federated learning|pembelajaran federatif
+explainable artificial intelligence|kecerdasan buatan yang dapat dijelaskan
+computer graphics|grafika komputer
+semantic search|pencarian semantik
+data compression|kompresi data
+software quality|kualitas perangkat lunak
+[Physics & Chemistry]
+quantum mechanics|mekanika kuantum
+particle physics|fisika partikel
+gravitational waves|gelombang gravitasi
+black holes|lubang hitam
+cosmological models|model kosmologi
+stellar evolution|evolusi bintang
+galaxy formation|pembentukan galaksi
+electromagnetic fields|medan elektromagnetik
+fluid dynamics|dinamika fluida
+heat transfer|perpindahan panas
+thermal conductivity|konduktivitas termal
+electrical conductivity|konduktivitas listrik
+superconductivity|superkonduktivitas
+semiconductor physics|fisika semikonduktor
+solid state physics|fisika zat padat
+magnetic properties|sifat magnetik
+crystal structure|struktur kristal
+phase transitions|transisi fase
+thin films|lapisan tipis
+graphene properties|sifat grafena
+optical fibers|serat optik
+light scattering|hamburan cahaya
+wave propagation|perambatan gelombang
+laser spectroscopy|spektroskopi laser
+quantum optics|optika kuantum
+thermodynamics|termodinamika
+statistical mechanics|mekanika statistik
+molecular dynamics|dinamika molekul
+chemical kinetics|kinetika kimia
+chemical equilibrium|kesetimbangan kimia
+surface chemistry|kimia permukaan
+analytical chemistry|kimia analitik
+organic chemistry|kimia organik
+inorganic chemistry|kimia anorganik
+computational chemistry|kimia komputasi
+polymer chemistry|kimia polimer
+molecular structure|struktur molekul
+hydrogen bonding|ikatan hidrogen
+electrochemistry|elektrokimia
+catalytic activity|aktivitas katalitik
+surface adsorption|adsorpsi permukaan
+ion transport|transportasi ion
+infrared spectroscopy|spektroskopi inframerah
+optical properties|sifat optik
+material characterization|karakterisasi material
+mass spectrometry|spektrometri massa
+chemical sensors|sensor kimia
+material stability|stabilitas material
+photochemical reactions|reaksi fotokimia
+nanomaterials|bahan nano
+[Biology & Life Sciences]
+plant ecology|ekologi tumbuhan
+animal behavior|perilaku hewan
+population genetics|genetika populasi
+genetic diversity|keanekaragaman genetik
+evolutionary biology|biologi evolusi
+conservation biology|biologi konservasi
+species diversity|keanekaragaman spesies
+species richness|kekayaan spesies
+species distribution|persebaran spesies
+population dynamics|dinamika populasi
+plant physiology|fisiologi tumbuhan
+animal physiology|fisiologi hewan
+plant growth|pertumbuhan tanaman
+plant anatomy|anatomi tumbuhan
+seed germination|perkecambahan biji
+plant reproduction|reproduksi tumbuhan
+forest ecology|ekologi hutan
+tropical biodiversity|keanekaragaman hayati tropis
+marine biology|biologi laut
+coral reefs|terumbu karang
+bird migration|migrasi burung
+fish populations|populasi ikan
+wildlife conservation|konservasi satwa liar
+habitat fragmentation|fragmentasi habitat
+ecological succession|suksesi ekologi
+community ecology|ekologi komunitas
+food webs|jaring makanan
+pollination|penyerbukan
+insect diversity|keanekaragaman serangga
+orchid diversity|keanekaragaman anggrek
+mangrove ecology|ekologi mangrove
+plant adaptation|adaptasi tumbuhan
+photosynthesis|fotosintesis
+cell biology|biologi sel
+cell differentiation|diferensiasi sel
+protein structure|struktur protein
+molecular evolution|evolusi molekuler
+developmental biology|biologi perkembangan
+comparative anatomy|anatomi perbandingan
+metabolic pathways|jalur metabolisme
+biological rhythms|ritme biologis
+plant taxonomy|taksonomi tumbuhan
+vertebrate ecology|ekologi vertebrata
+freshwater ecology|ekologi air tawar
+ecological interactions|interaksi ekologis
+animal migration|migrasi hewan
+plant morphology|morfologi tumbuhan
+natural selection|seleksi alam
+evolutionary adaptation|adaptasi evolusioner
+biodiversity conservation|konservasi keanekaragaman hayati
+[Engineering & Energy]
+renewable energy|energi terbarukan
+solar power|tenaga surya
+wind energy|energi angin
+offshore wind farms|ladang angin lepas pantai
+wind turbine control|kendali turbin angin
+photovoltaic systems|sistem fotovoltaik
+power generation|pembangkit listrik
+power distribution|distribusi tenaga listrik
+electrical grids|jaringan listrik
+smart grids|jaringan listrik cerdas
+energy storage|penyimpanan energi
+battery management|manajemen baterai
+battery performance|kinerja baterai
+power electronics|elektronika daya
+electric vehicles|kendaraan listrik
+charging infrastructure|infrastruktur pengisian daya
+electric motors|motor listrik
+energy efficiency|efisiensi energi
+energy conservation|konservasi energi
+hydroelectric power|tenaga hidroelektrik
+geothermal energy|energi panas bumi
+thermal energy storage|penyimpanan energi termal
+heat pumps|pompa kalor
+air conditioning|pengondisian udara
+building performance|kinerja bangunan
+mechanical design|desain mekanis
+structural engineering|teknik struktur
+bridge design|desain jembatan
+earthquake engineering|rekayasa gempa
+concrete strength|kekuatan beton
+construction management|manajemen konstruksi
+transport engineering|teknik transportasi
+traffic flow|arus lalu lintas
+rail infrastructure|infrastruktur perkeretaapian
+pavement durability|ketahanan perkerasan jalan
+manufacturing systems|sistem manufaktur
+additive manufacturing|manufaktur aditif
+industrial automation|otomasi industri
+industrial robotics|robotika industri
+process control|kendali proses
+embedded systems|sistem tertanam
+sensor networks|jaringan sensor
+predictive maintenance|pemeliharaan prediktif
+equipment reliability|keandalan peralatan
+aerospace engineering|teknik dirgantara
+aerodynamic performance|kinerja aerodinamis
+vibration analysis|analisis getaran
+composite materials|material komposit
+digital twins|kembaran digital
+load forecasting|prakiraan beban listrik
+[Environment & Earth]
+climate change|perubahan iklim
+global warming|pemanasan global
+air pollution|pencemaran udara
+water pollution|pencemaran air
+soil contamination|pencemaran tanah
+plastic waste|limbah plastik
+microplastic pollution|pencemaran mikroplastik
+waste management|pengelolaan sampah
+solid waste|limbah padat
+wastewater treatment|pengolahan air limbah
+carbon emissions|emisi karbon
+carbon sequestration|penyerapan karbon
+greenhouse gases|gas rumah kaca
+climate adaptation|adaptasi iklim
+climate resilience|ketahanan iklim
+urban heat islands|pulau panas perkotaan
+extreme weather|cuaca ekstrem
+rainfall patterns|pola curah hujan
+drought risk|risiko kekeringan
+flood risk|risiko banjir
+river discharge|debit sungai
+groundwater quality|kualitas air tanah
+watershed management|pengelolaan daerah aliran sungai
+water scarcity|kelangkaan air
+water resources|sumber daya air
+land use change|perubahan penggunaan lahan
+deforestation|penggundulan hutan
+forest degradation|degradasi hutan
+forest fires|kebakaran hutan
+peatland restoration|restorasi lahan gambut
+wetland conservation|konservasi lahan basah
+soil erosion|erosi tanah
+soil moisture|kelembapan tanah
+land degradation|degradasi lahan
+coastal erosion|erosi pantai
+sea level rise|kenaikan muka air laut
+ocean acidification|pengasaman laut
+ocean currents|arus laut
+ocean temperature|suhu laut
+glacier retreat|penyusutan gletser
+geological hazards|bahaya geologi
+landslide susceptibility|kerawanan longsor
+seismic activity|aktivitas seismik
+volcanic activity|aktivitas vulkanik
+remote sensing|penginderaan jauh
+environmental impact|dampak lingkungan
+ecosystem services|jasa ekosistem
+sustainable land management|pengelolaan lahan berkelanjutan
+urban green space|ruang terbuka hijau
+environmental monitoring|pemantauan lingkungan
+[Education & Pedagogy]
+student achievement|prestasi siswa
+learning outcomes|hasil belajar
+active learning|pembelajaran aktif
+problem based learning|pembelajaran berbasis masalah
+project based learning|pembelajaran berbasis proyek
+collaborative learning|pembelajaran kolaboratif
+cooperative learning|pembelajaran kooperatif
+blended learning|pembelajaran campuran
+online learning|pembelajaran daring
+distance education|pendidikan jarak jauh
+inclusive education|pendidikan inklusif
+special education|pendidikan khusus
+early childhood education|pendidikan anak usia dini
+primary education|pendidikan dasar
+secondary education|pendidikan menengah
+higher education|pendidikan tinggi
+vocational education|pendidikan vokasi
+teacher education|pendidikan guru
+teacher training|pelatihan guru
+teacher competence|kompetensi guru
+teacher feedback|umpan balik guru
+student engagement|keterlibatan siswa
+student motivation|motivasi belajar
+school attendance|kehadiran siswa
+school dropout|putus sekolah
+academic performance|kinerja akademik
+school leadership|kepemimpinan sekolah
+classroom management|manajemen kelas
+curriculum development|pengembangan kurikulum
+instructional design|desain pembelajaran
+teaching materials|bahan ajar
+educational technology|teknologi pendidikan
+digital literacy|literasi digital
+reading comprehension|pemahaman bacaan
+reading fluency|kelancaran membaca
+mathematics education|pendidikan matematika
+science education|pendidikan sains
+language teaching|pengajaran bahasa
+writing instruction|pembelajaran menulis
+critical thinking skills|keterampilan berpikir kritis
+computational thinking|berpikir komputasional
+formative assessment|penilaian formatif
+peer assessment|penilaian teman sebaya
+learning strategies|strategi pembelajaran
+educational equity|pemerataan pendidikan
+parental involvement|keterlibatan orang tua
+student retention|retensi mahasiswa
+school readiness|kesiapan sekolah
+classroom interaction|interaksi kelas
+academic advising|bimbingan akademik
+[Psychology & Cognitive]
+working memory|memori kerja
+long term memory|memori jangka panjang
+episodic memory|memori episodik
+memory retrieval|pemanggilan kembali ingatan
+selective attention|perhatian selektif
+attentional bias|bias perhatian
+cognitive load|beban kognitif
+cognitive flexibility|fleksibilitas kognitif
+cognitive development|perkembangan kognitif
+executive function|fungsi eksekutif
+decision making|pengambilan keputusan
+risk perception|persepsi risiko
+social cognition|kognisi sosial
+visual perception|persepsi visual
+emotional intelligence|kecerdasan emosional
+emotion regulation|regulasi emosi
+emotional exhaustion|kelelahan emosional
+occupational burnout|kelelahan kerja
+workplace stress|stres kerja
+academic stress|stres akademik
+psychological distress|tekanan psikologis
+psychological wellbeing|kesejahteraan psikologis
+psychological resilience|resiliensi psikologis
+life satisfaction|kepuasan hidup
+job satisfaction|kepuasan kerja
+self efficacy|efikasi diri
+self esteem|harga diri
+self regulation|regulasi diri
+intrinsic motivation|motivasi intrinsik
+personality traits|ciri kepribadian
+social anxiety|kecemasan sosial
+test anxiety|kecemasan ujian
+depressive symptoms|gejala depresi
+sleep quality|kualitas tidur
+mindfulness meditation|meditasi kesadaran penuh
+stress management|manajemen stres
+coping strategies|strategi koping
+social support|dukungan sosial
+loneliness|kesepian
+empathy|empati
+attachment styles|gaya kelekatan
+adolescent development|perkembangan remaja
+behavioral change|perubahan perilaku
+cognitive behavioral therapy|terapi perilaku kognitif
+work engagement|keterikatan kerja
+work life balance|keseimbangan kehidupan kerja
+social comparison|perbandingan sosial
+body image|citra tubuh
+emotional wellbeing|kesejahteraan emosional
+cognitive bias|bias kognitif
+[Social Sciences & Law]
+public policy|kebijakan publik
+constitutional law|hukum tata negara
+criminal law|hukum pidana
+civil law|hukum perdata
+international law|hukum internasional
+environmental law|hukum lingkungan
+labor law|hukum ketenagakerjaan
+legal protection|perlindungan hukum
+consumer protection|perlindungan konsumen
+human rights|hak asasi manusia
+access to justice|akses terhadap keadilan
+judicial independence|independensi peradilan
+law enforcement|penegakan hukum
+restorative justice|keadilan restoratif
+criminal justice|peradilan pidana
+administrative law|hukum administrasi
+intellectual property|kekayaan intelektual
+land rights|hak atas tanah
+voting behavior|perilaku memilih
+electoral participation|partisipasi pemilih
+democratic institutions|lembaga demokrasi
+political communication|komunikasi politik
+public opinion|opini publik
+political representation|representasi politik
+political trust|kepercayaan politik
+local government|pemerintah daerah
+public administration|administrasi publik
+public services|pelayanan publik
+public accountability|akuntabilitas publik
+government transparency|transparansi pemerintah
+corruption prevention|pencegahan korupsi
+social inequality|ketimpangan sosial
+social mobility|mobilitas sosial
+social welfare|kesejahteraan sosial
+social protection|perlindungan sosial
+housing policy|kebijakan perumahan
+poverty reduction|pengentasan kemiskinan
+gender equality|kesetaraan gender
+community participation|partisipasi masyarakat
+community development|pemberdayaan masyarakat
+social capital|modal sosial
+social inclusion|inklusi sosial
+migration policy|kebijakan migrasi
+migrant workers|pekerja migran
+population change|perubahan kependudukan
+urban governance|tata kelola perkotaan
+cultural identity|identitas budaya
+media representation|representasi media
+public diplomacy|diplomasi publik
+social movements|gerakan sosial
+[Business & Economics]
+financial performance|kinerja keuangan
+firm value|nilai perusahaan
+corporate governance|tata kelola perusahaan
+board diversity|keberagaman dewan
+ownership structure|struktur kepemilikan
+corporate social responsibility|tanggung jawab sosial perusahaan
+ESG disclosure|pengungkapan ESG
+sustainability reporting|pelaporan keberlanjutan
+green finance|keuangan hijau
+earnings management|manajemen laba
+earnings quality|kualitas laba
+audit quality|kualitas audit
+tax avoidance|penghindaran pajak
+financial reporting|pelaporan keuangan
+capital structure|struktur modal
+cost of capital|biaya modal
+cost of debt|biaya utang
+return on assets|pengembalian aset
+stock returns|imbal hasil saham
+stock market volatility|volatilitas pasar saham
+market efficiency|efisiensi pasar
+asset pricing|penetapan harga aset
+bank profitability|profitabilitas bank
+credit risk|risiko kredit
+banking stability|stabilitas perbankan
+financial inclusion|inklusi keuangan
+financial literacy|literasi keuangan
+economic growth|pertumbuhan ekonomi
+monetary policy|kebijakan moneter
+fiscal policy|kebijakan fiskal
+exchange rates|nilai tukar
+interest rates|suku bunga
+price inflation|inflasi harga
+unemployment rate|tingkat pengangguran
+labor productivity|produktivitas tenaga kerja
+income inequality|ketimpangan pendapatan
+household spending|pengeluaran rumah tangga
+foreign direct investment|investasi asing langsung
+international trade|perdagangan internasional
+small business performance|kinerja UMKM
+business innovation|inovasi bisnis
+supply chain management|manajemen rantai pasok
+consumer behavior|perilaku konsumen
+purchase intention|minat beli
+customer loyalty|loyalitas pelanggan
+customer satisfaction|kepuasan pelanggan
+digital marketing|pemasaran digital
+organizational performance|kinerja organisasi
+human resource management|manajemen sumber daya manusia
+entrepreneurial intention|minat berwirausaha
