@@ -5,12 +5,7 @@ with source-linked answers and local evidence checks.
 
 Open **Compare evidence** after a search to inspect study designs, ask across filtered papers, flag phrases for review and export the cited passages as CSV. Review the passages before deciding eligibility. See the [v9 training and evaluation report](benchmarks/V9.md) for measured accuracy and limitations.
 
-| Feature | How it stays grounded |
-|---|---|---|
-| Consensus meter (Yes / Possibly / No) | Each paper's stance needs a verbatim quote that is found in its abstract |
-| Data-extraction table with custom columns, CSV/BibTeX/RIS export  | Each cell needs a verbatim quote; cells whose quote isn't found are removed |
-| "Ask this paper" chat | Reads the open-access PDF or publisher HTML; answers cite quotes that are checked against that text |
-| Summary | all | Cites only `[P#]` IDs from the retrieved list; unknown IDs are removed |
+
 
 ## Journal ranking (live, per journal)
 Nothing is downloaded in bulk. Each journal is looked up online the first time it appears.
